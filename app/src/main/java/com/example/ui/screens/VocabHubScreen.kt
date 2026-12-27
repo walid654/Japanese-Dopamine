@@ -8,7 +8,7 @@ import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.lazy.grid.GridCells
 import androidx.compose.foundation.lazy.grid.LazyVerticalGrid
 import androidx.compose.foundation.lazy.grid.itemsIndexed
-import androidx.compose.foundation.lazy.items
+import androidx.compose.foundation.lazy.itemsIndexed as lazyListItemsIndexed
 import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material.icons.Icons
@@ -26,6 +26,7 @@ import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import com.example.data.model.Bookmark
 import com.example.data.model.LearningItem
+import com.example.data.model.VocabVisualSpec
 import com.example.data.repository.JapaneseContentRepository
 import com.example.data.repository.UserFirestoreRepository
 import com.example.ui.components.*
@@ -47,6 +48,8 @@ fun VocabHubScreen(
     var showMasterQuizPlaceholder by remember { mutableStateOf(false) }
     var searchQuery by remember { mutableStateOf("") }
     var currentSubMode by remember { mutableStateOf("LIST") } // "LIST", "FLASHCARD", "QUIZ"
+    var isPictureGridMode by remember { mutableStateOf(true) }
+    var spotlightIndex by remember { mutableStateOf<Int?>(null) }
 
     val bookmarks by firestoreRepository.observeBookmarks(userId).collectAsState(initial = emptyList())
     val bookmarkedIds = remember(bookmarks) {
@@ -127,7 +130,8 @@ fun VocabHubScreen(
                     }
                 },
                 bookmarkedIds = bookmarkedIds,
-                onClose = { currentSubMode = "LIST" }
+                onClose = { currentSubMode = "LIST" },
+                visualLookup = { id -> repository.getVocabVisual(id) }
             )
         }
         activeLesson != null && currentSubMode == "QUIZ" -> {
@@ -256,61 +260,168 @@ fun VocabHubScreen(
                         modifier = Modifier.padding(bottom = 10.dp)
                     )
 
-                    Text(
-                        text = "${lessonFilteredList.size} WORDS IN LESSON $selectedLesson",
-                        fontSize = 11.sp,
-                        fontWeight = FontWeight.Bold,
-                        color = DopamineAmber,
-                        letterSpacing = 1.sp,
-                        modifier = Modifier.padding(bottom = 8.dp)
-                    )
-
-                    LazyColumn(
-                        verticalArrangement = Arrangement.spacedBy(8.dp),
-                        contentPadding = PaddingValues(bottom = 24.dp),
-                        modifier = Modifier.fillMaxSize()
+                    Row(
+                        modifier = Modifier
+                            .fillMaxWidth()
+                            .padding(bottom = 10.dp),
+                        horizontalArrangement = Arrangement.SpaceBetween,
+                        verticalAlignment = Alignment.CenterVertically
                     ) {
-                        items(
-                            items = lessonFilteredList,
-                            key = { it.id },
-                            contentType = { "vocab_row" }
-                        ) { item ->
-                            val isBookmarked = bookmarkedIds.contains(item.id)
-                            val isThisSpeaking = isSpeaking && activeSpeakingId == item.id
-                            val onSpeakItem = remember(item.id) {
-                                {
-                                    activeSpeakingId = item.id
-                                    ttsManager.speak(item.audioPhrase ?: item.japanese)
-                                }
-                            }
-                            val onBookmarkItem = remember(item.id, userId) {
-                                {
-                                    coroutineScope.launch {
-                                        firestoreRepository.toggleBookmark(
-                                            Bookmark(
-                                                bookmarkId = "fp_${item.id}",
-                                                userId = userId,
-                                                itemId = item.id,
-                                                category = "FC_PROBLEM:${item.category}",
-                                                japanese = item.japanese,
-                                                romaji = item.romaji,
-                                                bangla = item.bangla
-                                            )
-                                        )
-                                    }
-                                    Unit
-                                }
-                            }
-                            VocabItemRow(
-                                item = item,
-                                isBookmarked = isBookmarked,
-                                isSpeaking = isThisSpeaking,
-                                onSpeak = onSpeakItem,
-                                onToggleBookmark = onBookmarkItem
+                        Text(
+                            text = "${lessonFilteredList.size} WORDS · ছবি ও বাংলা অর্থ",
+                            fontSize = 11.sp,
+                            fontWeight = FontWeight.Bold,
+                            color = DopamineAmber,
+                            letterSpacing = 0.8.sp
+                        )
+
+                        Row(horizontalArrangement = Arrangement.spacedBy(6.dp)) {
+                            FilterChipItem(
+                                label = "ছবি কার্ড",
+                                isSelected = isPictureGridMode,
+                                onClick = { isPictureGridMode = true }
+                            )
+                            FilterChipItem(
+                                label = "তালিকা",
+                                isSelected = !isPictureGridMode,
+                                onClick = { isPictureGridMode = false }
                             )
                         }
                     }
+
+                    if (isPictureGridMode) {
+                        LazyVerticalGrid(
+                            columns = GridCells.Fixed(2),
+                            verticalArrangement = Arrangement.spacedBy(10.dp),
+                            horizontalArrangement = Arrangement.spacedBy(10.dp),
+                            contentPadding = PaddingValues(bottom = 24.dp),
+                            modifier = Modifier.fillMaxSize()
+                        ) {
+                            itemsIndexed(
+                                items = lessonFilteredList,
+                                key = { _, item -> item.id },
+                                contentType = { _, _ -> "vocab_picture_card" }
+                            ) { index, item ->
+                                val isBookmarked = bookmarkedIds.contains(item.id)
+                                val isThisSpeaking = isSpeaking && activeSpeakingId == item.id
+                                val visualSpec = remember(item.id) { repository.getVocabVisual(item.id) }
+                                val onSpeakItem = remember(item.id) {
+                                    {
+                                        activeSpeakingId = item.id
+                                        ttsManager.speak(item.audioPhrase ?: item.japanese)
+                                    }
+                                }
+                                val onBookmarkItem = remember(item.id, userId) {
+                                    {
+                                        coroutineScope.launch {
+                                            firestoreRepository.toggleBookmark(
+                                                Bookmark(
+                                                    bookmarkId = "fp_${item.id}",
+                                                    userId = userId,
+                                                    itemId = item.id,
+                                                    category = "FC_PROBLEM:${item.category}",
+                                                    japanese = item.japanese,
+                                                    romaji = item.romaji,
+                                                    bangla = item.bangla
+                                                )
+                                            )
+                                        }
+                                        Unit
+                                    }
+                                }
+                                VocabPictureGridCard(
+                                    item = item,
+                                    visualSpec = visualSpec,
+                                    isBookmarked = isBookmarked,
+                                    isSpeaking = isThisSpeaking,
+                                    onCardClick = { spotlightIndex = index },
+                                    onSpeak = onSpeakItem,
+                                    onToggleBookmark = onBookmarkItem
+                                )
+                            }
+                        }
+                    } else {
+                        LazyColumn(
+                            verticalArrangement = Arrangement.spacedBy(8.dp),
+                            contentPadding = PaddingValues(bottom = 24.dp),
+                            modifier = Modifier.fillMaxSize()
+                        ) {
+                            lazyListItemsIndexed(
+                                items = lessonFilteredList,
+                                key = { _, item -> item.id },
+                                contentType = { _, _ -> "vocab_row" }
+                            ) { index, item ->
+                                val isBookmarked = bookmarkedIds.contains(item.id)
+                                val isThisSpeaking = isSpeaking && activeSpeakingId == item.id
+                                val visualSpec = remember(item.id) { repository.getVocabVisual(item.id) }
+                                val onSpeakItem = remember(item.id) {
+                                    {
+                                        activeSpeakingId = item.id
+                                        ttsManager.speak(item.audioPhrase ?: item.japanese)
+                                    }
+                                }
+                                val onBookmarkItem = remember(item.id, userId) {
+                                    {
+                                        coroutineScope.launch {
+                                            firestoreRepository.toggleBookmark(
+                                                Bookmark(
+                                                    bookmarkId = "fp_${item.id}",
+                                                    userId = userId,
+                                                    itemId = item.id,
+                                                    category = "FC_PROBLEM:${item.category}",
+                                                    japanese = item.japanese,
+                                                    romaji = item.romaji,
+                                                    bangla = item.bangla
+                                                )
+                                            )
+                                        }
+                                        Unit
+                                    }
+                                }
+                                VocabItemRow(
+                                    item = item,
+                                    visualSpec = visualSpec,
+                                    isBookmarked = isBookmarked,
+                                    isSpeaking = isThisSpeaking,
+                                    onRowClick = { spotlightIndex = index },
+                                    onSpeak = onSpeakItem,
+                                    onToggleBookmark = onBookmarkItem
+                                )
+                            }
+                        }
+                    }
                 }
+                }
+
+                spotlightIndex?.let { idx ->
+                    VocabPictureSpotlightDialog(
+                        items = lessonFilteredList,
+                        currentIndex = idx,
+                        visualLookup = { id -> repository.getVocabVisual(id) },
+                        bookmarkedIds = bookmarkedIds,
+                        isSpeaking = isSpeaking,
+                        onIndexChange = { newIdx -> spotlightIndex = newIdx },
+                        onSpeak = { item ->
+                            activeSpeakingId = item.id
+                            ttsManager.speak(item.audioPhrase ?: item.japanese)
+                        },
+                        onToggleBookmark = { item ->
+                            coroutineScope.launch {
+                                firestoreRepository.toggleBookmark(
+                                    Bookmark(
+                                        bookmarkId = "fp_${item.id}",
+                                        userId = userId,
+                                        itemId = item.id,
+                                        category = "FC_PROBLEM:${item.category}",
+                                        japanese = item.japanese,
+                                        romaji = item.romaji,
+                                        bangla = item.bangla
+                                    )
+                                )
+                            }
+                        },
+                        onDismiss = { spotlightIndex = null }
+                    )
                 }
             }
         }
@@ -401,6 +512,7 @@ fun VocabHubScreen(
                     topBar = {
                         DopamineTopBar(
                             title = "Vocabulary",
+                            subtitle = "ছবি দেখে ভোকাবুলারি শিখুন • ২৫টি লেসন",
                             onBackClick = onBack,
                             centerTitle = true
                         )
@@ -462,9 +574,13 @@ fun VocabItemRow(
     isSpeaking: Boolean,
     onSpeak: () -> Unit,
     onToggleBookmark: () -> Unit,
-    modifier: Modifier = Modifier
+    modifier: Modifier = Modifier,
+    visualSpec: VocabVisualSpec? = null,
+    onRowClick: (() -> Unit)? = null
 ) {
     Surface(
+        onClick = { onRowClick?.invoke() },
+        enabled = onRowClick != null,
         modifier = modifier.fillMaxWidth(),
         shape = RoundedCornerShape(14.dp),
         color = DopamineCard,
@@ -473,40 +589,43 @@ fun VocabItemRow(
         Row(
             modifier = Modifier
                 .fillMaxWidth()
-                .padding(14.dp),
+                .padding(12.dp),
             verticalAlignment = Alignment.CenterVertically
         ) {
+            if (visualSpec != null) {
+                VocabPictureCardArt(
+                    spec = visualSpec,
+                    cornerRadius = 12.dp,
+                    isCompact = true,
+                    showCaptionPill = false,
+                    modifier = Modifier.size(62.dp)
+                )
+                Spacer(modifier = Modifier.width(12.dp))
+            }
+
             Column(modifier = Modifier.weight(1f)) {
-                Row(verticalAlignment = Alignment.CenterVertically) {
-                    Text(
-                        text = item.japanese,
-                        fontSize = 20.sp,
-                        fontWeight = FontWeight.Bold,
-                        color = DopamineTextPrimary
-                    )
-                    Spacer(modifier = Modifier.width(8.dp))
-                    Text(
-                        text = item.romaji,
-                        fontSize = 13.sp,
-                        fontWeight = FontWeight.SemiBold,
-                        color = DopamineAmber
-                    )
-                }
-                Spacer(modifier = Modifier.height(4.dp))
+                Text(
+                    text = item.japanese,
+                    fontSize = 18.sp,
+                    fontWeight = FontWeight.Bold,
+                    color = DopamineTextPrimary
+                )
+                Text(
+                    text = item.romaji,
+                    fontSize = 12.5.sp,
+                    fontWeight = FontWeight.SemiBold,
+                    color = DopamineAmber
+                )
+                Spacer(modifier = Modifier.height(3.dp))
                 Text(
                     text = item.bangla,
                     fontSize = 14.sp,
                     color = DopamineEmerald,
                     fontWeight = FontWeight.Medium
                 )
-                if (!item.english.isNullOrBlank()) {
-                    Text(
-                        text = item.english,
-                        fontSize = 11.sp,
-                        color = DopamineTextSecondary
-                    )
-                }
             }
+
+            Spacer(modifier = Modifier.width(8.dp))
 
             Row(verticalAlignment = Alignment.CenterVertically) {
                 AudioSpeakerButton(

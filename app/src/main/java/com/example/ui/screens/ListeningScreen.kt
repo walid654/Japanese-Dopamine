@@ -28,7 +28,6 @@ import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
-import com.example.data.model.CdScriptLine
 import com.example.data.model.CdTrackInfo
 import com.example.data.repository.JapaneseContentRepository
 import com.example.ui.components.AmbientBottomGradientBackground
@@ -41,27 +40,6 @@ import kotlinx.coroutines.Job
 import kotlinx.coroutines.delay
 import kotlinx.coroutines.launch
 
-private sealed interface ListeningScriptRow {
-    val rowKey: String
-    val contentType: String
-
-    data class VisualCard(
-        val visualKey: String,
-        override val rowKey: String
-    ) : ListeningScriptRow {
-        override val contentType: String = "n5_visual_card"
-    }
-
-    data class ScriptLine(
-        val index: Int,
-        val line: CdScriptLine,
-        val isAnswerLine: Boolean,
-        override val rowKey: String
-    ) : ListeningScriptRow {
-        override val contentType: String = "script_line"
-    }
-}
-
 @Composable
 fun ListeningScreen(
     repository: JapaneseContentRepository,
@@ -72,8 +50,8 @@ fun ListeningScreen(
     val context = LocalContext.current
 
     var selectedTrack by remember { mutableStateOf<CdTrackInfo?>(null) }
+    var showN5Quiz by remember { mutableStateOf(false) }
     val isTtsSpeaking by ttsManager.isSpeaking.collectAsState()
-    val currentSpeakingText by ttsManager.currentSpeakingText.collectAsState()
 
     var playbackSpeed by remember { mutableFloatStateOf(1.0f) }
 
@@ -85,26 +63,15 @@ fun ListeningScreen(
     var currentPositionMs by remember { mutableIntStateOf(0) }
     var durationMs by remember { mutableIntStateOf(1) }
 
-    // Sequential TTS playback state for N5 tracks without bundled MP3 files
+    // Sequential TTS playback state for tracks without bundled MP3 files
     var ttsSequenceJob by remember { mutableStateOf<Job?>(null) }
     var isTtsSequencePlaying by remember { mutableStateOf(false) }
     var ttsSequenceTrackId by remember { mutableStateOf<String?>(null) }
     var activeScriptLineIndex by remember { mutableIntStateOf(-1) }
     var singleLineSpeakIndex by remember { mutableIntStateOf(-1) }
-    val selectedN5Answers = remember { mutableStateMapOf<String, Int>() }
 
     val cdTracks = remember {
         repository.getCdTracks(descending = false)
-    }
-
-    // Pre-cache N5 listening script lines silently when online so offline playback works
-    LaunchedEffect(cdTracks) {
-        val n5Lines = cdTracks.filter { it.cdNumber >= 88 }
-            .flatMap { it.script }
-            .map { it.japanese }
-        if (n5Lines.isNotEmpty()) {
-            ttsManager.preCachePhrases(n5Lines)
-        }
     }
 
     // Clear single-line highlight once TTS finishes speaking
@@ -267,31 +234,17 @@ fun ListeningScreen(
         ttsManager.stop()
     }
 
-    if (selectedTrack != null) {
+    if (showN5Quiz) {
+        N5ListeningQuizScreen(
+            repository = repository,
+            onBack = { showN5Quiz = false },
+            modifier = modifier
+        )
+    } else if (selectedTrack != null) {
         val track = selectedTrack!!
         val hasRawAudio = remember(track.id) {
             track.audioResId != 0 ||
                 context.resources.getIdentifier(track.resName, "raw", context.packageName) != 0
-        }
-        val scriptDisplayRows = remember(track.id) {
-            buildList {
-                track.script.forEachIndexed { index, line ->
-                    val visualKey = if (track.cdNumber >= 88) {
-                        detectN5QuestionVisualKey(line.speaker)
-                    } else null
-                    if (visualKey != null) {
-                        add(ListeningScriptRow.VisualCard(visualKey, "${track.id}_vis_${index}_$visualKey"))
-                    }
-                    add(
-                        ListeningScriptRow.ScriptLine(
-                            index = index,
-                            line = line,
-                            isAnswerLine = line.speaker.contains("（こたえ）"),
-                            rowKey = "${track.id}_line_$index"
-                        )
-                    )
-                }
-            }
         }
         val isThisPlaying = if (hasRawAudio) {
             (currentTrackId == track.id && isPlaying)
@@ -314,13 +267,8 @@ fun ListeningScreen(
 
             Scaffold(
                 topBar = {
-                    val topTitle = if (track.cdNumber >= 88) {
-                        "N5 Listening ${track.cdNumber - 87}"
-                    } else {
-                        "CD ${track.cdNumber}"
-                    }
                     DopamineTopBar(
-                        title = topTitle,
+                        title = "CD ${track.cdNumber}",
                         subtitle = track.lesson,
                         onBackClick = {
                             stopPlayback()
@@ -391,7 +339,7 @@ fun ListeningScreen(
                         }
                     }
 
-                    if (scriptDisplayRows.isNotEmpty()) {
+                    if (track.script.isNotEmpty()) {
                         item(key = "script_header_${track.id}", contentType = "script_header") {
                             Text(
                                 text = "SCRIPT & BANGLA MEANING",
@@ -404,24 +352,11 @@ fun ListeningScreen(
                         }
 
                         items(
-                            items = scriptDisplayRows,
-                            key = { it.rowKey },
-                            contentType = { it.contentType }
-                        ) { row ->
-                            when (row) {
-                                is ListeningScriptRow.VisualCard -> {
-                                    N5QuestionVisualCard(
-                                        questionKey = row.visualKey,
-                                        selectedOption = selectedN5Answers[row.visualKey],
-                                        onSelectOption = remember(row.visualKey) {
-                                            { chosen -> selectedN5Answers[row.visualKey] = chosen }
-                                        }
-                                    )
-                                }
-                                is ListeningScriptRow.ScriptLine -> {
-                                    val index = row.index
-                                    val line = row.line
-                                    val isAnswerLine = row.isAnswerLine
+                            items = track.script.mapIndexed { idx, line -> idx to line },
+                            key = { (index, _) -> "${track.id}_line_$index" },
+                            contentType = { "script_line" }
+                        ) { (index, line) ->
+                            val isAnswerLine = line.speaker.contains("（こたえ）")
                             val isLineSpeaking =
                                 (isTtsSequencePlaying && ttsSequenceTrackId == track.id && activeScriptLineIndex == index) ||
                                     (isTtsSpeaking && !isTtsSequencePlaying && singleLineSpeakIndex == index)
@@ -487,8 +422,6 @@ fun ListeningScreen(
                                     )
                                 }
                             }
-                                }
-                            }
                         }
                     }
                 }
@@ -525,21 +458,28 @@ fun ListeningScreen(
                         key = { it.id },
                         contentType = { "cd_box" }
                     ) { track ->
-                        val isN5Track = track.cdNumber >= 88
-                        val boxTitle = if (isN5Track) {
-                            "N5 Listening ${track.cdNumber - 87}"
-                        } else {
-                            "CD ${track.cdNumber}"
-                        }
                         val badgeLabel = remember(track.id) {
                             if (track.cdNumber in CDS_WITH_VISUALS) "${track.lesson} • ছবি" else track.lesson
                         }
                         StackedModuleBox(
-                            title = boxTitle,
+                            title = "CD ${track.cdNumber}",
                             badge = badgeLabel,
                             iconText = "${track.cdNumber}",
                             onClick = remember(track.id) { { selectedTrack = track } },
                             modifier = Modifier.testTag("cd_box_${track.cdNumber}")
+                        )
+                    }
+
+                    item(key = "n5_listening_quiz", contentType = "cd_box") {
+                        StackedModuleBox(
+                            title = "N5 Listening Quiz",
+                            badge = "অধ্যায় ১–৪ • ২৪টি প্রশ্ন",
+                            iconText = "N5",
+                            onClick = {
+                                stopPlayback()
+                                showN5Quiz = true
+                            },
+                            modifier = Modifier.testTag("n5_listening_quiz_box")
                         )
                     }
                 }

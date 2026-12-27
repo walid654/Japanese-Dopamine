@@ -1,0 +1,250 @@
+[
+  {
+    "chapter": 1,
+    "titleBn": "অধ্যায় ১",
+    "titleJp": "もんだい 1",
+    "subtitleBn": "কথোপকথন শুনে সঠিক ছবি/উত্তর বাছাই (৭টি প্রশ্ন)",
+    "questions": [
+      {
+        "id": "m1_q1",
+        "chapter": 1,
+        "number": 1,
+        "optionCount": 4,
+        "correctOption": 2,
+        "audioResName": "n5_quiz_m1_q1",
+        "imageResName": "n5_quiz_m1_q1"
+      },
+      {
+        "id": "m1_q2",
+        "chapter": 1,
+        "number": 2,
+        "optionCount": 4,
+        "correctOption": 4,
+        "audioResName": "n5_quiz_m1_q2",
+        "imageResName": "n5_quiz_m1_q2"
+      },
+      {
+        "id": "m1_q3",
+        "chapter": 1,
+        "number": 3,
+        "optionCount": 4,
+        "correctOption": 4,
+        "audioResName": "n5_quiz_m1_q3",
+        "imageResName": "n5_quiz_m1_q3"
+      },
+      {
+        "id": "m1_q4",
+        "chapter": 1,
+        "number": 4,
+        "optionCount": 4,
+        "correctOption": 3,
+        "audioResName": "n5_quiz_m1_q4",
+        "imageResName": "n5_quiz_m1_q4"
+      },
+      {
+        "id": "m1_q5",
+        "chapter": 1,
+        "number": 5,
+        "optionCount": 4,
+        "correctOption": 1,
+        "audioResName": "n5_quiz_m1_q5",
+        "imageResName": "n5_quiz_m1_q5"
+      },
+      {
+        "id": "m1_q6",
+        "chapter": 1,
+        "number": 6,
+        "optionCount": 4,
+        "correctOption": 3,
+        "audioResName": "n5_quiz_m1_q6",
+        "imageResName": "n5_quiz_m1_q6"
+      },
+      {
+        "id": "m1_q7",
+        "chapter": 1,
+        "number": 7,
+        "optionCount": 4,
+        "correctOption": 2,
+        "audioResName": "n5_quiz_m1_q7",
+        "imageResName": "n5_quiz_m1_q7"
+      }
+    ]
+  },
+  {
+    "chapter": 2,
+    "titleBn": "অধ্যায় ২",
+    "titleJp": "もんだい 2",
+    "subtitleBn": "দৃশ্যপট ও সংলাপ শুনে সঠিক উত্তর বাছাই (৬টি প্রশ্ন)",
+    "questions": [
+      {
+        "id": "m2_q1",
+        "chapter": 2,
+        "number": 1,
+        "optionCount": 4,
+        "correctOption": 1,
+        "audioResName": "n5_quiz_m2_q1",
+        "imageResName": "n5_quiz_m2_q1"
+      },
+      {
+        "id": "m2_q2",
+        "chapter": 2,
+        "number": 2,
+        "optionCount": 4,
+        "correctOption": 3,
+        "audioResName": "n5_quiz_m2_q2",
+        "imageResName": "n5_quiz_m2_q2"
+      },
+      {
+        "id": "m2_q3",
+        "chapter": 2,
+        "number": 3,
+        "optionCount": 4,
+        "correctOption": 1,
+        "audioResName": "n5_quiz_m2_q3",
+        "imageResName": "n5_quiz_m2_q3"
+      },
+      {
+        "id": "m2_q4",
+        "chapter": 2,
+        "number": 4,
+        "optionCount": 4,
+        "correctOption": 2,
+        "audioResName": "n5_quiz_m2_q4",
+        "imageResName": "n5_quiz_m2_q4"
+      },
+      {
+        "id": "m2_q5",
+        "chapter": 2,
+        "number": 5,
+        "optionCount": 4,
+        "correctOption": 3,
+        "audioResName": "n5_quiz_m2_q5",
+        "imageResName": "n5_quiz_m2_q5"
+      },
+      {
+        "id": "m2_q6",
+        "chapter": 2,
+        "number": 6,
+        "optionCount": 4,
+        "correctOption": 4,
+        "audioResName": "n5_quiz_m2_q6",
+        "imageResName": "n5_quiz_m2_q6"
+      }
+    ]
+  },
+  {
+    "chapter": 3,
+    "titleBn": "অধ্যায় ৩",
+    "titleJp": "もんだい 3",
+    "subtitleBn": "ছবি দেখে ও পরিস্থিতি শুনে সঠিক কথা বাছাই (৫টি প্রশ্ন)",
+    "questions": [
+      {
+        "id": "m3_q1",
+        "chapter": 3,
+        "number": 1,
+        "optionCount": 3,
+        "correctOption": 2,
+        "audioResName": "n5_quiz_m3_q1",
+        "imageResName": "n5_quiz_m3_q1"
+      },
+      {
+        "id": "m3_q2",
+        "chapter": 3,
+        "number": 2,
+        "optionCount": 3,
+        "correctOption": 3,
+        "audioResName": "n5_quiz_m3_q2",
+        "imageResName": "n5_quiz_m3_q2"
+      },
+      {
+        "id": "m3_q3",
+        "chapter": 3,
+        "number": 3,
+        "optionCount": 3,
+        "correctOption": 2,
+        "audioResName": "n5_quiz_m3_q3",
+        "imageResName": "n5_quiz_m3_q3"
+      },
+      {
+        "id": "m3_q4",
+        "chapter": 3,
+        "number": 4,
+        "optionCount": 3,
+        "correctOption": 1,
+        "audioResName": "n5_quiz_m3_q4",
+        "imageResName": "n5_quiz_m3_q4"
+      },
+      {
+        "id": "m3_q5",
+        "chapter": 3,
+        "number": 5,
+        "optionCount": 3,
+        "correctOption": 3,
+        "audioResName": "n5_quiz_m3_q5",
+        "imageResName": "n5_quiz_m3_q5"
+      }
+    ]
+  },
+  {
+    "chapter": 4,
+    "titleBn": "অধ্যায় ৪",
+    "titleJp": "もんだい 4",
+    "subtitleBn": "প্রশ্ন শুনে তাৎক্ষণিক সঠিক উত্তর বাছাই (৬টি প্রশ্ন)",
+    "questions": [
+      {
+        "id": "m4_q1",
+        "chapter": 4,
+        "number": 1,
+        "optionCount": 3,
+        "correctOption": 1,
+        "audioResName": "n5_quiz_m4_q1",
+        "imageResName": null
+      },
+      {
+        "id": "m4_q2",
+        "chapter": 4,
+        "number": 2,
+        "optionCount": 3,
+        "correctOption": 2,
+        "audioResName": "n5_quiz_m4_q2",
+        "imageResName": null
+      },
+      {
+        "id": "m4_q3",
+        "chapter": 4,
+        "number": 3,
+        "optionCount": 3,
+        "correctOption": 1,
+        "audioResName": "n5_quiz_m4_q3",
+        "imageResName": null
+      },
+      {
+        "id": "m4_q4",
+        "chapter": 4,
+        "number": 4,
+        "optionCount": 3,
+        "correctOption": 3,
+        "audioResName": "n5_quiz_m4_q4",
+        "imageResName": null
+      },
+      {
+        "id": "m4_q5",
+        "chapter": 4,
+        "number": 5,
+        "optionCount": 3,
+        "correctOption": 1,
+        "audioResName": "n5_quiz_m4_q5",
+        "imageResName": null
+      },
+      {
+        "id": "m4_q6",
+        "chapter": 4,
+        "number": 6,
+        "optionCount": 3,
+        "correctOption": 2,
+        "audioResName": "n5_quiz_m4_q6",
+        "imageResName": null
+      }
+    ]
+  }
+]

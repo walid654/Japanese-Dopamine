@@ -46,7 +46,7 @@ html_template = '''<!DOCTYPE html>
   <style>
     :root {
       --bg: #09080E;
-      --card-bg: #14121B;
+      --card-bg: #161822;
       --card-elevated: #1E1A2B;
       --card-border: #2C253D;
       --primary: #FF2E55;
@@ -105,7 +105,6 @@ html_template = '''<!DOCTYPE html>
       flex-direction: column;
       position: relative;
       background: var(--bg);
-      box-shadow: 0 0 50px rgba(0,0,0,0.5);
     }
 
     /* Screen management */
@@ -132,13 +131,12 @@ html_template = '''<!DOCTYPE html>
       align-items: center;
       justify-content: space-between;
       padding: 12px 16px;
-      background: rgba(14, 12, 22, 0.85);
-      backdrop-filter: blur(14px);
+      background: #161822;
       border-bottom: 1px solid var(--card-border);
     }
 
     body.light-theme .app-topbar {
-      background: rgba(255, 255, 255, 0.9);
+      background: #FFFFFF;
       border-bottom-color: var(--card-border);
     }
 
@@ -211,15 +209,14 @@ html_template = '''<!DOCTYPE html>
       width: 44px;
       height: 44px;
       border-radius: 50%;
-      background: var(--card-elevated);
-      border: 1.5px solid var(--primary);
+      background: var(--card-bg);
+      border: 1px solid var(--primary);
       display: flex;
       align-items: center;
       justify-content: center;
       font-weight: 900;
       font-size: 18px;
       color: var(--primary);
-      box-shadow: 0 0 15px var(--primary-glow);
       cursor: pointer;
     }
 
@@ -232,7 +229,8 @@ html_template = '''<!DOCTYPE html>
       padding: 16px;
       position: relative;
       overflow: hidden;
-      background: linear-gradient(135deg, rgba(255, 46, 85, 0.08) 0%, var(--card-bg) 60%);
+      content-visibility: auto;
+      contain-intrinsic-size: 0 200px;
     }
 
     .countdown-watermark {
@@ -295,6 +293,8 @@ html_template = '''<!DOCTYPE html>
       flex-direction: column;
       justify-content: space-between;
       height: 66px;
+      content-visibility: auto;
+      contain-intrinsic-size: 0 200px;
     }
 
     .stat-title {
@@ -345,8 +345,8 @@ html_template = '''<!DOCTYPE html>
 
     /* Hero Module Card (1. হিরাগানা কাতাকানা) */
     .hero-module-card {
-      background: linear-gradient(135deg, var(--card-elevated) 0%, var(--card-bg) 100%);
-      border: 1.5px solid rgba(0, 230, 118, 0.45);
+      background: var(--card-bg);
+      border: 1px solid rgba(0, 230, 118, 0.45);
       border-radius: 22px;
       padding: 18px;
       position: relative;
@@ -354,7 +354,8 @@ html_template = '''<!DOCTYPE html>
       display: flex;
       align-items: center;
       overflow: hidden;
-      box-shadow: 0 4px 20px rgba(0, 230, 118, 0.1);
+      content-visibility: auto;
+      contain-intrinsic-size: 0 200px;
       transition: transform 0.2s ease, border-color 0.2s ease;
     }
 
@@ -430,7 +431,7 @@ html_template = '''<!DOCTYPE html>
     }
 
     .module-card {
-      background: linear-gradient(135deg, var(--card-elevated) 0%, var(--card-bg) 100%);
+      background: var(--card-bg);
       border: 1px solid var(--card-border);
       border-radius: 18px;
       padding: 14px;
@@ -441,6 +442,8 @@ html_template = '''<!DOCTYPE html>
       position: relative;
       overflow: hidden;
       cursor: pointer;
+      content-visibility: auto;
+      contain-intrinsic-size: 0 200px;
       transition: transform 0.2s ease, border-color 0.2s ease;
     }
 
@@ -521,6 +524,8 @@ html_template = '''<!DOCTYPE html>
       align-items: center;
       justify-content: space-between;
       cursor: pointer;
+      content-visibility: auto;
+      contain-intrinsic-size: 0 200px;
     }
 
     .bookmarks-bar:active {
@@ -579,7 +584,6 @@ html_template = '''<!DOCTYPE html>
       background: var(--primary);
       color: #fff;
       border-color: var(--primary);
-      box-shadow: 0 2px 10px var(--primary-glow);
     }
 
     /* Item Card Lists */
@@ -599,6 +603,8 @@ html_template = '''<!DOCTYPE html>
       align-items: center;
       justify-content: space-between;
       gap: 12px;
+      content-visibility: auto;
+      contain-intrinsic-size: 0 200px;
     }
 
     .item-main-content {
@@ -656,7 +662,6 @@ html_template = '''<!DOCTYPE html>
       transform: scale(1.15);
       background: var(--primary);
       color: #fff;
-      box-shadow: 0 0 15px var(--primary-glow);
     }
 
     .star-btn {
@@ -688,12 +693,13 @@ html_template = '''<!DOCTYPE html>
       display: flex;
       flex-direction: column;
       gap: 12px;
+      content-visibility: auto;
+      contain-intrinsic-size: 0 200px;
       transition: border-color 0.2s ease;
     }
 
     .cd-card.playing {
       border-color: var(--primary);
-      box-shadow: 0 4px 20px var(--primary-glow);
     }
 
     .cd-header-row {
@@ -760,7 +766,6 @@ html_template = '''<!DOCTYPE html>
     .cd-card.playing .cd-play-btn {
       background: var(--primary);
       color: #fff;
-      box-shadow: 0 0 15px var(--primary-glow);
     }
 
     /* Player Seekbar & Controls */
@@ -840,12 +845,15 @@ html_template = '''<!DOCTYPE html>
 
     .script-line-card {
       background: var(--card-elevated);
+      border: 1px solid var(--card-border);
       border-radius: 12px;
       padding: 10px 12px;
       display: flex;
       align-items: center;
       justify-content: space-between;
       gap: 10px;
+      content-visibility: auto;
+      contain-intrinsic-size: 0 200px;
     }
 
     .script-speaker {
@@ -920,9 +928,8 @@ html_template = '''<!DOCTYPE html>
       width: 100%;
       height: 100%;
       border-radius: 26px;
-      background: linear-gradient(135deg, var(--card-elevated) 0%, var(--card-bg) 100%);
-      border: 1.5px solid var(--primary);
-      box-shadow: 0 10px 30px var(--primary-glow);
+      background: var(--card-bg);
+      border: 1px solid var(--primary);
       backface-visibility: hidden;
       display: flex;
       flex-direction: column;
@@ -934,7 +941,6 @@ html_template = '''<!DOCTYPE html>
     .fc-face.back {
       transform: rotateY(180deg);
       border-color: var(--accent-green);
-      box-shadow: 0 10px 30px rgba(0, 230, 118, 0.2);
     }
 
     .fc-main-jp {
@@ -1088,6 +1094,8 @@ html_template = '''<!DOCTYPE html>
       position: relative;
       aspect-ratio: 0.94;
       cursor: pointer;
+      content-visibility: auto;
+      contain-intrinsic-size: 0 200px;
     }
 
     .stacked-box-front {
@@ -1243,6 +1251,48 @@ html_template = '''<!DOCTYPE html>
 
     .lesson-action-btn:active {
       transform: scale(0.97);
+    }
+
+    .pagination-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      margin: 14px 16px 6px 16px;
+      padding: 10px 14px;
+      background: var(--card-bg);
+      border: 1px solid var(--card-border);
+      border-radius: 14px;
+    }
+
+    .pagination-btn {
+      padding: 8px 14px;
+      border-radius: 10px;
+      background: var(--card-elevated);
+      border: 1px solid var(--card-border);
+      color: var(--text-main);
+      font-size: 12.5px;
+      font-weight: 700;
+      cursor: pointer;
+      min-height: 38px;
+    }
+
+    .pagination-btn:disabled {
+      opacity: 0.4;
+      cursor: default;
+    }
+
+    .pagination-btn:not(:disabled):active {
+      background: var(--primary);
+      border-color: var(--primary);
+      color: #fff;
+    }
+
+    .pagination-info {
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--text-muted);
+      text-align: center;
     }
   </style>
 </head>
@@ -1462,11 +1512,12 @@ html_template = '''<!DOCTYPE html>
         </div>
 
         <div class="search-input-box">
-          <input type="text" class="search-input" id="vocabSearchInput" placeholder="Search Japanese, Romaji, or Bangla..." oninput="renderVocabList()">
+          <input type="text" class="search-input" id="vocabSearchInput" placeholder="Search Japanese, Romaji, or Bangla..." oninput="vocabPage = 1; renderVocabList();">
         </div>
 
         <div id="vocabLessonCountLabel" style="padding:0 16px 8px 16px; font-size:11px; font-weight:800; color:var(--accent-yellow); letter-spacing:0.8px;"></div>
         <div class="items-list" id="vocabItemsList"></div>
+        <div id="vocabPagination"></div>
       </div>
 
       <div id="vocabMasterQuizPlaceholder" style="display:none; padding:24px;">
@@ -1534,7 +1585,7 @@ html_template = '''<!DOCTYPE html>
       </div>
 
       <div class="search-input-box">
-        <input type="text" class="search-input" id="kanjiSearchInput" placeholder="Search Kanji, Onyomi/Kunyomi, or Bangla..." oninput="renderKanjiList()">
+        <input type="text" class="search-input" id="kanjiSearchInput" placeholder="Search Kanji, Onyomi/Kunyomi, or Bangla..." oninput="kanjiPage = 1; renderKanjiList();">
       </div>
 
       <div class="chip-scroll-row" id="kanjiRangeChips">
@@ -1547,6 +1598,7 @@ html_template = '''<!DOCTYPE html>
       </div>
 
       <div class="items-list" id="kanjiItemsList"></div>
+      <div id="kanjiPagination"></div>
     </div>
 
 
@@ -1564,7 +1616,7 @@ html_template = '''<!DOCTYPE html>
       </div>
 
       <div class="search-input-box">
-        <input type="text" class="search-input" id="listeningSearchInput" placeholder="Search CD number (e.g. 87), lesson, or topic..." oninput="renderCdList()">
+        <input type="text" class="search-input" id="listeningSearchInput" placeholder="Search CD number (e.g. 87), lesson, or topic..." oninput="cdPage = 1; renderCdList();">
       </div>
 
       <div style="display:flex; justify-content:space-between; align-items:center; padding:0 16px 8px 16px;">
@@ -1575,6 +1627,7 @@ html_template = '''<!DOCTYPE html>
       <div class="chip-scroll-row" id="cdLessonChips"></div>
 
       <div class="items-list" id="cdTracksList"></div>
+      <div id="cdPagination"></div>
     </div>
 
 
@@ -1592,7 +1645,7 @@ html_template = '''<!DOCTYPE html>
       </div>
 
       <div class="search-input-box">
-        <input type="text" class="search-input" id="interviewSearchInput" placeholder="Search interview questions in Bangla or Japanese..." oninput="renderInterviewList()">
+        <input type="text" class="search-input" id="interviewSearchInput" placeholder="Search interview questions in Bangla or Japanese..." oninput="interviewPage = 1; renderInterviewList();">
       </div>
 
       <div class="chip-scroll-row" id="interviewCatChips">
@@ -1604,6 +1657,7 @@ html_template = '''<!DOCTYPE html>
       </div>
 
       <div class="items-list" id="interviewItemsList"></div>
+      <div id="interviewPagination"></div>
     </div>
 
 
@@ -1638,6 +1692,7 @@ html_template = '''<!DOCTYPE html>
       </div>
 
       <div class="items-list" id="bookmarksItemsList" style="margin-top:12px;"></div>
+      <div id="bookmarksPagination"></div>
     </div>
 
 
@@ -1777,6 +1832,59 @@ html_template = '''<!DOCTYPE html>
     let playingCdNumber = null;
     let cdPlaybackSpeed = 1.0;
     let selectedInterviewCat = 'All';
+
+    // Pagination State (Max 20 items per page for smooth WebView scrolling)
+    const PAGE_SIZE = 20;
+    let vocabPage = 1;
+    let kanjiPage = 1;
+    let cdPage = 1;
+    let interviewPage = 1;
+    let bookmarksPage = 1;
+
+    function buildPaginationHtml(currentPage, totalItems, fnName) {
+      if (totalItems <= PAGE_SIZE) return '';
+      const totalPages = Math.max(1, Math.ceil(totalItems / PAGE_SIZE));
+      const safePage = Math.min(Math.max(1, currentPage), totalPages);
+      const start = (safePage - 1) * PAGE_SIZE + 1;
+      const end = Math.min(totalItems, safePage * PAGE_SIZE);
+      return `
+        <div class="pagination-bar">
+          <button class="pagination-btn" ${safePage <= 1 ? 'disabled' : ''} onclick="${fnName}(${safePage - 1})">← Prev</button>
+          <div class="pagination-info">Page ${safePage} / ${totalPages} (${start}–${end} of ${totalItems})</div>
+          <button class="pagination-btn" ${safePage >= totalPages ? 'disabled' : ''} onclick="${fnName}(${safePage + 1})">Next →</button>
+        </div>
+      `;
+    }
+
+    function setVocabPage(page) {
+      vocabPage = page;
+      renderVocabList();
+      window.scrollTo(0, 0);
+    }
+
+    function setKanjiPage(page) {
+      kanjiPage = page;
+      renderKanjiList();
+      window.scrollTo(0, 0);
+    }
+
+    function setCdPage(page) {
+      cdPage = page;
+      renderCdList();
+      window.scrollTo(0, 0);
+    }
+
+    function setInterviewPage(page) {
+      interviewPage = page;
+      renderInterviewList();
+      window.scrollTo(0, 0);
+    }
+
+    function setBookmarksPage(page) {
+      bookmarksPage = page;
+      renderBookmarksList();
+      window.scrollTo(0, 0);
+    }
 
     // Flashcard State
     let fcList = [];
@@ -2136,6 +2244,7 @@ html_template = '''<!DOCTYPE html>
     function openVocabLesson(lesson) {
       activeVocabLesson = lesson;
       selectedVocabLesson = lesson;
+      vocabPage = 1;
       showVocabMasterQuiz = false;
       const inp = document.getElementById('vocabSearchInput');
       if (inp) inp.value = '';
@@ -2230,7 +2339,12 @@ html_template = '''<!DOCTYPE html>
       const countEl = document.getElementById('vocabLessonCountLabel');
       if (countEl) countEl.textContent = `${list.length} WORDS IN LESSON ${selectedVocabLesson}`;
 
-      container.innerHTML = list.map(it => {
+      const totalPages = Math.max(1, Math.ceil(list.length / PAGE_SIZE));
+      if (vocabPage > totalPages) vocabPage = totalPages;
+      if (vocabPage < 1) vocabPage = 1;
+      const pagedList = list.slice((vocabPage - 1) * PAGE_SIZE, vocabPage * PAGE_SIZE);
+
+      container.innerHTML = pagedList.map(it => {
         const isBm = bookmarks.some(b => b.id === it.id);
         return `
           <div class="item-row-card">
@@ -2247,6 +2361,9 @@ html_template = '''<!DOCTYPE html>
           </div>
         `;
       }).join('');
+
+      const pagEl = document.getElementById('vocabPagination');
+      if (pagEl) pagEl.innerHTML = buildPaginationHtml(vocabPage, list.length, 'setVocabPage');
     }
 
     // -------------------------------------------------------------
@@ -2394,6 +2511,7 @@ html_template = '''<!DOCTYPE html>
     // -------------------------------------------------------------
     function filterKanjiRange(range, btn) {
       selectedKanjiRange = range;
+      kanjiPage = 1;
       document.querySelectorAll('#kanjiRangeChips .chip-btn').forEach(b => b.classList.remove('active'));
       btn.classList.add('active');
       renderKanjiList();
@@ -2418,7 +2536,12 @@ html_template = '''<!DOCTYPE html>
         );
       }
 
-      container.innerHTML = kanji.map(it => {
+      const totalPages = Math.max(1, Math.ceil(kanji.length / PAGE_SIZE));
+      if (kanjiPage > totalPages) kanjiPage = totalPages;
+      if (kanjiPage < 1) kanjiPage = 1;
+      const pagedKanji = kanji.slice((kanjiPage - 1) * PAGE_SIZE, kanjiPage * PAGE_SIZE);
+
+      container.innerHTML = pagedKanji.map(it => {
         const isBm = bookmarks.some(b => b.id === it.id);
         return `
           <div class="item-row-card">
@@ -2437,6 +2560,9 @@ html_template = '''<!DOCTYPE html>
           </div>
         `;
       }).join('');
+
+      const pagEl = document.getElementById('kanjiPagination');
+      if (pagEl) pagEl.innerHTML = buildPaginationHtml(kanjiPage, kanji.length, 'setKanjiPage');
     }
 
     // -------------------------------------------------------------
@@ -2444,6 +2570,7 @@ html_template = '''<!DOCTYPE html>
     // -------------------------------------------------------------
     function toggleCdSort() {
       isCdDescending = !isCdDescending;
+      cdPage = 1;
       document.getElementById('sortLabelBtn').textContent = isCdDescending ? 'ডিসেন্ডিং (CD 87 → 1)' : 'অ্যাসেন্ডিং (CD 1 → 87)';
       document.getElementById('listeningSortBtn').textContent = isCdDescending ? '▼' : '▲';
       renderCdList();
@@ -2460,6 +2587,7 @@ html_template = '''<!DOCTYPE html>
 
     function selectCdLesson(lesson, btn) {
       selectedCdLesson = lesson;
+      cdPage = 1;
       document.querySelectorAll('#cdLessonChips .chip-btn').forEach(b => b.classList.remove('active'));
       btn.classList.add('active');
       renderCdList();
@@ -2485,10 +2613,16 @@ html_template = '''<!DOCTYPE html>
       list.sort((a, b) => isCdDescending ? b.cdNumber - a.cdNumber : a.cdNumber - b.cdNumber);
       document.getElementById('cdCountLabel').textContent = `মোট ${list.length}টি সিডি`;
 
-      container.innerHTML = list.map(t => {
-        const isCurrentPlaying = (playingCdNumber === t.cdNumber && !audioPlayer.paused);
+      const totalPages = Math.max(1, Math.ceil(list.length / PAGE_SIZE));
+      if (cdPage > totalPages) cdPage = totalPages;
+      if (cdPage < 1) cdPage = 1;
+      const pagedList = list.slice((cdPage - 1) * PAGE_SIZE, cdPage * PAGE_SIZE);
+
+      container.innerHTML = pagedList.map(t => {
+        const isCurrentActive = (playingCdNumber === t.cdNumber);
+        const isCurrentPlaying = (isCurrentActive && !audioPlayer.paused);
         return `
-          <div class="cd-card ${isCurrentPlaying ? 'playing active-player' : ''}" id="cdCard_${t.cdNumber}">
+          <div class="cd-card ${isCurrentPlaying ? 'playing active-player' : (isCurrentActive ? 'active-player' : '')}" id="cdCard_${t.cdNumber}">
             <div class="cd-header-row">
               <div class="cd-disc-icon">💿</div>
               <div class="cd-info-col">
@@ -2504,7 +2638,7 @@ html_template = '''<!DOCTYPE html>
                 <span id="cdCurrTime_${t.cdNumber}">00:00</span>
                 <div class="sub-controls-row">
                   <button class="sub-ctrl-btn" onclick="cdRewind(5)">-5s</button>
-                  <button class="sub-ctrl-btn" id="cdSpeedBtn_${t.cdNumber}" onclick="cycleCdSpeed(${t.cdNumber})">1x</button>
+                  <button class="sub-ctrl-btn" id="cdSpeedBtn_${t.cdNumber}" onclick="cycleCdSpeed(${t.cdNumber})">${cdPlaybackSpeed}x</button>
                   <button class="sub-ctrl-btn" onclick="cdForward(5)">+5s</button>
                 </div>
                 <span id="cdTotalTime_${t.cdNumber}">00:00</span>
@@ -2531,6 +2665,9 @@ html_template = '''<!DOCTYPE html>
           </div>
         `;
       }).join('');
+
+      const pagEl = document.getElementById('cdPagination');
+      if (pagEl) pagEl.innerHTML = buildPaginationHtml(cdPage, list.length, 'setCdPage');
     }
 
     // -------------------------------------------------------------
@@ -2538,6 +2675,7 @@ html_template = '''<!DOCTYPE html>
     // -------------------------------------------------------------
     function filterInterviewCat(cat, btn) {
       selectedInterviewCat = cat;
+      interviewPage = 1;
       document.querySelectorAll('#interviewCatChips .chip-btn').forEach(b => b.classList.remove('active'));
       btn.classList.add('active');
       renderInterviewList();
@@ -2559,7 +2697,12 @@ html_template = '''<!DOCTYPE html>
         );
       }
 
-      container.innerHTML = list.map(it => `
+      const totalPages = Math.max(1, Math.ceil(list.length / PAGE_SIZE));
+      if (interviewPage > totalPages) interviewPage = totalPages;
+      if (interviewPage < 1) interviewPage = 1;
+      const pagedList = list.slice((interviewPage - 1) * PAGE_SIZE, interviewPage * PAGE_SIZE);
+
+      container.innerHTML = pagedList.map(it => `
         <div class="item-row-card" style="flex-direction:column; align-items:flex-start; gap:8px;">
           <div style="display:flex; justify-content:space-between; width:100%; align-items:center;">
             <span class="badge-pill" style="color:var(--accent-sakura); border-color:var(--accent-sakura);">প্রশ্ন #${it.number} • ${it.categoryBn}</span>
@@ -2584,6 +2727,9 @@ html_template = '''<!DOCTYPE html>
           </div>
         </div>
       `).join('');
+
+      const pagEl = document.getElementById('interviewPagination');
+      if (pagEl) pagEl.innerHTML = buildPaginationHtml(interviewPage, list.length, 'setInterviewPage');
     }
 
     // -------------------------------------------------------------
@@ -2628,12 +2774,19 @@ html_template = '''<!DOCTYPE html>
 
     function renderBookmarksList() {
       const container = document.getElementById('bookmarksItemsList');
+      const pagEl = document.getElementById('bookmarksPagination');
       if (bookmarks.length === 0) {
         container.innerHTML = `<div style="text-align:center; padding:40px; color:var(--text-muted); font-size:14px;">কোনো বুকমার্ক সংরক্ষিত নেই। শব্দ বা কাঞ্জির পাশে ★ আইকনে ক্লিক করে সংরক্ষণ করুন।</div>`;
+        if (pagEl) pagEl.innerHTML = '';
         return;
       }
 
-      container.innerHTML = bookmarks.map(it => `
+      const totalPages = Math.max(1, Math.ceil(bookmarks.length / PAGE_SIZE));
+      if (bookmarksPage > totalPages) bookmarksPage = totalPages;
+      if (bookmarksPage < 1) bookmarksPage = 1;
+      const pagedBookmarks = bookmarks.slice((bookmarksPage - 1) * PAGE_SIZE, bookmarksPage * PAGE_SIZE);
+
+      container.innerHTML = pagedBookmarks.map(it => `
         <div class="item-row-card">
           <div class="item-main-content">
             <div class="item-jp-text">${it.japanese}</div>
@@ -2646,6 +2799,8 @@ html_template = '''<!DOCTYPE html>
           </div>
         </div>
       `).join('');
+
+      if (pagEl) pagEl.innerHTML = buildPaginationHtml(bookmarksPage, bookmarks.length, 'setBookmarksPage');
     }
 
     // -------------------------------------------------------------

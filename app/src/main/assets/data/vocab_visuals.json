@@ -1,0 +1,7914 @@
+[
+  {
+    "id": "vd_1",
+    "sceneType": "PERSON_SELF",
+    "icon": "🙋",
+    "captionBn": "আমি",
+    "theme": "SELF",
+    "subIcon": null
+  },
+  {
+    "id": "vd_2",
+    "sceneType": "PERSON_YOU",
+    "icon": "👉🧑",
+    "captionBn": "তুমি / আপনি",
+    "theme": "YOU",
+    "subIcon": null
+  },
+  {
+    "id": "vd_3",
+    "sceneType": "PERSON_OTHER",
+    "icon": "🧍",
+    "captionBn": "ঐ ব্যক্তি",
+    "theme": "OTHER",
+    "subIcon": null
+  },
+  {
+    "id": "vd_4",
+    "sceneType": "BADGE",
+    "icon": "📛",
+    "captionBn": "জনাব / জনাবা",
+    "theme": "PERSON",
+    "subIcon": null
+  },
+  {
+    "id": "vd_5",
+    "sceneType": "PERSON_CHILD",
+    "icon": "👶",
+    "captionBn": "শিশুর নামের সাথে",
+    "theme": "PERSON",
+    "subIcon": null
+  },
+  {
+    "id": "vd_6",
+    "sceneType": "GLOBE_PERSON",
+    "icon": "🌍",
+    "captionBn": "দেশের নাগরিক",
+    "theme": "COUNTRY",
+    "subIcon": null
+  },
+  {
+    "id": "vd_7",
+    "sceneType": "OBJECT",
+    "icon": "👨‍🏫",
+    "captionBn": "শিক্ষক",
+    "theme": "PERSON",
+    "subIcon": "📚"
+  },
+  {
+    "id": "vd_8",
+    "sceneType": "OBJECT",
+    "icon": "👩‍🏫",
+    "captionBn": "শিক্ষক",
+    "theme": "PERSON",
+    "subIcon": "🏫"
+  },
+  {
+    "id": "vd_9",
+    "sceneType": "OBJECT",
+    "icon": "🎓",
+    "captionBn": "ছাত্র / ছাত্রী",
+    "theme": "PERSON",
+    "subIcon": "🎒"
+  },
+  {
+    "id": "vd_10",
+    "sceneType": "OBJECT",
+    "icon": "🧑‍💼",
+    "captionBn": "কোম্পানি কর্মী",
+    "theme": "PERSON",
+    "subIcon": "🏢"
+  },
+  {
+    "id": "vd_11",
+    "sceneType": "OBJECT",
+    "icon": "👔",
+    "captionBn": "কর্মচারী",
+    "theme": "PERSON",
+    "subIcon": "💼"
+  },
+  {
+    "id": "vd_12",
+    "sceneType": "OBJECT",
+    "icon": "🏦",
+    "captionBn": "ব্যাংক কর্মী",
+    "theme": "PERSON",
+    "subIcon": "🧑‍💼"
+  },
+  {
+    "id": "vd_13",
+    "sceneType": "OBJECT",
+    "icon": "👨‍⚕️",
+    "captionBn": "ডাক্তার",
+    "theme": "PERSON",
+    "subIcon": "🏥"
+  },
+  {
+    "id": "vd_14",
+    "sceneType": "OBJECT",
+    "icon": "👩‍🔬",
+    "captionBn": "গবেষক",
+    "theme": "PERSON",
+    "subIcon": "🔬"
+  },
+  {
+    "id": "vd_15",
+    "sceneType": "OBJECT",
+    "icon": "🎓",
+    "captionBn": "বিশ্ববিদ্যালয়",
+    "theme": "PLACE",
+    "subIcon": "🏛️"
+  },
+  {
+    "id": "vd_16",
+    "sceneType": "OBJECT",
+    "icon": "🏥",
+    "captionBn": "হাসপাতাল",
+    "theme": "PLACE",
+    "subIcon": "🚑"
+  },
+  {
+    "id": "vd_17",
+    "sceneType": "QUESTION_WH",
+    "icon": "🧑",
+    "captionBn": "কে?",
+    "theme": "QUESTION",
+    "subIcon": null
+  },
+  {
+    "id": "vd_18",
+    "sceneType": "OBJECT",
+    "icon": "🎂",
+    "captionBn": "~বছর বয়স",
+    "theme": "TIME",
+    "subIcon": null
+  },
+  {
+    "id": "vd_19",
+    "sceneType": "QUESTION_WH",
+    "icon": "🎂",
+    "captionBn": "বয়স কত?",
+    "theme": "QUESTION",
+    "subIcon": null
+  },
+  {
+    "id": "vd_20",
+    "sceneType": "CHECK_YES",
+    "icon": "✅",
+    "captionBn": "হ্যাঁ",
+    "theme": "EXPR",
+    "subIcon": null
+  },
+  {
+    "id": "vd_21",
+    "sceneType": "CROSS_NO",
+    "icon": "❌",
+    "captionBn": "না",
+    "theme": "EXPR",
+    "subIcon": null
+  },
+  {
+    "id": "vd_22",
+    "sceneType": "CONVERSATION",
+    "icon": "🤝",
+    "captionBn": "প্রথম সাক্ষাৎ",
+    "theme": "GREETING",
+    "subIcon": null
+  },
+  {
+    "id": "vd_23",
+    "sceneType": "CONVERSATION",
+    "icon": "✈️",
+    "captionBn": "দেশ থেকে আসা",
+    "theme": "GREETING",
+    "subIcon": "🏠"
+  },
+  {
+    "id": "vd_24",
+    "sceneType": "CONVERSATION",
+    "icon": "🙇",
+    "captionBn": "শুভেচ্ছা",
+    "theme": "GREETING",
+    "subIcon": null
+  },
+  {
+    "id": "vd_25",
+    "sceneType": "CONVERSATION",
+    "icon": "🙋",
+    "captionBn": "মাফ করবেন...",
+    "theme": "GREETING",
+    "subIcon": null
+  },
+  {
+    "id": "vd_26",
+    "sceneType": "QUESTION_WH",
+    "icon": "📛",
+    "captionBn": "আপনার নাম?",
+    "theme": "QUESTION",
+    "subIcon": null
+  },
+  {
+    "id": "vd_27",
+    "sceneType": "CONVERSATION",
+    "icon": "👉",
+    "captionBn": "ইনি হলেন ~",
+    "theme": "GREETING",
+    "subIcon": "🧑"
+  },
+  {
+    "id": "vd_28",
+    "sceneType": "OBJECT",
+    "icon": "🇺🇸",
+    "captionBn": "আমেরিকা",
+    "theme": "COUNTRY",
+    "subIcon": null
+  },
+  {
+    "id": "vd_29",
+    "sceneType": "OBJECT",
+    "icon": "🇬🇧",
+    "captionBn": "যুক্তরাজ্য",
+    "theme": "COUNTRY",
+    "subIcon": null
+  },
+  {
+    "id": "vd_30",
+    "sceneType": "OBJECT",
+    "icon": "🇮🇳",
+    "captionBn": "ভারত",
+    "theme": "COUNTRY",
+    "subIcon": null
+  },
+  {
+    "id": "vd_31",
+    "sceneType": "OBJECT",
+    "icon": "🇮🇩",
+    "captionBn": "ইন্দোনেশিয়া",
+    "theme": "COUNTRY",
+    "subIcon": null
+  },
+  {
+    "id": "vd_32",
+    "sceneType": "OBJECT",
+    "icon": "🇰🇷",
+    "captionBn": "দক্ষিণ কোরিয়া",
+    "theme": "COUNTRY",
+    "subIcon": null
+  },
+  {
+    "id": "vd_33",
+    "sceneType": "OBJECT",
+    "icon": "🇹🇭",
+    "captionBn": "থাইল্যান্ড",
+    "theme": "COUNTRY",
+    "subIcon": null
+  },
+  {
+    "id": "vd_34",
+    "sceneType": "OBJECT",
+    "icon": "🇨🇳",
+    "captionBn": "চীন",
+    "theme": "COUNTRY",
+    "subIcon": null
+  },
+  {
+    "id": "vd_35",
+    "sceneType": "OBJECT",
+    "icon": "🇩🇪",
+    "captionBn": "জার্মানি",
+    "theme": "COUNTRY",
+    "subIcon": null
+  },
+  {
+    "id": "vd_36",
+    "sceneType": "OBJECT",
+    "icon": "🇯🇵",
+    "captionBn": "জাপান",
+    "theme": "COUNTRY",
+    "subIcon": null
+  },
+  {
+    "id": "vd_37",
+    "sceneType": "OBJECT",
+    "icon": "🇧🇷",
+    "captionBn": "ব্রাজিল",
+    "theme": "COUNTRY",
+    "subIcon": null
+  },
+  {
+    "id": "vd_38",
+    "sceneType": "POINT_NEAR",
+    "icon": "📦",
+    "captionBn": "এটা (কাছে)",
+    "theme": "POINT",
+    "subIcon": null
+  },
+  {
+    "id": "vd_39",
+    "sceneType": "POINT_MID",
+    "icon": "📦",
+    "captionBn": "সেটা (তোমার কাছে)",
+    "theme": "POINT",
+    "subIcon": null
+  },
+  {
+    "id": "vd_40",
+    "sceneType": "POINT_FAR",
+    "icon": "📦",
+    "captionBn": "ঐটা (দূরে)",
+    "theme": "POINT",
+    "subIcon": null
+  },
+  {
+    "id": "vd_41",
+    "sceneType": "POINT_NEAR",
+    "icon": "📕",
+    "captionBn": "এই জিনিসটি",
+    "theme": "POINT",
+    "subIcon": null
+  },
+  {
+    "id": "vd_42",
+    "sceneType": "POINT_MID",
+    "icon": "📕",
+    "captionBn": "সেই জিনিসটি",
+    "theme": "POINT",
+    "subIcon": null
+  },
+  {
+    "id": "vd_43",
+    "sceneType": "POINT_FAR",
+    "icon": "📕",
+    "captionBn": "ঐ জিনিসটি",
+    "theme": "POINT",
+    "subIcon": null
+  },
+  {
+    "id": "vd_44",
+    "sceneType": "OBJECT",
+    "icon": "📕",
+    "captionBn": "বই",
+    "theme": "OBJECT",
+    "subIcon": null
+  },
+  {
+    "id": "vd_45",
+    "sceneType": "OBJECT",
+    "icon": "📖",
+    "captionBn": "অভিধান",
+    "theme": "OBJECT",
+    "subIcon": "🔤"
+  },
+  {
+    "id": "vd_46",
+    "sceneType": "OBJECT",
+    "icon": "🗞️",
+    "captionBn": "ম্যাগাজিন",
+    "theme": "OBJECT",
+    "subIcon": null
+  },
+  {
+    "id": "vd_47",
+    "sceneType": "OBJECT",
+    "icon": "📰",
+    "captionBn": "সংবাদপত্র",
+    "theme": "OBJECT",
+    "subIcon": null
+  },
+  {
+    "id": "vd_48",
+    "sceneType": "OBJECT",
+    "icon": "📓",
+    "captionBn": "নোটবুক",
+    "theme": "OBJECT",
+    "subIcon": null
+  },
+  {
+    "id": "vd_49",
+    "sceneType": "OBJECT",
+    "icon": "📒",
+    "captionBn": "পকেট নোটবুক",
+    "theme": "OBJECT",
+    "subIcon": null
+  },
+  {
+    "id": "vd_50",
+    "sceneType": "NAME_CARD",
+    "icon": "📇",
+    "captionBn": "বিজনেস কার্ড",
+    "theme": "OBJECT",
+    "subIcon": null
+  },
+  {
+    "id": "vd_51",
+    "sceneType": "OBJECT",
+    "icon": "💳",
+    "captionBn": "কার্ড",
+    "theme": "OBJECT",
+    "subIcon": null
+  },
+  {
+    "id": "vd_52",
+    "sceneType": "OBJECT",
+    "icon": "✏️",
+    "captionBn": "পেন্সিল",
+    "theme": "OBJECT",
+    "subIcon": null
+  },
+  {
+    "id": "vd_53",
+    "sceneType": "OBJECT",
+    "icon": "🖊️",
+    "captionBn": "বলপেন",
+    "theme": "OBJECT",
+    "subIcon": null
+  },
+  {
+    "id": "vd_54",
+    "sceneType": "OBJECT",
+    "icon": "✒️",
+    "captionBn": "যান্ত্রিক পেন্সিল",
+    "theme": "OBJECT",
+    "subIcon": null
+  },
+  {
+    "id": "vd_55",
+    "sceneType": "OBJECT",
+    "icon": "🔑",
+    "captionBn": "চাবি",
+    "theme": "OBJECT",
+    "subIcon": null
+  },
+  {
+    "id": "vd_56",
+    "sceneType": "OBJECT",
+    "icon": "⌚",
+    "captionBn": "ঘড়ি",
+    "theme": "OBJECT",
+    "subIcon": "🕒"
+  },
+  {
+    "id": "vd_57",
+    "sceneType": "OBJECT",
+    "icon": "☂️",
+    "captionBn": "ছাতা",
+    "theme": "OBJECT",
+    "subIcon": null
+  },
+  {
+    "id": "vd_58",
+    "sceneType": "OBJECT",
+    "icon": "💼",
+    "captionBn": "ব্যাগ",
+    "theme": "OBJECT",
+    "subIcon": null
+  },
+  {
+    "id": "vd_59",
+    "sceneType": "OBJECT",
+    "icon": "📺",
+    "captionBn": "টেলিভিশন",
+    "theme": "OBJECT",
+    "subIcon": null
+  },
+  {
+    "id": "vd_60",
+    "sceneType": "OBJECT",
+    "icon": "📻",
+    "captionBn": "রেডিও",
+    "theme": "OBJECT",
+    "subIcon": null
+  },
+  {
+    "id": "vd_61",
+    "sceneType": "OBJECT",
+    "icon": "📷",
+    "captionBn": "ক্যামেরা",
+    "theme": "OBJECT",
+    "subIcon": null
+  },
+  {
+    "id": "vd_62",
+    "sceneType": "OBJECT",
+    "icon": "💻",
+    "captionBn": "কম্পিউটার",
+    "theme": "OBJECT",
+    "subIcon": null
+  },
+  {
+    "id": "vd_63",
+    "sceneType": "OBJECT",
+    "icon": "🚗",
+    "captionBn": "গাড়ি",
+    "theme": "VEHICLE",
+    "subIcon": null
+  },
+  {
+    "id": "vd_64",
+    "sceneType": "DESK_TABLE",
+    "icon": "🪵",
+    "captionBn": "টেবিল / ডেস্ক",
+    "theme": "OBJECT",
+    "subIcon": null
+  },
+  {
+    "id": "vd_65",
+    "sceneType": "OBJECT",
+    "icon": "💺",
+    "captionBn": "চেয়ার",
+    "theme": "OBJECT",
+    "subIcon": null
+  },
+  {
+    "id": "vd_66",
+    "sceneType": "OBJECT",
+    "icon": "🍫",
+    "captionBn": "চকলেট",
+    "theme": "FOOD",
+    "subIcon": null
+  },
+  {
+    "id": "vd_67",
+    "sceneType": "OBJECT",
+    "icon": "☕",
+    "captionBn": "কফি",
+    "theme": "FOOD",
+    "subIcon": null
+  },
+  {
+    "id": "vd_68",
+    "sceneType": "OBJECT",
+    "icon": "🎁",
+    "captionBn": "উপহার / গিফট",
+    "theme": "OBJECT",
+    "subIcon": null
+  },
+  {
+    "id": "vd_69",
+    "sceneType": "OBJECT",
+    "icon": "🇬🇧",
+    "captionBn": "ইংরেজি ভাষা",
+    "theme": "STUDY",
+    "subIcon": "🗣️"
+  },
+  {
+    "id": "vd_70",
+    "sceneType": "OBJECT",
+    "icon": "🇯🇵",
+    "captionBn": "জাপানি ভাষা",
+    "theme": "STUDY",
+    "subIcon": "🗣️"
+  },
+  {
+    "id": "vd_71",
+    "sceneType": "OBJECT",
+    "icon": "🗣️",
+    "captionBn": "~ভাষা",
+    "theme": "STUDY",
+    "subIcon": null
+  },
+  {
+    "id": "vd_72",
+    "sceneType": "QUESTION_WH",
+    "icon": "❓",
+    "captionBn": "কী?",
+    "theme": "QUESTION",
+    "subIcon": null
+  },
+  {
+    "id": "vd_73",
+    "sceneType": "CHECK_YES",
+    "icon": "👍",
+    "captionBn": "তাই / হ্যাঁ",
+    "theme": "GREETING",
+    "subIcon": null
+  },
+  {
+    "id": "vd_74",
+    "sceneType": "CONVERSATION",
+    "icon": "🙋",
+    "captionBn": "শুনুন...",
+    "theme": "GREETING",
+    "subIcon": null
+  },
+  {
+    "id": "vd_75",
+    "sceneType": "CONVERSATION",
+    "icon": "😲",
+    "captionBn": "এ!",
+    "theme": "GREETING",
+    "subIcon": null
+  },
+  {
+    "id": "vd_76",
+    "sceneType": "CONVERSATION",
+    "icon": "🤲",
+    "captionBn": "নিন প্লিজ",
+    "theme": "GREETING",
+    "subIcon": null
+  },
+  {
+    "id": "vd_77",
+    "sceneType": "CONVERSATION",
+    "icon": "🙏",
+    "captionBn": "অসংখ্য ধন্যবাদ",
+    "theme": "GREETING",
+    "subIcon": null
+  },
+  {
+    "id": "vd_78",
+    "sceneType": "CONVERSATION",
+    "icon": "😮",
+    "captionBn": "তাই নাকি?",
+    "theme": "GREETING",
+    "subIcon": null
+  },
+  {
+    "id": "vd_79",
+    "sceneType": "CROSS_NO",
+    "icon": "❌",
+    "captionBn": "ভুল বলেছেন",
+    "theme": "EXPR",
+    "subIcon": null
+  },
+  {
+    "id": "vd_80",
+    "sceneType": "CONVERSATION",
+    "icon": "😲",
+    "captionBn": "ওহ!",
+    "theme": "GREETING",
+    "subIcon": null
+  },
+  {
+    "id": "vd_81",
+    "sceneType": "CONVERSATION",
+    "icon": "🤝",
+    "captionBn": "সহায়তা কামনা",
+    "theme": "GREETING",
+    "subIcon": null
+  },
+  {
+    "id": "vd_82",
+    "sceneType": "CONVERSATION",
+    "icon": "🤝",
+    "captionBn": "সাক্ষাতে খুশি",
+    "theme": "GREETING",
+    "subIcon": null
+  },
+  {
+    "id": "vd_83",
+    "sceneType": "POINT_NEAR",
+    "icon": "📍",
+    "captionBn": "এখানে",
+    "theme": "POINT",
+    "subIcon": null
+  },
+  {
+    "id": "vd_84",
+    "sceneType": "POINT_MID",
+    "icon": "📍",
+    "captionBn": "সেখানে",
+    "theme": "POINT",
+    "subIcon": null
+  },
+  {
+    "id": "vd_85",
+    "sceneType": "POINT_FAR",
+    "icon": "📍",
+    "captionBn": "ঐখানে",
+    "theme": "POINT",
+    "subIcon": null
+  },
+  {
+    "id": "vd_86",
+    "sceneType": "QUESTION_WH",
+    "icon": "📍",
+    "captionBn": "কোথায়?",
+    "theme": "QUESTION",
+    "subIcon": null
+  },
+  {
+    "id": "vd_87",
+    "sceneType": "POINT_NEAR",
+    "icon": "➡️",
+    "captionBn": "এইদিক",
+    "theme": "POINT",
+    "subIcon": null
+  },
+  {
+    "id": "vd_88",
+    "sceneType": "POINT_MID",
+    "icon": "➡️",
+    "captionBn": "সেইদিক",
+    "theme": "POINT",
+    "subIcon": null
+  },
+  {
+    "id": "vd_89",
+    "sceneType": "POINT_FAR",
+    "icon": "➡️",
+    "captionBn": "ঐদিক",
+    "theme": "POINT",
+    "subIcon": null
+  },
+  {
+    "id": "vd_90",
+    "sceneType": "QUESTION_WH",
+    "icon": "🧭",
+    "captionBn": "কোনদিক?",
+    "theme": "QUESTION",
+    "subIcon": null
+  },
+  {
+    "id": "vd_91",
+    "sceneType": "OBJECT",
+    "icon": "🏫",
+    "captionBn": "ক্লাসরুম",
+    "theme": "PLACE",
+    "subIcon": "📚"
+  },
+  {
+    "id": "vd_92",
+    "sceneType": "OBJECT",
+    "icon": "🍽️",
+    "captionBn": "ক্যান্টিন",
+    "theme": "PLACE",
+    "subIcon": "🍛"
+  },
+  {
+    "id": "vd_93",
+    "sceneType": "OBJECT",
+    "icon": "🏢",
+    "captionBn": "অফিস",
+    "theme": "PLACE",
+    "subIcon": "💼"
+  },
+  {
+    "id": "vd_94",
+    "sceneType": "OBJECT",
+    "icon": "👥",
+    "captionBn": "মিটিং রুম",
+    "theme": "PLACE",
+    "subIcon": "📋"
+  },
+  {
+    "id": "vd_95",
+    "sceneType": "OBJECT",
+    "icon": "🛎️",
+    "captionBn": "রিসিপশন ডেস্ক",
+    "theme": "PLACE",
+    "subIcon": null
+  },
+  {
+    "id": "vd_96",
+    "sceneType": "OBJECT",
+    "icon": "🛋️",
+    "captionBn": "লবি / হল রুম",
+    "theme": "PLACE",
+    "subIcon": null
+  },
+  {
+    "id": "vd_97",
+    "sceneType": "OBJECT",
+    "icon": "🛏️",
+    "captionBn": "রুম / কক্ষ",
+    "theme": "PLACE",
+    "subIcon": null
+  },
+  {
+    "id": "vd_98",
+    "sceneType": "OBJECT",
+    "icon": "🚻",
+    "captionBn": "টয়লেট",
+    "theme": "PLACE",
+    "subIcon": null
+  },
+  {
+    "id": "vd_99",
+    "sceneType": "STAIRS",
+    "icon": "📶",
+    "captionBn": "সিঁড়ি",
+    "theme": "PLACE",
+    "subIcon": null
+  },
+  {
+    "id": "vd_100",
+    "sceneType": "ELEVATOR",
+    "icon": "🛗",
+    "captionBn": "লিফট",
+    "theme": "PLACE",
+    "subIcon": null
+  },
+  {
+    "id": "vd_101",
+    "sceneType": "ESCALATOR",
+    "icon": "↗️",
+    "captionBn": "চলন্ত সিঁড়ি",
+    "theme": "PLACE",
+    "subIcon": null
+  },
+  {
+    "id": "vd_102",
+    "sceneType": "VENDING_MACHINE",
+    "icon": "🥤",
+    "captionBn": "বিক্রয় মেশিন",
+    "theme": "OBJECT",
+    "subIcon": null
+  },
+  {
+    "id": "vd_103",
+    "sceneType": "OBJECT",
+    "icon": "☎️",
+    "captionBn": "টেলিফোন",
+    "theme": "OBJECT",
+    "subIcon": null
+  },
+  {
+    "id": "vd_104",
+    "sceneType": "OBJECT",
+    "icon": "🗺️",
+    "captionBn": "দেশ",
+    "theme": "COUNTRY",
+    "subIcon": null
+  },
+  {
+    "id": "vd_105",
+    "sceneType": "OBJECT",
+    "icon": "🏢",
+    "captionBn": "কোম্পানি",
+    "theme": "PLACE",
+    "subIcon": null
+  },
+  {
+    "id": "vd_106",
+    "sceneType": "OBJECT",
+    "icon": "🏠",
+    "captionBn": "বাসা / বাড়ি",
+    "theme": "PLACE",
+    "subIcon": null
+  },
+  {
+    "id": "vd_107",
+    "sceneType": "OBJECT",
+    "icon": "👞",
+    "captionBn": "জুতা",
+    "theme": "CLOTHES",
+    "subIcon": null
+  },
+  {
+    "id": "vd_108",
+    "sceneType": "OBJECT",
+    "icon": "👔",
+    "captionBn": "নেকটাই",
+    "theme": "CLOTHES",
+    "subIcon": null
+  },
+  {
+    "id": "vd_109",
+    "sceneType": "OBJECT",
+    "icon": "🍷",
+    "captionBn": "ওয়াইন",
+    "theme": "FOOD",
+    "subIcon": null
+  },
+  {
+    "id": "vd_110",
+    "sceneType": "OBJECT",
+    "icon": "🏬",
+    "captionBn": "বিক্রয় কাউন্টার",
+    "theme": "PLACE",
+    "subIcon": null
+  },
+  {
+    "id": "vd_111",
+    "sceneType": "POS_DOWN",
+    "icon": "🚇",
+    "captionBn": "আন্ডারগ্রাউন্ড",
+    "theme": "PLACE",
+    "subIcon": null
+  },
+  {
+    "id": "vd_112",
+    "sceneType": "BUILDING_FLOOR",
+    "icon": "🏢",
+    "captionBn": "~তলা (Floor)",
+    "theme": "PLACE",
+    "subIcon": null
+  },
+  {
+    "id": "vd_113",
+    "sceneType": "BUILDING_FLOOR",
+    "icon": "❓",
+    "captionBn": "কত তলা?",
+    "theme": "QUESTION",
+    "subIcon": null
+  },
+  {
+    "id": "vd_114",
+    "sceneType": "OBJECT",
+    "icon": "💴",
+    "captionBn": "~ইয়েন (টাকা)",
+    "theme": "MONEY",
+    "subIcon": null
+  },
+  {
+    "id": "vd_115",
+    "sceneType": "QUESTION_WH",
+    "icon": "💴",
+    "captionBn": "দাম কত?",
+    "theme": "QUESTION",
+    "subIcon": null
+  },
+  {
+    "id": "vd_116",
+    "sceneType": "NUMBER_BADGE",
+    "icon": "100",
+    "captionBn": "একশত",
+    "theme": "NUMBER",
+    "subIcon": null
+  },
+  {
+    "id": "vd_117",
+    "sceneType": "NUMBER_BADGE",
+    "icon": "1000",
+    "captionBn": "এক হাজার",
+    "theme": "NUMBER",
+    "subIcon": null
+  },
+  {
+    "id": "vd_118",
+    "sceneType": "NUMBER_BADGE",
+    "icon": "10000",
+    "captionBn": "দশ হাজার",
+    "theme": "NUMBER",
+    "subIcon": null
+  },
+  {
+    "id": "vd_119",
+    "sceneType": "CONVERSATION",
+    "icon": "🙋",
+    "captionBn": "শুনুন / মাফ করবেন",
+    "theme": "GREETING",
+    "subIcon": null
+  },
+  {
+    "id": "vd_120",
+    "sceneType": "CONVERSATION",
+    "icon": "🙏",
+    "captionBn": "ধন্যবাদ",
+    "theme": "GREETING",
+    "subIcon": null
+  },
+  {
+    "id": "vd_121",
+    "sceneType": "CONVERSATION",
+    "icon": "🏪",
+    "captionBn": "স্বাগতম",
+    "theme": "GREETING",
+    "subIcon": null
+  },
+  {
+    "id": "vd_122",
+    "sceneType": "CONVERSATION",
+    "icon": "👀",
+    "captionBn": "দেখান প্লিজ",
+    "theme": "GREETING",
+    "subIcon": null
+  },
+  {
+    "id": "vd_123",
+    "sceneType": "CONVERSATION",
+    "icon": "👌",
+    "captionBn": "ঠিক আছে / তাহলে",
+    "theme": "GREETING",
+    "subIcon": null
+  },
+  {
+    "id": "vd_124",
+    "sceneType": "CONVERSATION",
+    "icon": "🛍️",
+    "captionBn": "এটা দিন প্লিজ",
+    "theme": "GREETING",
+    "subIcon": null
+  },
+  {
+    "id": "vd_125",
+    "sceneType": "OBJECT",
+    "icon": "🇮🇹",
+    "captionBn": "ইতালি",
+    "theme": "COUNTRY",
+    "subIcon": null
+  },
+  {
+    "id": "vd_126",
+    "sceneType": "OBJECT",
+    "icon": "🇨🇭",
+    "captionBn": "সুইজারল্যান্ড",
+    "theme": "COUNTRY",
+    "subIcon": null
+  },
+  {
+    "id": "vd_127",
+    "sceneType": "OBJECT",
+    "icon": "🇫🇷",
+    "captionBn": "ফ্রান্স",
+    "theme": "COUNTRY",
+    "subIcon": null
+  },
+  {
+    "id": "vd_128",
+    "sceneType": "OBJECT",
+    "icon": "🇮🇩",
+    "captionBn": "জাকার্তা",
+    "theme": "COUNTRY",
+    "subIcon": null
+  },
+  {
+    "id": "vd_129",
+    "sceneType": "OBJECT",
+    "icon": "🇹🇭",
+    "captionBn": "ব্যাংকক",
+    "theme": "COUNTRY",
+    "subIcon": null
+  },
+  {
+    "id": "vd_130",
+    "sceneType": "OBJECT",
+    "icon": "⏰",
+    "captionBn": "ঘুম থেকে ওঠা",
+    "theme": "ACTION",
+    "subIcon": "🌅"
+  },
+  {
+    "id": "vd_131",
+    "sceneType": "OBJECT",
+    "icon": "😴",
+    "captionBn": "ঘুমানো",
+    "theme": "ACTION",
+    "subIcon": "🛏️"
+  },
+  {
+    "id": "vd_132",
+    "sceneType": "OBJECT",
+    "icon": "💼",
+    "captionBn": "কাজ করা",
+    "theme": "ACTION",
+    "subIcon": "💻"
+  },
+  {
+    "id": "vd_133",
+    "sceneType": "OBJECT",
+    "icon": "🛋️",
+    "captionBn": "বিশ্রাম / ছুটি",
+    "theme": "ACTION",
+    "subIcon": "☕"
+  },
+  {
+    "id": "vd_134",
+    "sceneType": "OBJECT",
+    "icon": "📖",
+    "captionBn": "পড়াশোনা করা",
+    "theme": "ACTION",
+    "subIcon": "✏️"
+  },
+  {
+    "id": "vd_135",
+    "sceneType": "CHECK_YES",
+    "icon": "🏁",
+    "captionBn": "শেষ হওয়া",
+    "theme": "ACTION",
+    "subIcon": null
+  },
+  {
+    "id": "vd_136",
+    "sceneType": "OBJECT",
+    "icon": "🏬",
+    "captionBn": "ডিপার্টমেন্টাল স্টোর",
+    "theme": "PLACE",
+    "subIcon": null
+  },
+  {
+    "id": "vd_137",
+    "sceneType": "OBJECT",
+    "icon": "🏦",
+    "captionBn": "ব্যাংক",
+    "theme": "PLACE",
+    "subIcon": null
+  },
+  {
+    "id": "vd_138",
+    "sceneType": "OBJECT",
+    "icon": "📮",
+    "captionBn": "পোস্ট অফিস",
+    "theme": "PLACE",
+    "subIcon": null
+  },
+  {
+    "id": "vd_139",
+    "sceneType": "OBJECT",
+    "icon": "🏛️",
+    "captionBn": "লাইব্রেরি",
+    "theme": "PLACE",
+    "subIcon": "📚"
+  },
+  {
+    "id": "vd_140",
+    "sceneType": "OBJECT",
+    "icon": "🖼️",
+    "captionBn": "শিল্প জাদুঘর",
+    "theme": "PLACE",
+    "subIcon": null
+  },
+  {
+    "id": "vd_141",
+    "sceneType": "CLOCK_TIME",
+    "icon": "🕒",
+    "captionBn": "এখন (Now)",
+    "theme": "TIME",
+    "subIcon": null
+  },
+  {
+    "id": "vd_142",
+    "sceneType": "CLOCK_TIME",
+    "icon": "🕒",
+    "captionBn": "~টা (ঘণ্টা)",
+    "theme": "TIME",
+    "subIcon": null
+  },
+  {
+    "id": "vd_143",
+    "sceneType": "CLOCK_TIME",
+    "icon": "⏱️",
+    "captionBn": "~মিনিট",
+    "theme": "TIME",
+    "subIcon": null
+  },
+  {
+    "id": "vd_144",
+    "sceneType": "CLOCK_TIME",
+    "icon": "🕧",
+    "captionBn": "সাড়ে (~অর্ধেক)",
+    "theme": "TIME",
+    "subIcon": null
+  },
+  {
+    "id": "vd_145",
+    "sceneType": "QUESTION_WH",
+    "icon": "🕒",
+    "captionBn": "কয়টা বাজে?",
+    "theme": "QUESTION",
+    "subIcon": null
+  },
+  {
+    "id": "vd_146",
+    "sceneType": "QUESTION_WH",
+    "icon": "⏱️",
+    "captionBn": "কত মিনিট?",
+    "theme": "QUESTION",
+    "subIcon": null
+  },
+  {
+    "id": "vd_147",
+    "sceneType": "TIME_MORNING",
+    "icon": "🌅",
+    "captionBn": "সকাল (AM)",
+    "theme": "TIME",
+    "subIcon": null
+  },
+  {
+    "id": "vd_148",
+    "sceneType": "TIME_NOON",
+    "icon": "☀️",
+    "captionBn": "বিকেল (PM)",
+    "theme": "TIME",
+    "subIcon": null
+  },
+  {
+    "id": "vd_149",
+    "sceneType": "TIME_MORNING",
+    "icon": "🌅",
+    "captionBn": "সকাল",
+    "theme": "TIME",
+    "subIcon": null
+  },
+  {
+    "id": "vd_150",
+    "sceneType": "TIME_NOON",
+    "icon": "☀️",
+    "captionBn": "দুপুর",
+    "theme": "TIME",
+    "subIcon": null
+  },
+  {
+    "id": "vd_151",
+    "sceneType": "TIME_NIGHT",
+    "icon": "🌙",
+    "captionBn": "সন্ধ্যা / রাত",
+    "theme": "TIME",
+    "subIcon": null
+  },
+  {
+    "id": "vd_152",
+    "sceneType": "TIMELINE_DAY",
+    "icon": "0",
+    "captionBn": "গত পরশু",
+    "theme": "TIME",
+    "subIcon": null
+  },
+  {
+    "id": "vd_153",
+    "sceneType": "TIMELINE_DAY",
+    "icon": "1",
+    "captionBn": "গতকাল",
+    "theme": "TIME",
+    "subIcon": null
+  },
+  {
+    "id": "vd_154",
+    "sceneType": "TIMELINE_DAY",
+    "icon": "2",
+    "captionBn": "আজ",
+    "theme": "TIME",
+    "subIcon": null
+  },
+  {
+    "id": "vd_155",
+    "sceneType": "TIMELINE_DAY",
+    "icon": "3",
+    "captionBn": "আগামীকাল",
+    "theme": "TIME",
+    "subIcon": null
+  },
+  {
+    "id": "vd_156",
+    "sceneType": "TIMELINE_DAY",
+    "icon": "4",
+    "captionBn": "আগামী পরশু",
+    "theme": "TIME",
+    "subIcon": null
+  },
+  {
+    "id": "vd_157",
+    "sceneType": "TIME_MORNING",
+    "icon": "🌅",
+    "captionBn": "আজ সকাল",
+    "theme": "TIME",
+    "subIcon": null
+  },
+  {
+    "id": "vd_158",
+    "sceneType": "TIME_NIGHT",
+    "icon": "🌙",
+    "captionBn": "আজ রাত",
+    "theme": "TIME",
+    "subIcon": null
+  },
+  {
+    "id": "vd_159",
+    "sceneType": "OBJECT",
+    "icon": "🏖️",
+    "captionBn": "ছুটি / বিশ্রাম",
+    "theme": "TIME",
+    "subIcon": null
+  },
+  {
+    "id": "vd_160",
+    "sceneType": "OBJECT",
+    "icon": "🍱",
+    "captionBn": "দুপুরের বিরতি",
+    "theme": "TIME",
+    "subIcon": "☕"
+  },
+  {
+    "id": "vd_161",
+    "sceneType": "OBJECT",
+    "icon": "📝",
+    "captionBn": "পরীক্ষা",
+    "theme": "STUDY",
+    "subIcon": null
+  },
+  {
+    "id": "vd_162",
+    "sceneType": "OBJECT",
+    "icon": "👥",
+    "captionBn": "মিটিং",
+    "theme": "ACTION",
+    "subIcon": "📊"
+  },
+  {
+    "id": "vd_163",
+    "sceneType": "OBJECT",
+    "icon": "🎬",
+    "captionBn": "মুভি / সিনেমা",
+    "theme": "OBJECT",
+    "subIcon": null
+  },
+  {
+    "id": "vd_164",
+    "sceneType": "TIME_MORNING",
+    "icon": "🔁",
+    "captionBn": "প্রতিদিন সকাল",
+    "theme": "TIME",
+    "subIcon": null
+  },
+  {
+    "id": "vd_165",
+    "sceneType": "TIME_NIGHT",
+    "icon": "🔁",
+    "captionBn": "প্রতিদিন রাত",
+    "theme": "TIME",
+    "subIcon": null
+  },
+  {
+    "id": "vd_166",
+    "sceneType": "OBJECT",
+    "icon": "📅",
+    "captionBn": "প্রতিদিন",
+    "theme": "TIME",
+    "subIcon": "🔁"
+  },
+  {
+    "id": "vd_167",
+    "sceneType": "WEEKDAY",
+    "icon": "月",
+    "captionBn": "সোমবার",
+    "theme": "TIME",
+    "subIcon": null
+  },
+  {
+    "id": "vd_168",
+    "sceneType": "WEEKDAY",
+    "icon": "火",
+    "captionBn": "মঙ্গলবার",
+    "theme": "TIME",
+    "subIcon": null
+  },
+  {
+    "id": "vd_169",
+    "sceneType": "WEEKDAY",
+    "icon": "水",
+    "captionBn": "বুধবার",
+    "theme": "TIME",
+    "subIcon": null
+  },
+  {
+    "id": "vd_170",
+    "sceneType": "WEEKDAY",
+    "icon": "木",
+    "captionBn": "বৃহস্পতিবার",
+    "theme": "TIME",
+    "subIcon": null
+  },
+  {
+    "id": "vd_171",
+    "sceneType": "WEEKDAY",
+    "icon": "金",
+    "captionBn": "শুক্রবার",
+    "theme": "TIME",
+    "subIcon": null
+  },
+  {
+    "id": "vd_172",
+    "sceneType": "WEEKDAY",
+    "icon": "土",
+    "captionBn": "শনিবার",
+    "theme": "TIME",
+    "subIcon": null
+  },
+  {
+    "id": "vd_173",
+    "sceneType": "WEEKDAY",
+    "icon": "日",
+    "captionBn": "রবিবার",
+    "theme": "TIME",
+    "subIcon": null
+  },
+  {
+    "id": "vd_174",
+    "sceneType": "QUESTION_WH",
+    "icon": "📅",
+    "captionBn": "কী বার?",
+    "theme": "QUESTION",
+    "subIcon": null
+  },
+  {
+    "id": "vd_175",
+    "sceneType": "TIMELINE_RANGE",
+    "icon": "START",
+    "captionBn": "~থেকে (শুরু)",
+    "theme": "TIME",
+    "subIcon": null
+  },
+  {
+    "id": "vd_176",
+    "sceneType": "TIMELINE_RANGE",
+    "icon": "END",
+    "captionBn": "~পর্যন্ত (শেষ)",
+    "theme": "TIME",
+    "subIcon": null
+  },
+  {
+    "id": "vd_177",
+    "sceneType": "PAIR_LINK",
+    "icon": "🔗",
+    "captionBn": "~এবং~",
+    "theme": "POINT",
+    "subIcon": null
+  },
+  {
+    "id": "vd_178",
+    "sceneType": "CONVERSATION",
+    "icon": "😓",
+    "captionBn": "খুব কষ্টের!",
+    "theme": "GREETING",
+    "subIcon": null
+  },
+  {
+    "id": "vd_179",
+    "sceneType": "NUMBER_BADGE",
+    "icon": "#123",
+    "captionBn": "নাম্বার / নম্বর",
+    "theme": "NUMBER",
+    "subIcon": null
+  },
+  {
+    "id": "vd_180",
+    "sceneType": "QUESTION_WH",
+    "icon": "🔢",
+    "captionBn": "কত নাম্বার?",
+    "theme": "QUESTION",
+    "subIcon": null
+  },
+  {
+    "id": "vd_181",
+    "sceneType": "POINT_MID",
+    "icon": "📍",
+    "captionBn": "আপনার জায়গা",
+    "theme": "POINT",
+    "subIcon": null
+  },
+  {
+    "id": "vd_182",
+    "sceneType": "OBJECT",
+    "icon": "🗽",
+    "captionBn": "নিউ ইয়র্ক",
+    "theme": "COUNTRY",
+    "subIcon": null
+  },
+  {
+    "id": "vd_183",
+    "sceneType": "OBJECT",
+    "icon": "🇨🇳",
+    "captionBn": "বেইজিং",
+    "theme": "COUNTRY",
+    "subIcon": null
+  },
+  {
+    "id": "vd_184",
+    "sceneType": "OBJECT",
+    "icon": "🌴",
+    "captionBn": "লস অ্যাঞ্জেলেস",
+    "theme": "COUNTRY",
+    "subIcon": null
+  },
+  {
+    "id": "vd_185",
+    "sceneType": "OBJECT",
+    "icon": "🎡",
+    "captionBn": "লন্ডন",
+    "theme": "COUNTRY",
+    "subIcon": null
+  },
+  {
+    "id": "vd_186",
+    "sceneType": "MOVE_GO",
+    "icon": "🚶",
+    "captionBn": "যাওয়া",
+    "theme": "ACTION",
+    "subIcon": "🏫"
+  },
+  {
+    "id": "vd_187",
+    "sceneType": "MOVE_COME",
+    "icon": "🚶",
+    "captionBn": "আসা",
+    "theme": "ACTION",
+    "subIcon": "📍"
+  },
+  {
+    "id": "vd_188",
+    "sceneType": "MOVE_RETURN",
+    "icon": "🚶",
+    "captionBn": "বাড়ি ফেরা",
+    "theme": "ACTION",
+    "subIcon": "🏠"
+  },
+  {
+    "id": "vd_189",
+    "sceneType": "OBJECT",
+    "icon": "🏫",
+    "captionBn": "বিদ্যালয় / স্কুল",
+    "theme": "PLACE",
+    "subIcon": null
+  },
+  {
+    "id": "vd_190",
+    "sceneType": "OBJECT",
+    "icon": "🛒",
+    "captionBn": "সুপার মার্কেট",
+    "theme": "PLACE",
+    "subIcon": "🏪"
+  },
+  {
+    "id": "vd_191",
+    "sceneType": "OBJECT",
+    "icon": "🚉",
+    "captionBn": "রেল স্টেশন",
+    "theme": "PLACE",
+    "subIcon": null
+  },
+  {
+    "id": "vd_192",
+    "sceneType": "OBJECT",
+    "icon": "✈️",
+    "captionBn": "বিমান",
+    "theme": "VEHICLE",
+    "subIcon": null
+  },
+  {
+    "id": "vd_193",
+    "sceneType": "OBJECT",
+    "icon": "🚢",
+    "captionBn": "জাহাজ",
+    "theme": "VEHICLE",
+    "subIcon": null
+  },
+  {
+    "id": "vd_194",
+    "sceneType": "OBJECT",
+    "icon": "🚆",
+    "captionBn": "ট্রেন",
+    "theme": "VEHICLE",
+    "subIcon": null
+  },
+  {
+    "id": "vd_195",
+    "sceneType": "OBJECT",
+    "icon": "🚇",
+    "captionBn": "সাবওয়ে",
+    "theme": "VEHICLE",
+    "subIcon": null
+  },
+  {
+    "id": "vd_196",
+    "sceneType": "OBJECT",
+    "icon": "🚄",
+    "captionBn": "বুলেট ট্রেন",
+    "theme": "VEHICLE",
+    "subIcon": null
+  },
+  {
+    "id": "vd_197",
+    "sceneType": "OBJECT",
+    "icon": "🚌",
+    "captionBn": "বাস",
+    "theme": "VEHICLE",
+    "subIcon": null
+  },
+  {
+    "id": "vd_198",
+    "sceneType": "OBJECT",
+    "icon": "🚕",
+    "captionBn": "ট্যাক্সি",
+    "theme": "VEHICLE",
+    "subIcon": null
+  },
+  {
+    "id": "vd_199",
+    "sceneType": "OBJECT",
+    "icon": "🚲",
+    "captionBn": "সাইকেল",
+    "theme": "VEHICLE",
+    "subIcon": null
+  },
+  {
+    "id": "vd_200",
+    "sceneType": "OBJECT",
+    "icon": "🚶",
+    "captionBn": "পায়ে হেঁটে",
+    "theme": "ACTION",
+    "subIcon": null
+  },
+  {
+    "id": "vd_201",
+    "sceneType": "OBJECT",
+    "icon": "🧍",
+    "captionBn": "মানুষ / ব্যক্তি",
+    "theme": "PERSON",
+    "subIcon": null
+  },
+  {
+    "id": "vd_202",
+    "sceneType": "OBJECT",
+    "icon": "🧑‍🤝‍🧑",
+    "captionBn": "বন্ধু",
+    "theme": "PERSON",
+    "subIcon": null
+  },
+  {
+    "id": "vd_203",
+    "sceneType": "OBJECT",
+    "icon": "👨",
+    "captionBn": "বয়ফ্রেন্ড / সে",
+    "theme": "PERSON",
+    "subIcon": "❤️"
+  },
+  {
+    "id": "vd_204",
+    "sceneType": "OBJECT",
+    "icon": "👩",
+    "captionBn": "গার্লফ্রেন্ড / সে",
+    "theme": "PERSON",
+    "subIcon": "❤️"
+  },
+  {
+    "id": "vd_205",
+    "sceneType": "OBJECT",
+    "icon": "👨‍👩‍👧‍👦",
+    "captionBn": "পরিবার",
+    "theme": "PERSON",
+    "subIcon": null
+  },
+  {
+    "id": "vd_206",
+    "sceneType": "OBJECT",
+    "icon": "🧍",
+    "captionBn": "একা",
+    "theme": "PERSON",
+    "subIcon": null
+  },
+  {
+    "id": "vd_207",
+    "sceneType": "TIMELINE_UNIT",
+    "icon": "PAST|গত সপ্তাহ",
+    "captionBn": "গত সপ্তাহ",
+    "theme": "TIME",
+    "subIcon": null
+  },
+  {
+    "id": "vd_208",
+    "sceneType": "TIMELINE_UNIT",
+    "icon": "CURR|চলতি সপ্তাহ",
+    "captionBn": "এই সপ্তাহ",
+    "theme": "TIME",
+    "subIcon": null
+  },
+  {
+    "id": "vd_209",
+    "sceneType": "TIMELINE_UNIT",
+    "icon": "NEXT|আগামী সপ্তাহ",
+    "captionBn": "আগামী সপ্তাহ",
+    "theme": "TIME",
+    "subIcon": null
+  },
+  {
+    "id": "vd_210",
+    "sceneType": "TIMELINE_UNIT",
+    "icon": "PAST|গত মাস",
+    "captionBn": "গত মাস",
+    "theme": "TIME",
+    "subIcon": null
+  },
+  {
+    "id": "vd_211",
+    "sceneType": "TIMELINE_UNIT",
+    "icon": "CURR|চলতি মাস",
+    "captionBn": "এই মাস",
+    "theme": "TIME",
+    "subIcon": null
+  },
+  {
+    "id": "vd_212",
+    "sceneType": "TIMELINE_UNIT",
+    "icon": "NEXT|আগামী মাস",
+    "captionBn": "আগামী মাস",
+    "theme": "TIME",
+    "subIcon": null
+  },
+  {
+    "id": "vd_213",
+    "sceneType": "TIMELINE_UNIT",
+    "icon": "PAST|গত বছর",
+    "captionBn": "গত বছর",
+    "theme": "TIME",
+    "subIcon": null
+  },
+  {
+    "id": "vd_214",
+    "sceneType": "TIMELINE_UNIT",
+    "icon": "CURR|চলতি বছর",
+    "captionBn": "এই বছর",
+    "theme": "TIME",
+    "subIcon": null
+  },
+  {
+    "id": "vd_215",
+    "sceneType": "TIMELINE_UNIT",
+    "icon": "NEXT|আগামী বছর",
+    "captionBn": "আগামী বছর",
+    "theme": "TIME",
+    "subIcon": null
+  },
+  {
+    "id": "vd_216",
+    "sceneType": "OBJECT",
+    "icon": "🗓️",
+    "captionBn": "বছর / সাল",
+    "theme": "TIME",
+    "subIcon": null
+  },
+  {
+    "id": "vd_217",
+    "sceneType": "QUESTION_WH",
+    "icon": "🗓️",
+    "captionBn": "কত সাল?",
+    "theme": "QUESTION",
+    "subIcon": null
+  },
+  {
+    "id": "vd_218",
+    "sceneType": "OBJECT",
+    "icon": "📅",
+    "captionBn": "~মাস",
+    "theme": "TIME",
+    "subIcon": null
+  },
+  {
+    "id": "vd_219",
+    "sceneType": "QUESTION_WH",
+    "icon": "📅",
+    "captionBn": "কোন মাস?",
+    "theme": "QUESTION",
+    "subIcon": null
+  },
+  {
+    "id": "vd_220",
+    "sceneType": "CALENDAR_DAY",
+    "icon": "1",
+    "captionBn": "মাসের 1 তারিখ",
+    "theme": "TIME",
+    "subIcon": null
+  },
+  {
+    "id": "vd_221",
+    "sceneType": "CALENDAR_DAY",
+    "icon": "2",
+    "captionBn": "মাসের 2 তারিখ",
+    "theme": "TIME",
+    "subIcon": null
+  },
+  {
+    "id": "vd_222",
+    "sceneType": "CALENDAR_DAY",
+    "icon": "3",
+    "captionBn": "মাসের 3 তারিখ",
+    "theme": "TIME",
+    "subIcon": null
+  },
+  {
+    "id": "vd_223",
+    "sceneType": "CALENDAR_DAY",
+    "icon": "4",
+    "captionBn": "মাসের 4 তারিখ",
+    "theme": "TIME",
+    "subIcon": null
+  },
+  {
+    "id": "vd_224",
+    "sceneType": "CALENDAR_DAY",
+    "icon": "5",
+    "captionBn": "মাসের 5 তারিখ",
+    "theme": "TIME",
+    "subIcon": null
+  },
+  {
+    "id": "vd_225",
+    "sceneType": "CALENDAR_DAY",
+    "icon": "6",
+    "captionBn": "মাসের 6 তারিখ",
+    "theme": "TIME",
+    "subIcon": null
+  },
+  {
+    "id": "vd_226",
+    "sceneType": "CALENDAR_DAY",
+    "icon": "7",
+    "captionBn": "মাসের 7 তারিখ",
+    "theme": "TIME",
+    "subIcon": null
+  },
+  {
+    "id": "vd_227",
+    "sceneType": "CALENDAR_DAY",
+    "icon": "8",
+    "captionBn": "মাসের 8 তারিখ",
+    "theme": "TIME",
+    "subIcon": null
+  },
+  {
+    "id": "vd_228",
+    "sceneType": "CALENDAR_DAY",
+    "icon": "9",
+    "captionBn": "মাসের 9 তারিখ",
+    "theme": "TIME",
+    "subIcon": null
+  },
+  {
+    "id": "vd_229",
+    "sceneType": "CALENDAR_DAY",
+    "icon": "10",
+    "captionBn": "মাসের 10 তারিখ",
+    "theme": "TIME",
+    "subIcon": null
+  },
+  {
+    "id": "vd_230",
+    "sceneType": "CALENDAR_DAY",
+    "icon": "14",
+    "captionBn": "মাসের 14 তারিখ",
+    "theme": "TIME",
+    "subIcon": null
+  },
+  {
+    "id": "vd_231",
+    "sceneType": "CALENDAR_DAY",
+    "icon": "20",
+    "captionBn": "মাসের 20 তারিখ",
+    "theme": "TIME",
+    "subIcon": null
+  },
+  {
+    "id": "vd_232",
+    "sceneType": "CALENDAR_DAY",
+    "icon": "24",
+    "captionBn": "মাসের 24 তারিখ",
+    "theme": "TIME",
+    "subIcon": null
+  },
+  {
+    "id": "vd_233",
+    "sceneType": "OBJECT",
+    "icon": "📅",
+    "captionBn": "দিন / তারিখ",
+    "theme": "TIME",
+    "subIcon": null
+  },
+  {
+    "id": "vd_234",
+    "sceneType": "QUESTION_WH",
+    "icon": "📅",
+    "captionBn": "কত তারিখ?",
+    "theme": "QUESTION",
+    "subIcon": null
+  },
+  {
+    "id": "vd_235",
+    "sceneType": "QUESTION_WH",
+    "icon": "⏰",
+    "captionBn": "কখন?",
+    "theme": "QUESTION",
+    "subIcon": null
+  },
+  {
+    "id": "vd_236",
+    "sceneType": "OBJECT",
+    "icon": "🎂",
+    "captionBn": "জন্মদিন",
+    "theme": "TIME",
+    "subIcon": null
+  },
+  {
+    "id": "vd_237",
+    "sceneType": "CHECK_YES",
+    "icon": "👍",
+    "captionBn": "হ্যাঁ, তাই",
+    "theme": "GREETING",
+    "subIcon": null
+  },
+  {
+    "id": "vd_238",
+    "sceneType": "CONVERSATION",
+    "icon": "🙏",
+    "captionBn": "অসংখ্য ধন্যবাদ",
+    "theme": "GREETING",
+    "subIcon": null
+  },
+  {
+    "id": "vd_239",
+    "sceneType": "CONVERSATION",
+    "icon": "😊",
+    "captionBn": "আপনাকেও স্বাগতম",
+    "theme": "GREETING",
+    "subIcon": null
+  },
+  {
+    "id": "vd_240",
+    "sceneType": "OBJECT",
+    "icon": "🚉",
+    "captionBn": "~নং প্ল্যাটফর্ম",
+    "theme": "PLACE",
+    "subIcon": null
+  },
+  {
+    "id": "vd_241",
+    "sceneType": "OBJECT",
+    "icon": "⏭️",
+    "captionBn": "পরবর্তী",
+    "theme": "TIME",
+    "subIcon": null
+  },
+  {
+    "id": "vd_242",
+    "sceneType": "OBJECT",
+    "icon": "🚃",
+    "captionBn": "লোকাল ট্রেন",
+    "theme": "VEHICLE",
+    "subIcon": null
+  },
+  {
+    "id": "vd_243",
+    "sceneType": "OBJECT",
+    "icon": "🚆",
+    "captionBn": "দ্রুতগামী ট্রেন",
+    "theme": "VEHICLE",
+    "subIcon": null
+  },
+  {
+    "id": "vd_244",
+    "sceneType": "OBJECT",
+    "icon": "🚅",
+    "captionBn": "এক্সপ্রেস ট্রেন",
+    "theme": "VEHICLE",
+    "subIcon": null
+  },
+  {
+    "id": "vd_245",
+    "sceneType": "OBJECT",
+    "icon": "🍽️",
+    "captionBn": "খাওয়া",
+    "theme": "ACTION",
+    "subIcon": "😋"
+  },
+  {
+    "id": "vd_246",
+    "sceneType": "OBJECT",
+    "icon": "🥤",
+    "captionBn": "পান করা",
+    "theme": "ACTION",
+    "subIcon": null
+  },
+  {
+    "id": "vd_247",
+    "sceneType": "OBJECT",
+    "icon": "🚬",
+    "captionBn": "ধূমপান করা",
+    "theme": "ACTION",
+    "subIcon": null
+  },
+  {
+    "id": "vd_248",
+    "sceneType": "OBJECT",
+    "icon": "👀",
+    "captionBn": "দেখা",
+    "theme": "ACTION",
+    "subIcon": null
+  },
+  {
+    "id": "vd_249",
+    "sceneType": "OBJECT",
+    "icon": "👂",
+    "captionBn": "শোনা",
+    "theme": "ACTION",
+    "subIcon": null
+  },
+  {
+    "id": "vd_250",
+    "sceneType": "OBJECT",
+    "icon": "📖",
+    "captionBn": "পড়া",
+    "theme": "ACTION",
+    "subIcon": null
+  },
+  {
+    "id": "vd_251",
+    "sceneType": "OBJECT",
+    "icon": "✍️",
+    "captionBn": "লেখা",
+    "theme": "ACTION",
+    "subIcon": null
+  },
+  {
+    "id": "vd_252",
+    "sceneType": "OBJECT",
+    "icon": "🛍️",
+    "captionBn": "কেনা",
+    "theme": "ACTION",
+    "subIcon": null
+  },
+  {
+    "id": "vd_253",
+    "sceneType": "OBJECT",
+    "icon": "📸",
+    "captionBn": "ছবি তোলা / নেওয়া",
+    "theme": "ACTION",
+    "subIcon": null
+  },
+  {
+    "id": "vd_254",
+    "sceneType": "OBJECT",
+    "icon": "🛠️",
+    "captionBn": "করা",
+    "theme": "ACTION",
+    "subIcon": null
+  },
+  {
+    "id": "vd_255",
+    "sceneType": "OBJECT",
+    "icon": "🤝",
+    "captionBn": "সাক্ষাৎ করা",
+    "theme": "ACTION",
+    "subIcon": null
+  },
+  {
+    "id": "vd_256",
+    "sceneType": "OBJECT",
+    "icon": "🍚",
+    "captionBn": "ভাত",
+    "theme": "FOOD",
+    "subIcon": null
+  },
+  {
+    "id": "vd_257",
+    "sceneType": "OBJECT",
+    "icon": "🥐",
+    "captionBn": "সকালের খাবার",
+    "theme": "FOOD",
+    "subIcon": "🌅"
+  },
+  {
+    "id": "vd_258",
+    "sceneType": "OBJECT",
+    "icon": "🍛",
+    "captionBn": "দুপুরের খাবার",
+    "theme": "FOOD",
+    "subIcon": "☀️"
+  },
+  {
+    "id": "vd_259",
+    "sceneType": "OBJECT",
+    "icon": "🍽️",
+    "captionBn": "রাতের খাবার",
+    "theme": "FOOD",
+    "subIcon": "🌙"
+  },
+  {
+    "id": "vd_260",
+    "sceneType": "OBJECT",
+    "icon": "🍞",
+    "captionBn": "পাউরুটি",
+    "theme": "FOOD",
+    "subIcon": null
+  },
+  {
+    "id": "vd_261",
+    "sceneType": "OBJECT",
+    "icon": "🥚",
+    "captionBn": "ডিম",
+    "theme": "FOOD",
+    "subIcon": null
+  },
+  {
+    "id": "vd_262",
+    "sceneType": "OBJECT",
+    "icon": "🥩",
+    "captionBn": "মাংস",
+    "theme": "FOOD",
+    "subIcon": null
+  },
+  {
+    "id": "vd_263",
+    "sceneType": "OBJECT",
+    "icon": "🐟",
+    "captionBn": "মাছ",
+    "theme": "FOOD",
+    "subIcon": null
+  },
+  {
+    "id": "vd_264",
+    "sceneType": "OBJECT",
+    "icon": "🥦",
+    "captionBn": "শাকসবজি",
+    "theme": "FOOD",
+    "subIcon": "🥕"
+  },
+  {
+    "id": "vd_265",
+    "sceneType": "OBJECT",
+    "icon": "🍓",
+    "captionBn": "ফলমূল",
+    "theme": "FOOD",
+    "subIcon": "🍎"
+  },
+  {
+    "id": "vd_266",
+    "sceneType": "OBJECT",
+    "icon": "💧",
+    "captionBn": "পানি",
+    "theme": "FOOD",
+    "subIcon": "🥛"
+  },
+  {
+    "id": "vd_267",
+    "sceneType": "OBJECT",
+    "icon": "🍵",
+    "captionBn": "গ্রিন টি / চা",
+    "theme": "FOOD",
+    "subIcon": null
+  },
+  {
+    "id": "vd_268",
+    "sceneType": "OBJECT",
+    "icon": "☕",
+    "captionBn": "চা",
+    "theme": "FOOD",
+    "subIcon": null
+  },
+  {
+    "id": "vd_269",
+    "sceneType": "OBJECT",
+    "icon": "🥛",
+    "captionBn": "দুধ",
+    "theme": "FOOD",
+    "subIcon": null
+  },
+  {
+    "id": "vd_270",
+    "sceneType": "OBJECT",
+    "icon": "🧃",
+    "captionBn": "জুস",
+    "theme": "FOOD",
+    "subIcon": null
+  },
+  {
+    "id": "vd_271",
+    "sceneType": "OBJECT",
+    "icon": "🍺",
+    "captionBn": "বিয়ার",
+    "theme": "FOOD",
+    "subIcon": null
+  },
+  {
+    "id": "vd_272",
+    "sceneType": "OBJECT",
+    "icon": "🍶",
+    "captionBn": "জাপানি পানীয় (সাকে)",
+    "theme": "FOOD",
+    "subIcon": null
+  },
+  {
+    "id": "vd_273",
+    "sceneType": "OBJECT",
+    "icon": "🚬",
+    "captionBn": "সিগারেট",
+    "theme": "OBJECT",
+    "subIcon": null
+  },
+  {
+    "id": "vd_274",
+    "sceneType": "OBJECT",
+    "icon": "✉️",
+    "captionBn": "চিঠি",
+    "theme": "OBJECT",
+    "subIcon": null
+  },
+  {
+    "id": "vd_275",
+    "sceneType": "OBJECT",
+    "icon": "📊",
+    "captionBn": "রিপোর্ট",
+    "theme": "STUDY",
+    "subIcon": null
+  },
+  {
+    "id": "vd_276",
+    "sceneType": "OBJECT",
+    "icon": "🖼️",
+    "captionBn": "ছবি / ফটো",
+    "theme": "OBJECT",
+    "subIcon": "📸"
+  },
+  {
+    "id": "vd_277",
+    "sceneType": "OBJECT",
+    "icon": "📹",
+    "captionBn": "ভিডিও",
+    "theme": "OBJECT",
+    "subIcon": null
+  },
+  {
+    "id": "vd_278",
+    "sceneType": "OBJECT",
+    "icon": "🏪",
+    "captionBn": "দোকান",
+    "theme": "PLACE",
+    "subIcon": null
+  },
+  {
+    "id": "vd_279",
+    "sceneType": "OBJECT",
+    "icon": "🏡",
+    "captionBn": "বাগান",
+    "theme": "NATURE",
+    "subIcon": "🌻"
+  },
+  {
+    "id": "vd_280",
+    "sceneType": "OBJECT",
+    "icon": "📝",
+    "captionBn": "হোমওয়ার্ক",
+    "theme": "STUDY",
+    "subIcon": "📚"
+  },
+  {
+    "id": "vd_281",
+    "sceneType": "OBJECT",
+    "icon": "🎾",
+    "captionBn": "টেনিস",
+    "theme": "ACTION",
+    "subIcon": null
+  },
+  {
+    "id": "vd_282",
+    "sceneType": "OBJECT",
+    "icon": "⚽",
+    "captionBn": "ফুটবল",
+    "theme": "ACTION",
+    "subIcon": null
+  },
+  {
+    "id": "vd_283",
+    "sceneType": "OBJECT",
+    "icon": "🌸",
+    "captionBn": "চেরি ফুল উৎসব",
+    "theme": "NATURE",
+    "subIcon": "🧺"
+  },
+  {
+    "id": "vd_284",
+    "sceneType": "QUESTION_WH",
+    "icon": "❓",
+    "captionBn": "কি?",
+    "theme": "QUESTION",
+    "subIcon": null
+  },
+  {
+    "id": "vd_285",
+    "sceneType": "OBJECT",
+    "icon": "🧑‍🤝‍🧑",
+    "captionBn": "একসাথে",
+    "theme": "PERSON",
+    "subIcon": null
+  },
+  {
+    "id": "vd_286",
+    "sceneType": "OBJECT",
+    "icon": "🤏",
+    "captionBn": "একটু / সামান্য",
+    "theme": "EXPR",
+    "subIcon": null
+  },
+  {
+    "id": "vd_287",
+    "sceneType": "OBJECT",
+    "icon": "🔁",
+    "captionBn": "সবসময়",
+    "theme": "TIME",
+    "subIcon": null
+  },
+  {
+    "id": "vd_288",
+    "sceneType": "OBJECT",
+    "icon": "🌤️",
+    "captionBn": "মাঝে মাঝে",
+    "theme": "TIME",
+    "subIcon": null
+  },
+  {
+    "id": "vd_289",
+    "sceneType": "OBJECT",
+    "icon": "➡️",
+    "captionBn": "তারপর",
+    "theme": "TIME",
+    "subIcon": null
+  },
+  {
+    "id": "vd_290",
+    "sceneType": "CHECK_YES",
+    "icon": "✅",
+    "captionBn": "হ্যাঁ",
+    "theme": "EXPR",
+    "subIcon": null
+  },
+  {
+    "id": "vd_291",
+    "sceneType": "CHECK_YES",
+    "icon": "👍",
+    "captionBn": "ভালোই তো!",
+    "theme": "GREETING",
+    "subIcon": "😊"
+  },
+  {
+    "id": "vd_292",
+    "sceneType": "CHECK_YES",
+    "icon": "💡",
+    "captionBn": "বুঝেছি",
+    "theme": "GREETING",
+    "subIcon": "✅"
+  },
+  {
+    "id": "vd_293",
+    "sceneType": "QUESTION_WH",
+    "icon": "❓",
+    "captionBn": "হ্যাঁ বলো? / কি?",
+    "theme": "QUESTION",
+    "subIcon": null
+  },
+  {
+    "id": "vd_294",
+    "sceneType": "CONVERSATION",
+    "icon": "👋",
+    "captionBn": "কাল দেখা হবে",
+    "theme": "GREETING",
+    "subIcon": "☀️"
+  },
+  {
+    "id": "vd_295",
+    "sceneType": "OBJECT",
+    "icon": "🇲🇽",
+    "captionBn": "মেক্সিকো",
+    "theme": "COUNTRY",
+    "subIcon": null
+  },
+  {
+    "id": "vd_296",
+    "sceneType": "OBJECT",
+    "icon": "✂️",
+    "captionBn": "কাটা",
+    "theme": "ACTION",
+    "subIcon": null
+  },
+  {
+    "id": "vd_297",
+    "sceneType": "GIVE_SEND",
+    "icon": "📦",
+    "captionBn": "পাঠানো",
+    "theme": "ACTION",
+    "subIcon": null
+  },
+  {
+    "id": "vd_298",
+    "sceneType": "GIVE_SEND",
+    "icon": "🎁",
+    "captionBn": "অন্যকে দেওয়া",
+    "theme": "ACTION",
+    "subIcon": null
+  },
+  {
+    "id": "vd_299",
+    "sceneType": "RECEIVE_BORROW",
+    "icon": "🎁",
+    "captionBn": "নেওয়া / পাওয়া",
+    "theme": "ACTION",
+    "subIcon": null
+  },
+  {
+    "id": "vd_300",
+    "sceneType": "GIVE_SEND",
+    "icon": "🤝",
+    "captionBn": "ধার দেওয়া",
+    "theme": "ACTION",
+    "subIcon": null
+  },
+  {
+    "id": "vd_301",
+    "sceneType": "RECEIVE_BORROW",
+    "icon": "🤝",
+    "captionBn": "ধার নেওয়া",
+    "theme": "ACTION",
+    "subIcon": null
+  },
+  {
+    "id": "vd_302",
+    "sceneType": "OBJECT",
+    "icon": "👨‍🏫",
+    "captionBn": "শেখানো / বলা",
+    "theme": "ACTION",
+    "subIcon": null
+  },
+  {
+    "id": "vd_303",
+    "sceneType": "OBJECT",
+    "icon": "🧑‍🎓",
+    "captionBn": "শেখা",
+    "theme": "ACTION",
+    "subIcon": null
+  },
+  {
+    "id": "vd_304",
+    "sceneType": "OBJECT",
+    "icon": "📞",
+    "captionBn": "ফোন করা",
+    "theme": "ACTION",
+    "subIcon": null
+  },
+  {
+    "id": "vd_305",
+    "sceneType": "OBJECT",
+    "icon": "✋",
+    "captionBn": "হাত",
+    "theme": "PERSON",
+    "subIcon": null
+  },
+  {
+    "id": "vd_306",
+    "sceneType": "OBJECT",
+    "icon": "🥢",
+    "captionBn": "চপস্টিক",
+    "theme": "OBJECT",
+    "subIcon": null
+  },
+  {
+    "id": "vd_307",
+    "sceneType": "OBJECT",
+    "icon": "🥄",
+    "captionBn": "চামচ",
+    "theme": "OBJECT",
+    "subIcon": null
+  },
+  {
+    "id": "vd_308",
+    "sceneType": "OBJECT",
+    "icon": "🔪",
+    "captionBn": "ছুরি",
+    "theme": "OBJECT",
+    "subIcon": null
+  },
+  {
+    "id": "vd_309",
+    "sceneType": "OBJECT",
+    "icon": "🍴",
+    "captionBn": "কাঁটা চামচ",
+    "theme": "OBJECT",
+    "subIcon": null
+  },
+  {
+    "id": "vd_310",
+    "sceneType": "OBJECT",
+    "icon": "✂️",
+    "captionBn": "কাঁচি",
+    "theme": "OBJECT",
+    "subIcon": null
+  },
+  {
+    "id": "vd_311",
+    "sceneType": "OBJECT",
+    "icon": "💻",
+    "captionBn": "ল্যাপটপ / পিসি",
+    "theme": "OBJECT",
+    "subIcon": null
+  },
+  {
+    "id": "vd_312",
+    "sceneType": "OBJECT",
+    "icon": "📱",
+    "captionBn": "মোবাইল ফোন",
+    "theme": "OBJECT",
+    "subIcon": null
+  },
+  {
+    "id": "vd_313",
+    "sceneType": "OBJECT",
+    "icon": "📧",
+    "captionBn": "ইমেইল",
+    "theme": "OBJECT",
+    "subIcon": null
+  },
+  {
+    "id": "vd_314",
+    "sceneType": "OBJECT",
+    "icon": "💌",
+    "captionBn": "শুভেচ্ছা কার্ড",
+    "theme": "OBJECT",
+    "subIcon": null
+  },
+  {
+    "id": "vd_315",
+    "sceneType": "OBJECT",
+    "icon": "🕳️",
+    "captionBn": "পাঞ্চ মেশিন",
+    "theme": "OBJECT",
+    "subIcon": null
+  },
+  {
+    "id": "vd_316",
+    "sceneType": "OBJECT",
+    "icon": "📎",
+    "captionBn": "স্ট্যাপলার",
+    "theme": "OBJECT",
+    "subIcon": null
+  },
+  {
+    "id": "vd_317",
+    "sceneType": "OBJECT",
+    "icon": "🎞️",
+    "captionBn": "স্কচটেপ",
+    "theme": "OBJECT",
+    "subIcon": "✂️"
+  },
+  {
+    "id": "vd_318",
+    "sceneType": "OBJECT",
+    "icon": "🧽",
+    "captionBn": "ইরেজার / রাবার",
+    "theme": "OBJECT",
+    "subIcon": null
+  },
+  {
+    "id": "vd_319",
+    "sceneType": "OBJECT",
+    "icon": "📄",
+    "captionBn": "কাগজ",
+    "theme": "OBJECT",
+    "subIcon": null
+  },
+  {
+    "id": "vd_320",
+    "sceneType": "OBJECT",
+    "icon": "🌸",
+    "captionBn": "ফুল",
+    "theme": "NATURE",
+    "subIcon": null
+  },
+  {
+    "id": "vd_321",
+    "sceneType": "OBJECT",
+    "icon": "👕",
+    "captionBn": "শার্ট",
+    "theme": "CLOTHES",
+    "subIcon": null
+  },
+  {
+    "id": "vd_322",
+    "sceneType": "OBJECT",
+    "icon": "🎁",
+    "captionBn": "উপহার",
+    "theme": "OBJECT",
+    "subIcon": null
+  },
+  {
+    "id": "vd_323",
+    "sceneType": "OBJECT",
+    "icon": "🧳",
+    "captionBn": "লাগেজ / পার্সেল",
+    "theme": "OBJECT",
+    "subIcon": null
+  },
+  {
+    "id": "vd_324",
+    "sceneType": "OBJECT",
+    "icon": "💴",
+    "captionBn": "টাকা",
+    "theme": "MONEY",
+    "subIcon": null
+  },
+  {
+    "id": "vd_325",
+    "sceneType": "OBJECT",
+    "icon": "🎫",
+    "captionBn": "ট্রেন টিকেট",
+    "theme": "OBJECT",
+    "subIcon": null
+  },
+  {
+    "id": "vd_326",
+    "sceneType": "OBJECT",
+    "icon": "🎄",
+    "captionBn": "বড়দিন",
+    "theme": "TIME",
+    "subIcon": null
+  },
+  {
+    "id": "vd_327",
+    "sceneType": "OBJECT",
+    "icon": "👨",
+    "captionBn": "বাবা",
+    "theme": "PERSON",
+    "subIcon": null
+  },
+  {
+    "id": "vd_328",
+    "sceneType": "OBJECT",
+    "icon": "👩",
+    "captionBn": "মা",
+    "theme": "PERSON",
+    "subIcon": null
+  },
+  {
+    "id": "vd_329",
+    "sceneType": "OBJECT",
+    "icon": "👨",
+    "captionBn": "বাবা",
+    "theme": "PERSON",
+    "subIcon": null
+  },
+  {
+    "id": "vd_330",
+    "sceneType": "OBJECT",
+    "icon": "👩",
+    "captionBn": "মা",
+    "theme": "PERSON",
+    "subIcon": null
+  },
+  {
+    "id": "vd_331",
+    "sceneType": "CHECK_YES",
+    "icon": "✔️",
+    "captionBn": "ইতিমধ্যে",
+    "theme": "TIME",
+    "subIcon": null
+  },
+  {
+    "id": "vd_332",
+    "sceneType": "OBJECT",
+    "icon": "⏳",
+    "captionBn": "এখনো না",
+    "theme": "TIME",
+    "subIcon": null
+  },
+  {
+    "id": "vd_333",
+    "sceneType": "OBJECT",
+    "icon": "🔜",
+    "captionBn": "শীঘ্রই / এখন থেকে",
+    "theme": "TIME",
+    "subIcon": null
+  },
+  {
+    "id": "vd_334",
+    "sceneType": "CONVERSATION",
+    "icon": "😍",
+    "captionBn": "খুব সুন্দর!",
+    "theme": "GREETING",
+    "subIcon": "✨"
+  },
+  {
+    "id": "vd_335",
+    "sceneType": "CONVERSATION",
+    "icon": "🏠",
+    "captionBn": "বাড়িতে স্বাগতম",
+    "theme": "GREETING",
+    "subIcon": "😊"
+  },
+  {
+    "id": "vd_336",
+    "sceneType": "CONVERSATION",
+    "icon": "🏠",
+    "captionBn": "ভিতরে আসুন",
+    "theme": "GREETING",
+    "subIcon": null
+  },
+  {
+    "id": "vd_337",
+    "sceneType": "CONVERSATION",
+    "icon": "🙇",
+    "captionBn": "মাফ করবেন",
+    "theme": "GREETING",
+    "subIcon": null
+  },
+  {
+    "id": "vd_338",
+    "sceneType": "QUESTION_WH",
+    "icon": "❓",
+    "captionBn": "~চলবে কি? (অফার)",
+    "theme": "QUESTION",
+    "subIcon": null
+  },
+  {
+    "id": "vd_339",
+    "sceneType": "OBJECT",
+    "icon": "🍽️",
+    "captionBn": "খাওয়া শুরু (শুকরিয়া)",
+    "theme": "FOOD",
+    "subIcon": "🙏"
+  },
+  {
+    "id": "vd_340",
+    "sceneType": "OBJECT",
+    "icon": "😋",
+    "captionBn": "খাওয়া শেষ (ধন্যবাদ)",
+    "theme": "FOOD",
+    "subIcon": "🍽️"
+  },
+  {
+    "id": "vd_341",
+    "sceneType": "CONVERSATION",
+    "icon": "🚪",
+    "captionBn": "কেউ আছেন?",
+    "theme": "GREETING",
+    "subIcon": "🙋"
+  },
+  {
+    "id": "vd_342",
+    "sceneType": "OBJECT",
+    "icon": "🇪🇸",
+    "captionBn": "স্পেন",
+    "theme": "COUNTRY",
+    "subIcon": null
+  },
+  {
+    "id": "vd_343",
+    "sceneType": "OBJECT",
+    "icon": "😎",
+    "captionBn": "সুদর্শন",
+    "theme": "ADJECTIVE",
+    "subIcon": null
+  },
+  {
+    "id": "vd_344",
+    "sceneType": "OBJECT",
+    "icon": "🌸",
+    "captionBn": "সুন্দর / পরিষ্কার",
+    "theme": "NATURE",
+    "subIcon": "✨"
+  },
+  {
+    "id": "vd_345",
+    "sceneType": "OBJECT",
+    "icon": "🤫",
+    "captionBn": "শান্ত / নিরিবিলি",
+    "theme": "ADJECTIVE",
+    "subIcon": null
+  },
+  {
+    "id": "vd_346",
+    "sceneType": "OBJECT",
+    "icon": "🎊",
+    "captionBn": "জমজমাট",
+    "theme": "ADJECTIVE",
+    "subIcon": null
+  },
+  {
+    "id": "vd_347",
+    "sceneType": "OBJECT",
+    "icon": "🏆",
+    "captionBn": "বিখ্যাত",
+    "theme": "ADJECTIVE",
+    "subIcon": "⭐"
+  },
+  {
+    "id": "vd_348",
+    "sceneType": "OBJECT",
+    "icon": "🤝",
+    "captionBn": "দয়ালু",
+    "theme": "ADJECTIVE",
+    "subIcon": "💖"
+  },
+  {
+    "id": "vd_349",
+    "sceneType": "OBJECT",
+    "icon": "💪",
+    "captionBn": "সুস্থ ও প্রাণবন্ত",
+    "theme": "ADJECTIVE",
+    "subIcon": "😄"
+  },
+  {
+    "id": "vd_350",
+    "sceneType": "OBJECT",
+    "icon": "☕",
+    "captionBn": "অবসর সময়",
+    "theme": "TIME",
+    "subIcon": "🛋️"
+  },
+  {
+    "id": "vd_351",
+    "sceneType": "OBJECT",
+    "icon": "🛠️",
+    "captionBn": "সুবিধাজনক",
+    "theme": "ADJECTIVE",
+    "subIcon": null
+  },
+  {
+    "id": "vd_352",
+    "sceneType": "OBJECT",
+    "icon": "😍",
+    "captionBn": "দারুণ / চমৎকার",
+    "theme": "ADJECTIVE",
+    "subIcon": "👍"
+  },
+  {
+    "id": "vd_353",
+    "sceneType": "SIZE_BIG",
+    "icon": "🐘",
+    "captionBn": "বড়",
+    "theme": "ADJECTIVE",
+    "subIcon": null
+  },
+  {
+    "id": "vd_354",
+    "sceneType": "SIZE_SMALL",
+    "icon": "🐭",
+    "captionBn": "ছোট",
+    "theme": "ADJECTIVE",
+    "subIcon": null
+  },
+  {
+    "id": "vd_355",
+    "sceneType": "OBJECT",
+    "icon": "🆕",
+    "captionBn": "নতুন",
+    "theme": "ADJECTIVE",
+    "subIcon": "📦"
+  },
+  {
+    "id": "vd_356",
+    "sceneType": "OBJECT",
+    "icon": "🏺",
+    "captionBn": "পুরাতন",
+    "theme": "ADJECTIVE",
+    "subIcon": null
+  },
+  {
+    "id": "vd_357",
+    "sceneType": "CHECK_YES",
+    "icon": "👍",
+    "captionBn": "ভালো",
+    "theme": "ADJECTIVE",
+    "subIcon": null
+  },
+  {
+    "id": "vd_358",
+    "sceneType": "CROSS_NO",
+    "icon": "👎",
+    "captionBn": "খারাপ",
+    "theme": "ADJECTIVE",
+    "subIcon": null
+  },
+  {
+    "id": "vd_359",
+    "sceneType": "OBJECT",
+    "icon": "🥵",
+    "captionBn": "গরম",
+    "theme": "ADJECTIVE",
+    "subIcon": "☀️"
+  },
+  {
+    "id": "vd_360",
+    "sceneType": "OBJECT",
+    "icon": "🥶",
+    "captionBn": "ঠান্ডা আবহাওয়া",
+    "theme": "ADJECTIVE",
+    "subIcon": "❄️"
+  },
+  {
+    "id": "vd_361",
+    "sceneType": "OBJECT",
+    "icon": "🧊",
+    "captionBn": "ঠান্ডা (স্পর্শে)",
+    "theme": "ADJECTIVE",
+    "subIcon": null
+  },
+  {
+    "id": "vd_362",
+    "sceneType": "OBJECT",
+    "icon": "🧩",
+    "captionBn": "কঠিন",
+    "theme": "ADJECTIVE",
+    "subIcon": null
+  },
+  {
+    "id": "vd_363",
+    "sceneType": "OBJECT",
+    "icon": "😊",
+    "captionBn": "সহজ",
+    "theme": "ADJECTIVE",
+    "subIcon": null
+  },
+  {
+    "id": "vd_364",
+    "sceneType": "HEIGHT_HIGH",
+    "icon": "🏔️",
+    "captionBn": "উঁচু / দামি",
+    "theme": "ADJECTIVE",
+    "subIcon": null
+  },
+  {
+    "id": "vd_365",
+    "sceneType": "OBJECT",
+    "icon": "🏷️",
+    "captionBn": "সস্তা / কম দাম",
+    "theme": "ADJECTIVE",
+    "subIcon": null
+  },
+  {
+    "id": "vd_366",
+    "sceneType": "HEIGHT_LOW",
+    "icon": "⬇️",
+    "captionBn": "নিচু",
+    "theme": "ADJECTIVE",
+    "subIcon": null
+  },
+  {
+    "id": "vd_367",
+    "sceneType": "OBJECT",
+    "icon": "🤩",
+    "captionBn": "মজার",
+    "theme": "ADJECTIVE",
+    "subIcon": null
+  },
+  {
+    "id": "vd_368",
+    "sceneType": "OBJECT",
+    "icon": "😋",
+    "captionBn": "সুস্বাদু",
+    "theme": "ADJECTIVE",
+    "subIcon": "🍽️"
+  },
+  {
+    "id": "vd_369",
+    "sceneType": "OBJECT",
+    "icon": "🏃",
+    "captionBn": "ব্যস্ত",
+    "theme": "ADJECTIVE",
+    "subIcon": "📋"
+  },
+  {
+    "id": "vd_370",
+    "sceneType": "OBJECT",
+    "icon": "🎉",
+    "captionBn": "আনন্দদায়ক",
+    "theme": "ADJECTIVE",
+    "subIcon": null
+  },
+  {
+    "id": "vd_371",
+    "sceneType": "COLOR_SWATCH",
+    "icon": "#FFFFFF|সাদা",
+    "captionBn": "সাদা রঙ",
+    "theme": "ADJECTIVE",
+    "subIcon": null
+  },
+  {
+    "id": "vd_372",
+    "sceneType": "COLOR_SWATCH",
+    "icon": "#1F2937|কালো",
+    "captionBn": "কালো রঙ",
+    "theme": "ADJECTIVE",
+    "subIcon": null
+  },
+  {
+    "id": "vd_373",
+    "sceneType": "COLOR_SWATCH",
+    "icon": "#EF4444|লাল",
+    "captionBn": "লাল রঙ",
+    "theme": "ADJECTIVE",
+    "subIcon": null
+  },
+  {
+    "id": "vd_374",
+    "sceneType": "COLOR_SWATCH",
+    "icon": "#3B82F6|নীল",
+    "captionBn": "নীল রঙ",
+    "theme": "ADJECTIVE",
+    "subIcon": null
+  },
+  {
+    "id": "vd_375",
+    "sceneType": "OBJECT",
+    "icon": "🌸",
+    "captionBn": "সাকুরা ফুল",
+    "theme": "NATURE",
+    "subIcon": null
+  },
+  {
+    "id": "vd_376",
+    "sceneType": "OBJECT",
+    "icon": "⛰️",
+    "captionBn": "পাহাড়",
+    "theme": "NATURE",
+    "subIcon": null
+  },
+  {
+    "id": "vd_377",
+    "sceneType": "OBJECT",
+    "icon": "🏙️",
+    "captionBn": "শহর",
+    "theme": "PLACE",
+    "subIcon": null
+  },
+  {
+    "id": "vd_378",
+    "sceneType": "OBJECT",
+    "icon": "🍽️",
+    "captionBn": "খাবার",
+    "theme": "FOOD",
+    "subIcon": null
+  },
+  {
+    "id": "vd_379",
+    "sceneType": "OBJECT",
+    "icon": "🗺️",
+    "captionBn": "জায়গা / স্থান",
+    "theme": "PLACE",
+    "subIcon": "📍"
+  },
+  {
+    "id": "vd_380",
+    "sceneType": "OBJECT",
+    "icon": "🏘️",
+    "captionBn": "হোস্টেল",
+    "theme": "PLACE",
+    "subIcon": null
+  },
+  {
+    "id": "vd_381",
+    "sceneType": "OBJECT",
+    "icon": "🍽️",
+    "captionBn": "রেস্তোরাঁ",
+    "theme": "PLACE",
+    "subIcon": null
+  },
+  {
+    "id": "vd_382",
+    "sceneType": "OBJECT",
+    "icon": "🏡",
+    "captionBn": "জীবনযাপন",
+    "theme": "PERSON",
+    "subIcon": null
+  },
+  {
+    "id": "vd_383",
+    "sceneType": "OBJECT",
+    "icon": "💼",
+    "captionBn": "কাজ / চাকরি",
+    "theme": "ACTION",
+    "subIcon": null
+  },
+  {
+    "id": "vd_384",
+    "sceneType": "QUESTION_WH",
+    "icon": "❓",
+    "captionBn": "কেমন?",
+    "theme": "QUESTION",
+    "subIcon": null
+  },
+  {
+    "id": "vd_385",
+    "sceneType": "QUESTION_WH",
+    "icon": "🔍",
+    "captionBn": "কী ধরনের?",
+    "theme": "QUESTION",
+    "subIcon": null
+  },
+  {
+    "id": "vd_386",
+    "sceneType": "QTY_MANY",
+    "icon": "🔥",
+    "captionBn": "অনেক / খুব",
+    "theme": "ADJECTIVE",
+    "subIcon": null
+  },
+  {
+    "id": "vd_387",
+    "sceneType": "QTY_FEW",
+    "icon": "🤏",
+    "captionBn": "তেমন না",
+    "theme": "ADJECTIVE",
+    "subIcon": null
+  },
+  {
+    "id": "vd_388",
+    "sceneType": "PAIR_LINK",
+    "icon": "➕",
+    "captionBn": "এবং আরও",
+    "theme": "EXPR",
+    "subIcon": null
+  },
+  {
+    "id": "vd_389",
+    "sceneType": "PAIR_LINK",
+    "icon": "🔀",
+    "captionBn": "~কিন্তু~",
+    "theme": "EXPR",
+    "subIcon": null
+  },
+  {
+    "id": "vd_390",
+    "sceneType": "OBJECT",
+    "icon": "💪",
+    "captionBn": "সুস্থ ও প্রাণবন্ত",
+    "theme": "ADJECTIVE",
+    "subIcon": "😄"
+  },
+  {
+    "id": "vd_391",
+    "sceneType": "CHECK_YES",
+    "icon": "👍",
+    "captionBn": "তাই তো!",
+    "theme": "GREETING",
+    "subIcon": null
+  },
+  {
+    "id": "vd_392",
+    "sceneType": "QUESTION_WH",
+    "icon": "❓",
+    "captionBn": "আরও ১ কাপ / গ্লাস চলবে ক",
+    "theme": "QUESTION",
+    "subIcon": null
+  },
+  {
+    "id": "vd_393",
+    "sceneType": "CROSS_NO",
+    "icon": "🙅",
+    "captionBn": "না, থাক ধন্যবাদ",
+    "theme": "GREETING",
+    "subIcon": null
+  },
+  {
+    "id": "vd_394",
+    "sceneType": "CONVERSATION",
+    "icon": "⌚",
+    "captionBn": "ইতিমধ্যে ~",
+    "theme": "GREETING",
+    "subIcon": null
+  },
+  {
+    "id": "vd_395",
+    "sceneType": "CONVERSATION",
+    "icon": "🚶",
+    "captionBn": "এখন বিদায় নিই",
+    "theme": "GREETING",
+    "subIcon": "👋"
+  },
+  {
+    "id": "vd_396",
+    "sceneType": "CROSS_NO",
+    "icon": "❌",
+    "captionBn": "নাহ / না",
+    "theme": "GREETING",
+    "subIcon": null
+  },
+  {
+    "id": "vd_397",
+    "sceneType": "CONVERSATION",
+    "icon": "🏠",
+    "captionBn": "আবার আসবেন",
+    "theme": "GREETING",
+    "subIcon": "👋"
+  },
+  {
+    "id": "vd_398",
+    "sceneType": "RECEIVE_BORROW",
+    "icon": "🤝",
+    "captionBn": "ধার নেওয়া",
+    "theme": "ACTION",
+    "subIcon": null
+  },
+  {
+    "id": "vd_399",
+    "sceneType": "OBJECT",
+    "icon": "📦",
+    "captionBn": "আছে (জিনিস)",
+    "theme": "OBJECT",
+    "subIcon": null
+  },
+  {
+    "id": "vd_400",
+    "sceneType": "OBJECT",
+    "icon": "❤️",
+    "captionBn": "পছন্দ",
+    "theme": "ADJECTIVE",
+    "subIcon": null
+  },
+  {
+    "id": "vd_401",
+    "sceneType": "OBJECT",
+    "icon": "💔",
+    "captionBn": "অপছন্দ",
+    "theme": "ADJECTIVE",
+    "subIcon": null
+  },
+  {
+    "id": "vd_402",
+    "sceneType": "OBJECT",
+    "icon": "🏆",
+    "captionBn": "দক্ষ / পারদর্শী",
+    "theme": "ADJECTIVE",
+    "subIcon": null
+  },
+  {
+    "id": "vd_403",
+    "sceneType": "OBJECT",
+    "icon": "😅",
+    "captionBn": "অদক্ষ / কাঁচা",
+    "theme": "ADJECTIVE",
+    "subIcon": null
+  },
+  {
+    "id": "vd_404",
+    "sceneType": "OBJECT",
+    "icon": "🥤",
+    "captionBn": "পানীয়",
+    "theme": "FOOD",
+    "subIcon": null
+  },
+  {
+    "id": "vd_405",
+    "sceneType": "OBJECT",
+    "icon": "🍳",
+    "captionBn": "রান্না / ডিশ",
+    "theme": "FOOD",
+    "subIcon": null
+  },
+  {
+    "id": "vd_406",
+    "sceneType": "OBJECT",
+    "icon": "🏅",
+    "captionBn": "খেলাধুলা",
+    "theme": "ACTION",
+    "subIcon": null
+  },
+  {
+    "id": "vd_407",
+    "sceneType": "OBJECT",
+    "icon": "⚾",
+    "captionBn": "বেসবল",
+    "theme": "ACTION",
+    "subIcon": null
+  },
+  {
+    "id": "vd_408",
+    "sceneType": "OBJECT",
+    "icon": "💃",
+    "captionBn": "নাচ",
+    "theme": "ACTION",
+    "subIcon": null
+  },
+  {
+    "id": "vd_409",
+    "sceneType": "OBJECT",
+    "icon": "🧳",
+    "captionBn": "ভ্রমণ",
+    "theme": "ACTION",
+    "subIcon": "✈️"
+  },
+  {
+    "id": "vd_410",
+    "sceneType": "OBJECT",
+    "icon": "🎵",
+    "captionBn": "সংগীত",
+    "theme": "ACTION",
+    "subIcon": null
+  },
+  {
+    "id": "vd_411",
+    "sceneType": "OBJECT",
+    "icon": "🎤",
+    "captionBn": "গান",
+    "theme": "ACTION",
+    "subIcon": null
+  },
+  {
+    "id": "vd_412",
+    "sceneType": "OBJECT",
+    "icon": "🎻",
+    "captionBn": "ক্লাসিক্যাল মিউজিক",
+    "theme": "OBJECT",
+    "subIcon": null
+  },
+  {
+    "id": "vd_413",
+    "sceneType": "OBJECT",
+    "icon": "🎷",
+    "captionBn": "জ্যাজ মিউজিক",
+    "theme": "OBJECT",
+    "subIcon": null
+  },
+  {
+    "id": "vd_414",
+    "sceneType": "OBJECT",
+    "icon": "🎟️",
+    "captionBn": "কনসার্ট",
+    "theme": "OBJECT",
+    "subIcon": "🎵"
+  },
+  {
+    "id": "vd_415",
+    "sceneType": "OBJECT",
+    "icon": "🎤",
+    "captionBn": "কারাওকে",
+    "theme": "OBJECT",
+    "subIcon": "🎶"
+  },
+  {
+    "id": "vd_416",
+    "sceneType": "OBJECT",
+    "icon": "🎭",
+    "captionBn": "কাবুকি নাটক",
+    "theme": "OBJECT",
+    "subIcon": null
+  },
+  {
+    "id": "vd_417",
+    "sceneType": "OBJECT",
+    "icon": "🎨",
+    "captionBn": "আঁকা ছবি",
+    "theme": "OBJECT",
+    "subIcon": null
+  },
+  {
+    "id": "vd_418",
+    "sceneType": "KANJI_BADGE",
+    "icon": "字",
+    "captionBn": "অক্ষর / বর্ণ",
+    "theme": "STUDY",
+    "subIcon": null
+  },
+  {
+    "id": "vd_419",
+    "sceneType": "KANJI_BADGE",
+    "icon": "漢",
+    "captionBn": "কাঞ্জি অক্ষর",
+    "theme": "STUDY",
+    "subIcon": null
+  },
+  {
+    "id": "vd_420",
+    "sceneType": "KANJI_BADGE",
+    "icon": "あ",
+    "captionBn": "হিরাগানা",
+    "theme": "STUDY",
+    "subIcon": null
+  },
+  {
+    "id": "vd_421",
+    "sceneType": "KANJI_BADGE",
+    "icon": "ア",
+    "captionBn": "কাতাকানা",
+    "theme": "STUDY",
+    "subIcon": null
+  },
+  {
+    "id": "vd_422",
+    "sceneType": "KANJI_BADGE",
+    "icon": "ABC",
+    "captionBn": "রোমাজি",
+    "theme": "STUDY",
+    "subIcon": null
+  },
+  {
+    "id": "vd_423",
+    "sceneType": "OBJECT",
+    "icon": "💰",
+    "captionBn": "ভাংতি টাকা",
+    "theme": "MONEY",
+    "subIcon": "💴"
+  },
+  {
+    "id": "vd_424",
+    "sceneType": "OBJECT",
+    "icon": "🎟️",
+    "captionBn": "টিকেট",
+    "theme": "OBJECT",
+    "subIcon": null
+  },
+  {
+    "id": "vd_425",
+    "sceneType": "CLOCK_TIME",
+    "icon": "⌛",
+    "captionBn": "সময় / ঘণ্টা",
+    "theme": "TIME",
+    "subIcon": null
+  },
+  {
+    "id": "vd_426",
+    "sceneType": "OBJECT",
+    "icon": "📝",
+    "captionBn": "জরুরি কাজ",
+    "theme": "ACTION",
+    "subIcon": "💼"
+  },
+  {
+    "id": "vd_427",
+    "sceneType": "OBJECT",
+    "icon": "🤝",
+    "captionBn": "প্রতিশ্রুতি",
+    "theme": "ACTION",
+    "subIcon": null
+  },
+  {
+    "id": "vd_428",
+    "sceneType": "OBJECT",
+    "icon": "🧑‍🍳",
+    "captionBn": "পার্ট-টাইম জব",
+    "theme": "ACTION",
+    "subIcon": "💴"
+  },
+  {
+    "id": "vd_429",
+    "sceneType": "OBJECT",
+    "icon": "🤵",
+    "captionBn": "স্বামী",
+    "theme": "PERSON",
+    "subIcon": null
+  },
+  {
+    "id": "vd_430",
+    "sceneType": "OBJECT",
+    "icon": "🤵",
+    "captionBn": "স্বামী",
+    "theme": "PERSON",
+    "subIcon": null
+  },
+  {
+    "id": "vd_431",
+    "sceneType": "OBJECT",
+    "icon": "👩",
+    "captionBn": "স্ত্রী",
+    "theme": "PERSON",
+    "subIcon": null
+  },
+  {
+    "id": "vd_432",
+    "sceneType": "OBJECT",
+    "icon": "👩",
+    "captionBn": "স্ত্রী",
+    "theme": "PERSON",
+    "subIcon": null
+  },
+  {
+    "id": "vd_433",
+    "sceneType": "OBJECT",
+    "icon": "🧒",
+    "captionBn": "শিশু",
+    "theme": "PERSON",
+    "subIcon": null
+  },
+  {
+    "id": "vd_434",
+    "sceneType": "OBJECT",
+    "icon": "👍",
+    "captionBn": "খুব ভালোভাবে",
+    "theme": "ADJECTIVE",
+    "subIcon": null
+  },
+  {
+    "id": "vd_435",
+    "sceneType": "OBJECT",
+    "icon": "📊",
+    "captionBn": "মোটামুটি",
+    "theme": "ADJECTIVE",
+    "subIcon": null
+  },
+  {
+    "id": "vd_436",
+    "sceneType": "QTY_MANY",
+    "icon": "🧺",
+    "captionBn": "অনেক / প্রচুর",
+    "theme": "ADJECTIVE",
+    "subIcon": null
+  },
+  {
+    "id": "vd_437",
+    "sceneType": "QTY_FEW",
+    "icon": "🤏",
+    "captionBn": "অল্প / সামান্য",
+    "theme": "ADJECTIVE",
+    "subIcon": null
+  },
+  {
+    "id": "vd_438",
+    "sceneType": "CROSS_NO",
+    "icon": "🚫",
+    "captionBn": "একেবারেই না",
+    "theme": "EXPR",
+    "subIcon": null
+  },
+  {
+    "id": "vd_439",
+    "sceneType": "OBJECT",
+    "icon": "⚡",
+    "captionBn": "তাড়াতাড়ি",
+    "theme": "ACTION",
+    "subIcon": null
+  },
+  {
+    "id": "vd_440",
+    "sceneType": "OBJECT",
+    "icon": "💡",
+    "captionBn": "~কারণে",
+    "theme": "EXPR",
+    "subIcon": null
+  },
+  {
+    "id": "vd_441",
+    "sceneType": "QUESTION_WH",
+    "icon": "❓",
+    "captionBn": "কেন?",
+    "theme": "QUESTION",
+    "subIcon": null
+  },
+  {
+    "id": "vd_442",
+    "sceneType": "CONVERSATION",
+    "icon": "🤲",
+    "captionBn": "ধার দিন প্লিজ",
+    "theme": "GREETING",
+    "subIcon": "📖"
+  },
+  {
+    "id": "vd_443",
+    "sceneType": "CHECK_YES",
+    "icon": "👌",
+    "captionBn": "অবশ্যই / ঠিক আছে",
+    "theme": "GREETING",
+    "subIcon": null
+  },
+  {
+    "id": "vd_444",
+    "sceneType": "CONVERSATION",
+    "icon": "😔",
+    "captionBn": "দুঃখজনক",
+    "theme": "GREETING",
+    "subIcon": null
+  },
+  {
+    "id": "vd_445",
+    "sceneType": "CONVERSATION",
+    "icon": "😮",
+    "captionBn": "আরে!",
+    "theme": "GREETING",
+    "subIcon": null
+  },
+  {
+    "id": "vd_446",
+    "sceneType": "QUESTION_WH",
+    "icon": "❓",
+    "captionBn": "একত্রে (কোনো কাজ) হবে না",
+    "theme": "QUESTION",
+    "subIcon": null
+  },
+  {
+    "id": "vd_447",
+    "sceneType": "CROSS_NO",
+    "icon": "😅",
+    "captionBn": "একটু সমস্যা আছে",
+    "theme": "GREETING",
+    "subIcon": null
+  },
+  {
+    "id": "vd_448",
+    "sceneType": "QUESTION_WH",
+    "icon": "❓",
+    "captionBn": "সম্ভব নয় কি?",
+    "theme": "QUESTION",
+    "subIcon": null
+  },
+  {
+    "id": "vd_449",
+    "sceneType": "CONVERSATION",
+    "icon": "📅",
+    "captionBn": "আবার অন্যদিন",
+    "theme": "GREETING",
+    "subIcon": "🙏"
+  },
+  {
+    "id": "vd_450",
+    "sceneType": "OBJECT",
+    "icon": "📦",
+    "captionBn": "আছে (বস্তু)",
+    "theme": "OBJECT",
+    "subIcon": null
+  },
+  {
+    "id": "vd_451",
+    "sceneType": "OBJECT",
+    "icon": "🧍",
+    "captionBn": "আছে (মানুষ/প্রাণী)",
+    "theme": "PERSON",
+    "subIcon": null
+  },
+  {
+    "id": "vd_452",
+    "sceneType": "OBJECT",
+    "icon": "🌈",
+    "captionBn": "বিভিন্ন রকম",
+    "theme": "ADJECTIVE",
+    "subIcon": null
+  },
+  {
+    "id": "vd_453",
+    "sceneType": "OBJECT",
+    "icon": "👨",
+    "captionBn": "পুরুষ",
+    "theme": "PERSON",
+    "subIcon": null
+  },
+  {
+    "id": "vd_454",
+    "sceneType": "OBJECT",
+    "icon": "👩",
+    "captionBn": "মহিলা",
+    "theme": "PERSON",
+    "subIcon": null
+  },
+  {
+    "id": "vd_455",
+    "sceneType": "OBJECT",
+    "icon": "👦",
+    "captionBn": "ছেলে / বালক",
+    "theme": "PERSON",
+    "subIcon": null
+  },
+  {
+    "id": "vd_456",
+    "sceneType": "OBJECT",
+    "icon": "👧",
+    "captionBn": "মেয়ে / বালিকা",
+    "theme": "PERSON",
+    "subIcon": null
+  },
+  {
+    "id": "vd_457",
+    "sceneType": "OBJECT",
+    "icon": "🐶",
+    "captionBn": "কুকুর",
+    "theme": "NATURE",
+    "subIcon": null
+  },
+  {
+    "id": "vd_458",
+    "sceneType": "OBJECT",
+    "icon": "🐱",
+    "captionBn": "বিড়াল",
+    "theme": "NATURE",
+    "subIcon": null
+  },
+  {
+    "id": "vd_459",
+    "sceneType": "OBJECT",
+    "icon": "🐼",
+    "captionBn": "পান্ডা",
+    "theme": "NATURE",
+    "subIcon": null
+  },
+  {
+    "id": "vd_460",
+    "sceneType": "OBJECT",
+    "icon": "🐘",
+    "captionBn": "হাতি",
+    "theme": "NATURE",
+    "subIcon": null
+  },
+  {
+    "id": "vd_461",
+    "sceneType": "OBJECT",
+    "icon": "🌳",
+    "captionBn": "গাছ",
+    "theme": "NATURE",
+    "subIcon": null
+  },
+  {
+    "id": "vd_462",
+    "sceneType": "OBJECT",
+    "icon": "📦",
+    "captionBn": "পণ্য / জিনিস",
+    "theme": "OBJECT",
+    "subIcon": null
+  },
+  {
+    "id": "vd_463",
+    "sceneType": "OBJECT",
+    "icon": "🔋",
+    "captionBn": "ব্যাটারি",
+    "theme": "OBJECT",
+    "subIcon": null
+  },
+  {
+    "id": "vd_464",
+    "sceneType": "OBJECT",
+    "icon": "📦",
+    "captionBn": "বক্স / বাক্স",
+    "theme": "OBJECT",
+    "subIcon": null
+  },
+  {
+    "id": "vd_465",
+    "sceneType": "OBJECT",
+    "icon": "🎛️",
+    "captionBn": "সুইচ",
+    "theme": "OBJECT",
+    "subIcon": null
+  },
+  {
+    "id": "vd_466",
+    "sceneType": "OBJECT",
+    "icon": "🧊",
+    "captionBn": "রেফ্রিজারেটর",
+    "theme": "OBJECT",
+    "subIcon": null
+  },
+  {
+    "id": "vd_467",
+    "sceneType": "DESK_TABLE",
+    "icon": "🪵",
+    "captionBn": "টেবিল",
+    "theme": "OBJECT",
+    "subIcon": null
+  },
+  {
+    "id": "vd_468",
+    "sceneType": "OBJECT",
+    "icon": "🛏️",
+    "captionBn": "বিছানা",
+    "theme": "OBJECT",
+    "subIcon": null
+  },
+  {
+    "id": "vd_469",
+    "sceneType": "OBJECT",
+    "icon": "🗄️",
+    "captionBn": "শেলফ / তাক",
+    "theme": "OBJECT",
+    "subIcon": null
+  },
+  {
+    "id": "vd_470",
+    "sceneType": "OBJECT",
+    "icon": "🚪",
+    "captionBn": "দরজা",
+    "theme": "OBJECT",
+    "subIcon": null
+  },
+  {
+    "id": "vd_471",
+    "sceneType": "WINDOW",
+    "icon": "🪟",
+    "captionBn": "জানালা",
+    "theme": "OBJECT",
+    "subIcon": null
+  },
+  {
+    "id": "vd_472",
+    "sceneType": "OBJECT",
+    "icon": "📮",
+    "captionBn": "পোস্টবক্স",
+    "theme": "OBJECT",
+    "subIcon": null
+  },
+  {
+    "id": "vd_473",
+    "sceneType": "OBJECT",
+    "icon": "🏢",
+    "captionBn": "ভবন",
+    "theme": "PLACE",
+    "subIcon": null
+  },
+  {
+    "id": "vd_474",
+    "sceneType": "OBJECT",
+    "icon": "🏧",
+    "captionBn": "এটিএম বুথ",
+    "theme": "PLACE",
+    "subIcon": null
+  },
+  {
+    "id": "vd_475",
+    "sceneType": "OBJECT",
+    "icon": "🏪",
+    "captionBn": "কনভিনিয়েন্স স্টোর",
+    "theme": "PLACE",
+    "subIcon": null
+  },
+  {
+    "id": "vd_476",
+    "sceneType": "OBJECT",
+    "icon": "🏞️",
+    "captionBn": "পার্ক",
+    "theme": "PLACE",
+    "subIcon": null
+  },
+  {
+    "id": "vd_477",
+    "sceneType": "OBJECT",
+    "icon": "☕",
+    "captionBn": "কফি শপ",
+    "theme": "PLACE",
+    "subIcon": "🏪"
+  },
+  {
+    "id": "vd_478",
+    "sceneType": "OBJECT",
+    "icon": "🏪",
+    "captionBn": "~দোকান",
+    "theme": "PLACE",
+    "subIcon": null
+  },
+  {
+    "id": "vd_479",
+    "sceneType": "OBJECT",
+    "icon": "🚏",
+    "captionBn": "বাস/ট্যাক্সি স্টপ",
+    "theme": "PLACE",
+    "subIcon": null
+  },
+  {
+    "id": "vd_480",
+    "sceneType": "OBJECT",
+    "icon": "🗺️",
+    "captionBn": "জেলা / প্রদেশ",
+    "theme": "PLACE",
+    "subIcon": null
+  },
+  {
+    "id": "vd_481",
+    "sceneType": "POS_UP",
+    "icon": "🔴",
+    "captionBn": "উপরে",
+    "theme": "POSITION",
+    "subIcon": null
+  },
+  {
+    "id": "vd_482",
+    "sceneType": "POS_DOWN",
+    "icon": "🔴",
+    "captionBn": "নিচে",
+    "theme": "POSITION",
+    "subIcon": null
+  },
+  {
+    "id": "vd_483",
+    "sceneType": "POS_FRONT",
+    "icon": "🔴",
+    "captionBn": "সামনে",
+    "theme": "POSITION",
+    "subIcon": null
+  },
+  {
+    "id": "vd_484",
+    "sceneType": "POS_BEHIND",
+    "icon": "🔴",
+    "captionBn": "পিছনে",
+    "theme": "POSITION",
+    "subIcon": null
+  },
+  {
+    "id": "vd_485",
+    "sceneType": "POS_RIGHT",
+    "icon": "➡️",
+    "captionBn": "ডানে",
+    "theme": "POSITION",
+    "subIcon": null
+  },
+  {
+    "id": "vd_486",
+    "sceneType": "POS_LEFT",
+    "icon": "⬅️",
+    "captionBn": "বামে",
+    "theme": "POSITION",
+    "subIcon": null
+  },
+  {
+    "id": "vd_487",
+    "sceneType": "POS_INSIDE",
+    "icon": "🔴",
+    "captionBn": "ভিতরে",
+    "theme": "POSITION",
+    "subIcon": null
+  },
+  {
+    "id": "vd_488",
+    "sceneType": "POS_OUTSIDE",
+    "icon": "🔴",
+    "captionBn": "বাহিরে",
+    "theme": "POSITION",
+    "subIcon": null
+  },
+  {
+    "id": "vd_489",
+    "sceneType": "POS_NEXT",
+    "icon": "🏠",
+    "captionBn": "পাশে",
+    "theme": "POSITION",
+    "subIcon": null
+  },
+  {
+    "id": "vd_490",
+    "sceneType": "POS_NEAR",
+    "icon": "📍",
+    "captionBn": "কাছে",
+    "theme": "POSITION",
+    "subIcon": null
+  },
+  {
+    "id": "vd_491",
+    "sceneType": "POS_BETWEEN",
+    "icon": "🔴",
+    "captionBn": "মাঝখানে",
+    "theme": "POSITION",
+    "subIcon": null
+  },
+  {
+    "id": "vd_492",
+    "sceneType": "PAIR_LINK",
+    "icon": "🔗",
+    "captionBn": "এবং (ইত্যাদি)",
+    "theme": "STUDY",
+    "subIcon": null
+  },
+  {
+    "id": "vd_493",
+    "sceneType": "CONVERSATION",
+    "icon": "🙏",
+    "captionBn": "অনেক ধন্যবাদ",
+    "theme": "GREETING",
+    "subIcon": null
+  },
+  {
+    "id": "vd_494",
+    "sceneType": "OBJECT",
+    "icon": "🍶",
+    "captionBn": "ফিশ সস",
+    "theme": "FOOD",
+    "subIcon": null
+  },
+  {
+    "id": "vd_495",
+    "sceneType": "OBJECT",
+    "icon": "🛒",
+    "captionBn": "কর্ণার / বিভাগ",
+    "theme": "PLACE",
+    "subIcon": null
+  },
+  {
+    "id": "vd_496",
+    "sceneType": "POS_DOWN",
+    "icon": "⬇️",
+    "captionBn": "সবচেয়ে নিচে",
+    "theme": "POSITION",
+    "subIcon": null
+  },
+  {
+    "id": "vd_497",
+    "sceneType": "OBJECT",
+    "icon": "🧍",
+    "captionBn": "আছে (মানুষ)",
+    "theme": "PERSON",
+    "subIcon": null
+  },
+  {
+    "id": "vd_498",
+    "sceneType": "OBJECT",
+    "icon": "🧍",
+    "captionBn": "আছেন / থাকা (প্রাণী)",
+    "theme": "PERSON",
+    "subIcon": "🏠"
+  },
+  {
+    "id": "vd_499",
+    "sceneType": "OBJECT",
+    "icon": "⏱️",
+    "captionBn": "সময়/টাকা লাগা",
+    "theme": "TIME",
+    "subIcon": "💴"
+  },
+  {
+    "id": "vd_500",
+    "sceneType": "OBJECT",
+    "icon": "🏡",
+    "captionBn": "বসবাস করা",
+    "theme": "ACTION",
+    "subIcon": null
+  },
+  {
+    "id": "vd_501",
+    "sceneType": "COUNT_DOTS",
+    "icon": "1",
+    "captionBn": "১টি জিনিস",
+    "theme": "NUMBER",
+    "subIcon": null
+  },
+  {
+    "id": "vd_502",
+    "sceneType": "COUNT_DOTS",
+    "icon": "2",
+    "captionBn": "২টি জিনিস",
+    "theme": "NUMBER",
+    "subIcon": null
+  },
+  {
+    "id": "vd_503",
+    "sceneType": "COUNT_DOTS",
+    "icon": "3",
+    "captionBn": "৩টি জিনিস",
+    "theme": "NUMBER",
+    "subIcon": null
+  },
+  {
+    "id": "vd_504",
+    "sceneType": "COUNT_DOTS",
+    "icon": "4",
+    "captionBn": "৪টি জিনিস",
+    "theme": "NUMBER",
+    "subIcon": null
+  },
+  {
+    "id": "vd_505",
+    "sceneType": "COUNT_DOTS",
+    "icon": "5",
+    "captionBn": "৫টি জিনিস",
+    "theme": "NUMBER",
+    "subIcon": null
+  },
+  {
+    "id": "vd_506",
+    "sceneType": "COUNT_DOTS",
+    "icon": "6",
+    "captionBn": "৬টি জিনিস",
+    "theme": "NUMBER",
+    "subIcon": null
+  },
+  {
+    "id": "vd_507",
+    "sceneType": "COUNT_DOTS",
+    "icon": "7",
+    "captionBn": "৭টি জিনিস",
+    "theme": "NUMBER",
+    "subIcon": null
+  },
+  {
+    "id": "vd_508",
+    "sceneType": "COUNT_DOTS",
+    "icon": "8",
+    "captionBn": "৮টি জিনিস",
+    "theme": "NUMBER",
+    "subIcon": null
+  },
+  {
+    "id": "vd_509",
+    "sceneType": "COUNT_DOTS",
+    "icon": "9",
+    "captionBn": "৯টি জিনিস",
+    "theme": "NUMBER",
+    "subIcon": null
+  },
+  {
+    "id": "vd_510",
+    "sceneType": "COUNT_DOTS",
+    "icon": "10",
+    "captionBn": "১০টি জিনিস",
+    "theme": "NUMBER",
+    "subIcon": null
+  },
+  {
+    "id": "vd_511",
+    "sceneType": "QUESTION_WH",
+    "icon": "🔢",
+    "captionBn": "কয়টি?",
+    "theme": "QUESTION",
+    "subIcon": null
+  },
+  {
+    "id": "vd_512",
+    "sceneType": "OBJECT",
+    "icon": "🧍",
+    "captionBn": "১ জন",
+    "theme": "PERSON",
+    "subIcon": null
+  },
+  {
+    "id": "vd_513",
+    "sceneType": "OBJECT",
+    "icon": "🧑‍🤝‍🧑",
+    "captionBn": "২ জন",
+    "theme": "PERSON",
+    "subIcon": null
+  },
+  {
+    "id": "vd_514",
+    "sceneType": "OBJECT",
+    "icon": "👥",
+    "captionBn": "~জন মানুষ",
+    "theme": "PERSON",
+    "subIcon": null
+  },
+  {
+    "id": "vd_515",
+    "sceneType": "OBJECT",
+    "icon": "🚗",
+    "captionBn": "~টি যন্ত্র/গাড়ি",
+    "theme": "OBJECT",
+    "subIcon": null
+  },
+  {
+    "id": "vd_516",
+    "sceneType": "OBJECT",
+    "icon": "📃",
+    "captionBn": "~টি (কাগজ/পাতলা)",
+    "theme": "OBJECT",
+    "subIcon": "🔢"
+  },
+  {
+    "id": "vd_517",
+    "sceneType": "OBJECT",
+    "icon": "🔁",
+    "captionBn": "~বার",
+    "theme": "NUMBER",
+    "subIcon": null
+  },
+  {
+    "id": "vd_518",
+    "sceneType": "OBJECT",
+    "icon": "🍎",
+    "captionBn": "আপেল",
+    "theme": "FOOD",
+    "subIcon": null
+  },
+  {
+    "id": "vd_519",
+    "sceneType": "OBJECT",
+    "icon": "🍊",
+    "captionBn": "কমলা",
+    "theme": "FOOD",
+    "subIcon": null
+  },
+  {
+    "id": "vd_520",
+    "sceneType": "OBJECT",
+    "icon": "🥪",
+    "captionBn": "স্যান্ডউইচ",
+    "theme": "FOOD",
+    "subIcon": null
+  },
+  {
+    "id": "vd_521",
+    "sceneType": "OBJECT",
+    "icon": "🍛",
+    "captionBn": "কারি ভাত",
+    "theme": "FOOD",
+    "subIcon": null
+  },
+  {
+    "id": "vd_522",
+    "sceneType": "OBJECT",
+    "icon": "🍨",
+    "captionBn": "আইসক্রিম",
+    "theme": "FOOD",
+    "subIcon": null
+  },
+  {
+    "id": "vd_523",
+    "sceneType": "OBJECT",
+    "icon": "📮",
+    "captionBn": "ডাক টিকেট",
+    "theme": "OBJECT",
+    "subIcon": null
+  },
+  {
+    "id": "vd_524",
+    "sceneType": "OBJECT",
+    "icon": "✉️",
+    "captionBn": "পোস্ট কার্ড",
+    "theme": "OBJECT",
+    "subIcon": "🖼️"
+  },
+  {
+    "id": "vd_525",
+    "sceneType": "OBJECT",
+    "icon": "✉️",
+    "captionBn": "চিঠির খাম",
+    "theme": "OBJECT",
+    "subIcon": null
+  },
+  {
+    "id": "vd_526",
+    "sceneType": "OBJECT",
+    "icon": "👨‍👩‍👦",
+    "captionBn": "বাবা-মা",
+    "theme": "PERSON",
+    "subIcon": null
+  },
+  {
+    "id": "vd_527",
+    "sceneType": "OBJECT",
+    "icon": "👦",
+    "captionBn": "ভাই-বোন",
+    "theme": "PERSON",
+    "subIcon": "👧"
+  },
+  {
+    "id": "vd_528",
+    "sceneType": "OBJECT",
+    "icon": "👨",
+    "captionBn": "বড় ভাই",
+    "theme": "PERSON",
+    "subIcon": null
+  },
+  {
+    "id": "vd_529",
+    "sceneType": "OBJECT",
+    "icon": "👨",
+    "captionBn": "বড় ভাই",
+    "theme": "PERSON",
+    "subIcon": null
+  },
+  {
+    "id": "vd_530",
+    "sceneType": "OBJECT",
+    "icon": "👩",
+    "captionBn": "বড় বোন",
+    "theme": "PERSON",
+    "subIcon": null
+  },
+  {
+    "id": "vd_531",
+    "sceneType": "OBJECT",
+    "icon": "👩",
+    "captionBn": "বড় বোন",
+    "theme": "PERSON",
+    "subIcon": null
+  },
+  {
+    "id": "vd_532",
+    "sceneType": "OBJECT",
+    "icon": "👦",
+    "captionBn": "ছোট ভাই",
+    "theme": "PERSON",
+    "subIcon": null
+  },
+  {
+    "id": "vd_533",
+    "sceneType": "OBJECT",
+    "icon": "👦",
+    "captionBn": "ছোট ভাই",
+    "theme": "PERSON",
+    "subIcon": null
+  },
+  {
+    "id": "vd_534",
+    "sceneType": "OBJECT",
+    "icon": "👧",
+    "captionBn": "ছোট বোন",
+    "theme": "PERSON",
+    "subIcon": null
+  },
+  {
+    "id": "vd_535",
+    "sceneType": "OBJECT",
+    "icon": "👧",
+    "captionBn": "ছোট বোন",
+    "theme": "PERSON",
+    "subIcon": null
+  },
+  {
+    "id": "vd_536",
+    "sceneType": "OBJECT",
+    "icon": "🌍",
+    "captionBn": "বিদেশ",
+    "theme": "COUNTRY",
+    "subIcon": null
+  },
+  {
+    "id": "vd_537",
+    "sceneType": "OBJECT",
+    "icon": "🎒",
+    "captionBn": "বিদেশি শিক্ষার্থী",
+    "theme": "PERSON",
+    "subIcon": "🌐"
+  },
+  {
+    "id": "vd_538",
+    "sceneType": "OBJECT",
+    "icon": "🏫",
+    "captionBn": "ক্লাস",
+    "theme": "STUDY",
+    "subIcon": null
+  },
+  {
+    "id": "vd_539",
+    "sceneType": "CLOCK_TIME",
+    "icon": "⏱️",
+    "captionBn": "~ঘণ্টা",
+    "theme": "TIME",
+    "subIcon": null
+  },
+  {
+    "id": "vd_540",
+    "sceneType": "OBJECT",
+    "icon": "📅",
+    "captionBn": "~সপ্তাহ",
+    "theme": "TIME",
+    "subIcon": null
+  },
+  {
+    "id": "vd_541",
+    "sceneType": "OBJECT",
+    "icon": "🗓️",
+    "captionBn": "~মাস",
+    "theme": "TIME",
+    "subIcon": null
+  },
+  {
+    "id": "vd_542",
+    "sceneType": "OBJECT",
+    "icon": "🗓️",
+    "captionBn": "~বছর",
+    "theme": "TIME",
+    "subIcon": null
+  },
+  {
+    "id": "vd_543",
+    "sceneType": "OBJECT",
+    "icon": "〰️",
+    "captionBn": "প্রায় ~",
+    "theme": "TIME",
+    "subIcon": null
+  },
+  {
+    "id": "vd_544",
+    "sceneType": "QUESTION_WH",
+    "icon": "⏳",
+    "captionBn": "কত সময়?",
+    "theme": "QUESTION",
+    "subIcon": null
+  },
+  {
+    "id": "vd_545",
+    "sceneType": "OBJECT",
+    "icon": "🧮",
+    "captionBn": "সর্বমোট",
+    "theme": "NUMBER",
+    "subIcon": null
+  },
+  {
+    "id": "vd_546",
+    "sceneType": "OBJECT",
+    "icon": "👨‍👩‍👧‍👦",
+    "captionBn": "সবাই",
+    "theme": "PERSON",
+    "subIcon": null
+  },
+  {
+    "id": "vd_547",
+    "sceneType": "OBJECT",
+    "icon": "1️⃣",
+    "captionBn": "শুধুমাত্র",
+    "theme": "NUMBER",
+    "subIcon": null
+  },
+  {
+    "id": "vd_548",
+    "sceneType": "CHECK_YES",
+    "icon": "🙇",
+    "captionBn": "জি, অবশ্যই",
+    "theme": "GREETING",
+    "subIcon": "✅"
+  },
+  {
+    "id": "vd_549",
+    "sceneType": "OBJECT",
+    "icon": "🌤️",
+    "captionBn": "আবহাওয়া",
+    "theme": "NATURE",
+    "subIcon": null
+  },
+  {
+    "id": "vd_550",
+    "sceneType": "QUESTION_WH",
+    "icon": "❓",
+    "captionBn": "কোথাও বের হচ্ছেন?",
+    "theme": "QUESTION",
+    "subIcon": null
+  },
+  {
+    "id": "vd_551",
+    "sceneType": "CONVERSATION",
+    "icon": "🚶",
+    "captionBn": "একটু যাচ্ছি",
+    "theme": "GREETING",
+    "subIcon": "🏪"
+  },
+  {
+    "id": "vd_552",
+    "sceneType": "CONVERSATION",
+    "icon": "👋",
+    "captionBn": "সাবধানে যেয়ে আসুন",
+    "theme": "GREETING",
+    "subIcon": "🏠"
+  },
+  {
+    "id": "vd_553",
+    "sceneType": "CONVERSATION",
+    "icon": "🎒",
+    "captionBn": "আমি যাচ্ছি (বিদায়)",
+    "theme": "GREETING",
+    "subIcon": "👋"
+  },
+  {
+    "id": "vd_554",
+    "sceneType": "OBJECT",
+    "icon": "🚢",
+    "captionBn": "সমুদ্রপথের ডাক",
+    "theme": "OBJECT",
+    "subIcon": "✉️"
+  },
+  {
+    "id": "vd_555",
+    "sceneType": "OBJECT",
+    "icon": "✈️",
+    "captionBn": "এয়ারমেইল",
+    "theme": "OBJECT",
+    "subIcon": "✉️"
+  },
+  {
+    "id": "vd_556",
+    "sceneType": "CONVERSATION",
+    "icon": "🙏",
+    "captionBn": "দয়া করে করুন",
+    "theme": "GREETING",
+    "subIcon": null
+  },
+  {
+    "id": "vd_557",
+    "sceneType": "OBJECT",
+    "icon": "🇦🇺",
+    "captionBn": "অস্ট্রেলিয়া",
+    "theme": "COUNTRY",
+    "subIcon": null
+  },
+  {
+    "id": "vd_558",
+    "sceneType": "CHECK_YES",
+    "icon": "👌",
+    "captionBn": "সহজ",
+    "theme": "ADJECTIVE",
+    "subIcon": "😊"
+  },
+  {
+    "id": "vd_559",
+    "sceneType": "POS_NEAR",
+    "icon": "📍",
+    "captionBn": "কাছে / নিকটে",
+    "theme": "POSITION",
+    "subIcon": null
+  },
+  {
+    "id": "vd_560",
+    "sceneType": "POS_FAR",
+    "icon": "📍",
+    "captionBn": "দূরে",
+    "theme": "POSITION",
+    "subIcon": null
+  },
+  {
+    "id": "vd_561",
+    "sceneType": "OBJECT",
+    "icon": "⚡",
+    "captionBn": "দ্রুত",
+    "theme": "ADJECTIVE",
+    "subIcon": "🐇"
+  },
+  {
+    "id": "vd_562",
+    "sceneType": "OBJECT",
+    "icon": "🐢",
+    "captionBn": "ধীরে / দেরি",
+    "theme": "ADJECTIVE",
+    "subIcon": null
+  },
+  {
+    "id": "vd_563",
+    "sceneType": "QTY_MANY",
+    "icon": "✨",
+    "captionBn": "অনেক / প্রচুর",
+    "theme": "ADJECTIVE",
+    "subIcon": null
+  },
+  {
+    "id": "vd_564",
+    "sceneType": "QTY_FEW",
+    "icon": "•",
+    "captionBn": "অল্প / কম",
+    "theme": "ADJECTIVE",
+    "subIcon": null
+  },
+  {
+    "id": "vd_565",
+    "sceneType": "OBJECT",
+    "icon": "🌤️",
+    "captionBn": "উষ্ণ / হালকা গরম",
+    "theme": "ADJECTIVE",
+    "subIcon": null
+  },
+  {
+    "id": "vd_566",
+    "sceneType": "OBJECT",
+    "icon": "🍃",
+    "captionBn": "শীতল / ফুরফুরে",
+    "theme": "ADJECTIVE",
+    "subIcon": null
+  },
+  {
+    "id": "vd_567",
+    "sceneType": "OBJECT",
+    "icon": "🍯",
+    "captionBn": "মিষ্টি",
+    "theme": "ADJECTIVE",
+    "subIcon": null
+  },
+  {
+    "id": "vd_568",
+    "sceneType": "OBJECT",
+    "icon": "🌶️",
+    "captionBn": "ঝাল",
+    "theme": "ADJECTIVE",
+    "subIcon": null
+  },
+  {
+    "id": "vd_569",
+    "sceneType": "OBJECT",
+    "icon": "🏋️",
+    "captionBn": "ভারি",
+    "theme": "ADJECTIVE",
+    "subIcon": null
+  },
+  {
+    "id": "vd_570",
+    "sceneType": "OBJECT",
+    "icon": "🎈",
+    "captionBn": "হালকা (ওজন)",
+    "theme": "ADJECTIVE",
+    "subIcon": null
+  },
+  {
+    "id": "vd_571",
+    "sceneType": "CHECK_YES",
+    "icon": "👍",
+    "captionBn": "ভালো",
+    "theme": "ADJECTIVE",
+    "subIcon": null
+  },
+  {
+    "id": "vd_572",
+    "sceneType": "OBJECT",
+    "icon": "🌦️",
+    "captionBn": "ঋতু",
+    "theme": "NATURE",
+    "subIcon": null
+  },
+  {
+    "id": "vd_573",
+    "sceneType": "OBJECT",
+    "icon": "🌸",
+    "captionBn": "বসন্তকাল",
+    "theme": "NATURE",
+    "subIcon": null
+  },
+  {
+    "id": "vd_574",
+    "sceneType": "OBJECT",
+    "icon": "☀️",
+    "captionBn": "গ্রীষ্মকাল",
+    "theme": "NATURE",
+    "subIcon": "🏖️"
+  },
+  {
+    "id": "vd_575",
+    "sceneType": "OBJECT",
+    "icon": "🍂",
+    "captionBn": "শরৎকাল",
+    "theme": "NATURE",
+    "subIcon": null
+  },
+  {
+    "id": "vd_576",
+    "sceneType": "OBJECT",
+    "icon": "⛄",
+    "captionBn": "শীতকাল",
+    "theme": "NATURE",
+    "subIcon": null
+  },
+  {
+    "id": "vd_577",
+    "sceneType": "OBJECT",
+    "icon": "🌤️",
+    "captionBn": "আবহাওয়া",
+    "theme": "NATURE",
+    "subIcon": null
+  },
+  {
+    "id": "vd_578",
+    "sceneType": "OBJECT",
+    "icon": "🌧️",
+    "captionBn": "বৃষ্টি",
+    "theme": "NATURE",
+    "subIcon": null
+  },
+  {
+    "id": "vd_579",
+    "sceneType": "OBJECT",
+    "icon": "❄️",
+    "captionBn": "তুষারপাত",
+    "theme": "NATURE",
+    "subIcon": null
+  },
+  {
+    "id": "vd_580",
+    "sceneType": "OBJECT",
+    "icon": "☁️",
+    "captionBn": "মেঘলা আকাশ",
+    "theme": "NATURE",
+    "subIcon": null
+  },
+  {
+    "id": "vd_581",
+    "sceneType": "OBJECT",
+    "icon": "🏨",
+    "captionBn": "হোটেল",
+    "theme": "PLACE",
+    "subIcon": null
+  },
+  {
+    "id": "vd_582",
+    "sceneType": "OBJECT",
+    "icon": "🛫",
+    "captionBn": "বিমানবন্দর",
+    "theme": "PLACE",
+    "subIcon": null
+  },
+  {
+    "id": "vd_583",
+    "sceneType": "OBJECT",
+    "icon": "🌊",
+    "captionBn": "সমুদ্র",
+    "theme": "NATURE",
+    "subIcon": null
+  },
+  {
+    "id": "vd_584",
+    "sceneType": "OBJECT",
+    "icon": "🌐",
+    "captionBn": "পৃথিবী / বিশ্ব",
+    "theme": "NATURE",
+    "subIcon": null
+  },
+  {
+    "id": "vd_585",
+    "sceneType": "OBJECT",
+    "icon": "🥳",
+    "captionBn": "পার্টি",
+    "theme": "ACTION",
+    "subIcon": null
+  },
+  {
+    "id": "vd_586",
+    "sceneType": "OBJECT",
+    "icon": "🏮",
+    "captionBn": "উৎসব",
+    "theme": "PLACE",
+    "subIcon": null
+  },
+  {
+    "id": "vd_587",
+    "sceneType": "OBJECT",
+    "icon": "🍲",
+    "captionBn": "সুকিয়াকি",
+    "theme": "FOOD",
+    "subIcon": null
+  },
+  {
+    "id": "vd_588",
+    "sceneType": "OBJECT",
+    "icon": "🍥",
+    "captionBn": "সাশিমি",
+    "theme": "FOOD",
+    "subIcon": "🐟"
+  },
+  {
+    "id": "vd_589",
+    "sceneType": "OBJECT",
+    "icon": "🍣",
+    "captionBn": "সুশি",
+    "theme": "FOOD",
+    "subIcon": null
+  },
+  {
+    "id": "vd_590",
+    "sceneType": "OBJECT",
+    "icon": "🍤",
+    "captionBn": "টেমপুরা",
+    "theme": "FOOD",
+    "subIcon": null
+  },
+  {
+    "id": "vd_591",
+    "sceneType": "OBJECT",
+    "icon": "🥓",
+    "captionBn": "মাংস",
+    "theme": "FOOD",
+    "subIcon": null
+  },
+  {
+    "id": "vd_592",
+    "sceneType": "OBJECT",
+    "icon": "🍗",
+    "captionBn": "মুরগির মাংস",
+    "theme": "FOOD",
+    "subIcon": null
+  },
+  {
+    "id": "vd_593",
+    "sceneType": "OBJECT",
+    "icon": "🥩",
+    "captionBn": "গরুর মাংস",
+    "theme": "FOOD",
+    "subIcon": null
+  },
+  {
+    "id": "vd_594",
+    "sceneType": "OBJECT",
+    "icon": "🍋",
+    "captionBn": "লেবু",
+    "theme": "FOOD",
+    "subIcon": null
+  },
+  {
+    "id": "vd_595",
+    "sceneType": "OBJECT",
+    "icon": "💐",
+    "captionBn": "ইকেবানা (ফুল সাজানো)",
+    "theme": "NATURE",
+    "subIcon": null
+  },
+  {
+    "id": "vd_596",
+    "sceneType": "OBJECT",
+    "icon": "🍁",
+    "captionBn": "ম্যাপল পাতা",
+    "theme": "NATURE",
+    "subIcon": null
+  },
+  {
+    "id": "vd_597",
+    "sceneType": "QUESTION_WH",
+    "icon": "⚖️",
+    "captionBn": "কোনটি?",
+    "theme": "QUESTION",
+    "subIcon": null
+  },
+  {
+    "id": "vd_598",
+    "sceneType": "PAIR_LINK",
+    "icon": "✌️",
+    "captionBn": "দুটোই / উভয়ই",
+    "theme": "NUMBER",
+    "subIcon": null
+  },
+  {
+    "id": "vd_599",
+    "sceneType": "OBJECT",
+    "icon": "🥇",
+    "captionBn": "সবচেয়ে সেরা",
+    "theme": "ADJECTIVE",
+    "subIcon": null
+  },
+  {
+    "id": "vd_600",
+    "sceneType": "OBJECT",
+    "icon": "📈",
+    "captionBn": "অনেক / একটানা",
+    "theme": "ADJECTIVE",
+    "subIcon": null
+  },
+  {
+    "id": "vd_601",
+    "sceneType": "OBJECT",
+    "icon": "🌱",
+    "captionBn": "প্রথমবার",
+    "theme": "TIME",
+    "subIcon": null
+  },
+  {
+    "id": "vd_602",
+    "sceneType": "CONVERSATION",
+    "icon": "🏠",
+    "captionBn": "আমি বাড়ি ফিরেছি",
+    "theme": "GREETING",
+    "subIcon": "😊"
+  },
+  {
+    "id": "vd_603",
+    "sceneType": "CONVERSATION",
+    "icon": "🏡",
+    "captionBn": "স্বাগতম (ফিরে আসায়)",
+    "theme": "GREETING",
+    "subIcon": "🤗"
+  },
+  {
+    "id": "vd_604",
+    "sceneType": "OBJECT",
+    "icon": "👥",
+    "captionBn": "অনেক মানুষ / ভিড়",
+    "theme": "PERSON",
+    "subIcon": "😮"
+  },
+  {
+    "id": "vd_605",
+    "sceneType": "OBJECT",
+    "icon": "😫",
+    "captionBn": "ক্লান্ত হয়ে গেছি",
+    "theme": "ACTION",
+    "subIcon": "💦"
+  },
+  {
+    "id": "vd_606",
+    "sceneType": "OBJECT",
+    "icon": "🎡",
+    "captionBn": "খেলা / ঘুরে বেড়ানো",
+    "theme": "ACTION",
+    "subIcon": null
+  },
+  {
+    "id": "vd_607",
+    "sceneType": "OBJECT",
+    "icon": "🏊",
+    "captionBn": "সাঁতার কাটা",
+    "theme": "ACTION",
+    "subIcon": null
+  },
+  {
+    "id": "vd_608",
+    "sceneType": "OBJECT",
+    "icon": "🤝",
+    "captionBn": "স্বাগত জানানো",
+    "theme": "ACTION",
+    "subIcon": null
+  },
+  {
+    "id": "vd_609",
+    "sceneType": "OBJECT",
+    "icon": "😫",
+    "captionBn": "ক্লান্ত হওয়া",
+    "theme": "PERSON",
+    "subIcon": null
+  },
+  {
+    "id": "vd_610",
+    "sceneType": "OBJECT",
+    "icon": "💍",
+    "captionBn": "বিয়ে করা",
+    "theme": "ACTION",
+    "subIcon": null
+  },
+  {
+    "id": "vd_611",
+    "sceneType": "OBJECT",
+    "icon": "🛒",
+    "captionBn": "কেনাকাটা করা",
+    "theme": "ACTION",
+    "subIcon": null
+  },
+  {
+    "id": "vd_612",
+    "sceneType": "OBJECT",
+    "icon": "🍽️",
+    "captionBn": "খাওয়া-দাওয়া করা",
+    "theme": "ACTION",
+    "subIcon": null
+  },
+  {
+    "id": "vd_613",
+    "sceneType": "OBJECT",
+    "icon": "🚶",
+    "captionBn": "হাঁটাহাঁটি করা",
+    "theme": "ACTION",
+    "subIcon": "🌳"
+  },
+  {
+    "id": "vd_614",
+    "sceneType": "OBJECT",
+    "icon": "😓",
+    "captionBn": "কষ্টকর",
+    "theme": "ADJECTIVE",
+    "subIcon": null
+  },
+  {
+    "id": "vd_615",
+    "sceneType": "OBJECT",
+    "icon": "🤲",
+    "captionBn": "চাই / প্রয়োজন",
+    "theme": "ACTION",
+    "subIcon": "✨"
+  },
+  {
+    "id": "vd_616",
+    "sceneType": "SIZE_BIG",
+    "icon": "🏞️",
+    "captionBn": "প্রশস্ত / চওড়া",
+    "theme": "ADJECTIVE",
+    "subIcon": null
+  },
+  {
+    "id": "vd_617",
+    "sceneType": "SIZE_SMALL",
+    "icon": "🚪",
+    "captionBn": "সংকীর্ণ / সরু",
+    "theme": "ADJECTIVE",
+    "subIcon": null
+  },
+  {
+    "id": "vd_618",
+    "sceneType": "OBJECT",
+    "icon": "🏊",
+    "captionBn": "সুইমিং পুল",
+    "theme": "PLACE",
+    "subIcon": null
+  },
+  {
+    "id": "vd_619",
+    "sceneType": "OBJECT",
+    "icon": "🏞️",
+    "captionBn": "নদী",
+    "theme": "NATURE",
+    "subIcon": null
+  },
+  {
+    "id": "vd_620",
+    "sceneType": "OBJECT",
+    "icon": "🎨",
+    "captionBn": "চারুকলা / শিল্প",
+    "theme": "STUDY",
+    "subIcon": null
+  },
+  {
+    "id": "vd_621",
+    "sceneType": "OBJECT",
+    "icon": "🎣",
+    "captionBn": "মাছ ধরা",
+    "theme": "ACTION",
+    "subIcon": null
+  },
+  {
+    "id": "vd_622",
+    "sceneType": "OBJECT",
+    "icon": "⛷️",
+    "captionBn": "স্কি খেলা",
+    "theme": "ACTION",
+    "subIcon": null
+  },
+  {
+    "id": "vd_623",
+    "sceneType": "OBJECT",
+    "icon": "🏖️",
+    "captionBn": "সপ্তাহান্তে ছুটি",
+    "theme": "TIME",
+    "subIcon": null
+  },
+  {
+    "id": "vd_624",
+    "sceneType": "OBJECT",
+    "icon": "🎍",
+    "captionBn": "নববর্ষ",
+    "theme": "TIME",
+    "subIcon": null
+  },
+  {
+    "id": "vd_625",
+    "sceneType": "CLOCK_TIME",
+    "icon": "🕒",
+    "captionBn": "প্রায় ~সময়",
+    "theme": "TIME",
+    "subIcon": null
+  },
+  {
+    "id": "vd_626",
+    "sceneType": "QUESTION_WH",
+    "icon": "📦",
+    "captionBn": "কিছু একটা",
+    "theme": "QUESTION",
+    "subIcon": null
+  },
+  {
+    "id": "vd_627",
+    "sceneType": "QUESTION_WH",
+    "icon": "📍",
+    "captionBn": "কোথাও",
+    "theme": "QUESTION",
+    "subIcon": null
+  },
+  {
+    "id": "vd_628",
+    "sceneType": "OBJECT",
+    "icon": "🥤",
+    "captionBn": "তৃষ্ণার্ত",
+    "theme": "FOOD",
+    "subIcon": "🥵"
+  },
+  {
+    "id": "vd_629",
+    "sceneType": "OBJECT",
+    "icon": "🍽️",
+    "captionBn": "ক্ষুধার্ত",
+    "theme": "FOOD",
+    "subIcon": "😋"
+  },
+  {
+    "id": "vd_630",
+    "sceneType": "CHECK_YES",
+    "icon": "🤝",
+    "captionBn": "চলুন তাই করি",
+    "theme": "GREETING",
+    "subIcon": null
+  },
+  {
+    "id": "vd_631",
+    "sceneType": "QUESTION_WH",
+    "icon": "❓",
+    "captionBn": "আপনার অর্ডার?",
+    "theme": "QUESTION",
+    "subIcon": null
+  },
+  {
+    "id": "vd_632",
+    "sceneType": "OBJECT",
+    "icon": "🍱",
+    "captionBn": "সেট মেনু",
+    "theme": "FOOD",
+    "subIcon": null
+  },
+  {
+    "id": "vd_633",
+    "sceneType": "OBJECT",
+    "icon": "🍲",
+    "captionBn": "গিউদোন",
+    "theme": "FOOD",
+    "subIcon": null
+  },
+  {
+    "id": "vd_634",
+    "sceneType": "CONVERSATION",
+    "icon": "⏳",
+    "captionBn": "একটু অপেক্ষা করুন",
+    "theme": "GREETING",
+    "subIcon": null
+  },
+  {
+    "id": "vd_635",
+    "sceneType": "CONVERSATION",
+    "icon": "🙇",
+    "captionBn": "ভদ্রভাবে বলা (হয়)",
+    "theme": "GREETING",
+    "subIcon": null
+  },
+  {
+    "id": "vd_636",
+    "sceneType": "OBJECT",
+    "icon": "↔️",
+    "captionBn": "আলাদা আলাদা",
+    "theme": "EXPR",
+    "subIcon": "📦"
+  },
+  {
+    "id": "vd_637",
+    "sceneType": "POWER_ON",
+    "icon": "💡",
+    "captionBn": "চালু করা",
+    "theme": "ACTION",
+    "subIcon": null
+  },
+  {
+    "id": "vd_638",
+    "sceneType": "POWER_OFF",
+    "icon": "🔌",
+    "captionBn": "বন্ধ করা",
+    "theme": "ACTION",
+    "subIcon": null
+  },
+  {
+    "id": "vd_639",
+    "sceneType": "DOOR_OPEN",
+    "icon": "🚪",
+    "captionBn": "খোলা",
+    "theme": "ACTION",
+    "subIcon": null
+  },
+  {
+    "id": "vd_640",
+    "sceneType": "DOOR_CLOSE",
+    "icon": "🚪",
+    "captionBn": "বন্ধ করা",
+    "theme": "ACTION",
+    "subIcon": null
+  },
+  {
+    "id": "vd_641",
+    "sceneType": "OBJECT",
+    "icon": "🏃",
+    "captionBn": "তাড়াতাড়ি করা",
+    "theme": "ACTION",
+    "subIcon": null
+  },
+  {
+    "id": "vd_642",
+    "sceneType": "OBJECT",
+    "icon": "⏳",
+    "captionBn": "অপেক্ষা করা",
+    "theme": "ACTION",
+    "subIcon": null
+  },
+  {
+    "id": "vd_643",
+    "sceneType": "OBJECT",
+    "icon": "✊",
+    "captionBn": "ধরে রাখা",
+    "theme": "ACTION",
+    "subIcon": null
+  },
+  {
+    "id": "vd_644",
+    "sceneType": "OBJECT",
+    "icon": "📸",
+    "captionBn": "ছবি তোলা / নেওয়া",
+    "theme": "ACTION",
+    "subIcon": null
+  },
+  {
+    "id": "vd_645",
+    "sceneType": "OBJECT",
+    "icon": "🤝",
+    "captionBn": "সাহায্য করা",
+    "theme": "ACTION",
+    "subIcon": null
+  },
+  {
+    "id": "vd_646",
+    "sceneType": "OBJECT",
+    "icon": "📣",
+    "captionBn": "ডাকা",
+    "theme": "ACTION",
+    "subIcon": null
+  },
+  {
+    "id": "vd_647",
+    "sceneType": "CONVERSATION",
+    "icon": "🗣️",
+    "captionBn": "কথা বলা",
+    "theme": "ACTION",
+    "subIcon": null
+  },
+  {
+    "id": "vd_648",
+    "sceneType": "OBJECT",
+    "icon": "🛠️",
+    "captionBn": "ব্যবহার করা",
+    "theme": "ACTION",
+    "subIcon": null
+  },
+  {
+    "id": "vd_649",
+    "sceneType": "OBJECT",
+    "icon": "🛑",
+    "captionBn": "থামানো / পার্ক করা",
+    "theme": "ACTION",
+    "subIcon": null
+  },
+  {
+    "id": "vd_650",
+    "sceneType": "OBJECT",
+    "icon": "👀",
+    "captionBn": "দেখানো",
+    "theme": "ACTION",
+    "subIcon": null
+  },
+  {
+    "id": "vd_651",
+    "sceneType": "OBJECT",
+    "icon": "👨‍🏫",
+    "captionBn": "শেখানো / বলা",
+    "theme": "ACTION",
+    "subIcon": null
+  },
+  {
+    "id": "vd_652",
+    "sceneType": "OBJECT",
+    "icon": "💺",
+    "captionBn": "বসা (Sit)",
+    "theme": "ACTION",
+    "subIcon": "🧑"
+  },
+  {
+    "id": "vd_653",
+    "sceneType": "OBJECT",
+    "icon": "🧍",
+    "captionBn": "দাঁড়ানো",
+    "theme": "ACTION",
+    "subIcon": null
+  },
+  {
+    "id": "vd_654",
+    "sceneType": "MOVE_ENTER",
+    "icon": "🚪",
+    "captionBn": "প্রবেশ করা",
+    "theme": "ACTION",
+    "subIcon": null
+  },
+  {
+    "id": "vd_655",
+    "sceneType": "MOVE_EXIT",
+    "icon": "🚪",
+    "captionBn": "বের হওয়া",
+    "theme": "ACTION",
+    "subIcon": null
+  },
+  {
+    "id": "vd_656",
+    "sceneType": "OBJECT",
+    "icon": "🌧️",
+    "captionBn": "বৃষ্টি/তুষার পড়া",
+    "theme": "NATURE",
+    "subIcon": null
+  },
+  {
+    "id": "vd_657",
+    "sceneType": "OBJECT",
+    "icon": "🖨️",
+    "captionBn": "ফটোকপি করা",
+    "theme": "ACTION",
+    "subIcon": null
+  },
+  {
+    "id": "vd_658",
+    "sceneType": "OBJECT",
+    "icon": "💡",
+    "captionBn": "লাইট / বিদ্যুৎ",
+    "theme": "OBJECT",
+    "subIcon": null
+  },
+  {
+    "id": "vd_659",
+    "sceneType": "OBJECT",
+    "icon": "❄️",
+    "captionBn": "এসি",
+    "theme": "OBJECT",
+    "subIcon": null
+  },
+  {
+    "id": "vd_660",
+    "sceneType": "OBJECT",
+    "icon": "🛂",
+    "captionBn": "পাসপোর্ট",
+    "theme": "OBJECT",
+    "subIcon": null
+  },
+  {
+    "id": "vd_661",
+    "sceneType": "NAME_CARD",
+    "icon": "📛",
+    "captionBn": "নাম (Name)",
+    "theme": "PERSON",
+    "subIcon": null
+  },
+  {
+    "id": "vd_662",
+    "sceneType": "OBJECT",
+    "icon": "🏠",
+    "captionBn": "ঠিকানা",
+    "theme": "PLACE",
+    "subIcon": "📍"
+  },
+  {
+    "id": "vd_663",
+    "sceneType": "OBJECT",
+    "icon": "🗺️",
+    "captionBn": "মানচিত্র",
+    "theme": "OBJECT",
+    "subIcon": null
+  },
+  {
+    "id": "vd_664",
+    "sceneType": "OBJECT",
+    "icon": "🧂",
+    "captionBn": "লবণ",
+    "theme": "FOOD",
+    "subIcon": null
+  },
+  {
+    "id": "vd_665",
+    "sceneType": "OBJECT",
+    "icon": "🍬",
+    "captionBn": "চিনি",
+    "theme": "FOOD",
+    "subIcon": null
+  },
+  {
+    "id": "vd_666",
+    "sceneType": "QUESTION_WH",
+    "icon": "❓",
+    "captionBn": "প্রশ্ন / সমস্যা",
+    "theme": "STUDY",
+    "subIcon": null
+  },
+  {
+    "id": "vd_667",
+    "sceneType": "CHECK_YES",
+    "icon": "💡",
+    "captionBn": "উত্তর",
+    "theme": "STUDY",
+    "subIcon": null
+  },
+  {
+    "id": "vd_668",
+    "sceneType": "OBJECT",
+    "icon": "📖",
+    "captionBn": "পড়ার নিয়ম",
+    "theme": "STUDY",
+    "subIcon": null
+  },
+  {
+    "id": "vd_669",
+    "sceneType": "OBJECT",
+    "icon": "📐",
+    "captionBn": "~পদ্ধতি",
+    "theme": "STUDY",
+    "subIcon": null
+  },
+  {
+    "id": "vd_670",
+    "sceneType": "MOVE_STRAIGHT",
+    "icon": "⬆️",
+    "captionBn": "সোজা যাওয়া",
+    "theme": "POSITION",
+    "subIcon": null
+  },
+  {
+    "id": "vd_671",
+    "sceneType": "OBJECT",
+    "icon": "🐢",
+    "captionBn": "ধীরে ধীরে",
+    "theme": "ACTION",
+    "subIcon": null
+  },
+  {
+    "id": "vd_672",
+    "sceneType": "OBJECT",
+    "icon": "⚡",
+    "captionBn": "এখনই",
+    "theme": "TIME",
+    "subIcon": null
+  },
+  {
+    "id": "vd_673",
+    "sceneType": "OBJECT",
+    "icon": "🔁",
+    "captionBn": "আবার",
+    "theme": "TIME",
+    "subIcon": null
+  },
+  {
+    "id": "vd_674",
+    "sceneType": "OBJECT",
+    "icon": "⏭️",
+    "captionBn": "পরে",
+    "theme": "TIME",
+    "subIcon": null
+  },
+  {
+    "id": "vd_675",
+    "sceneType": "OBJECT",
+    "icon": "➕",
+    "captionBn": "আরও একটু",
+    "theme": "NUMBER",
+    "subIcon": null
+  },
+  {
+    "id": "vd_676",
+    "sceneType": "OBJECT",
+    "icon": "➕",
+    "captionBn": "আরও",
+    "theme": "NUMBER",
+    "subIcon": null
+  },
+  {
+    "id": "vd_677",
+    "sceneType": "CONVERSATION",
+    "icon": "👏",
+    "captionBn": "চলুন / শুরু করা যাক",
+    "theme": "GREETING",
+    "subIcon": null
+  },
+  {
+    "id": "vd_678",
+    "sceneType": "QUESTION_WH",
+    "icon": "❓",
+    "captionBn": "আরে! (অবাক হয়ে)",
+    "theme": "QUESTION",
+    "subIcon": null
+  },
+  {
+    "id": "vd_679",
+    "sceneType": "OBJECT",
+    "icon": "🚦",
+    "captionBn": "ট্রাফিক সিগন্যাল",
+    "theme": "PLACE",
+    "subIcon": null
+  },
+  {
+    "id": "vd_680",
+    "sceneType": "OBJECT",
+    "icon": "🧾",
+    "captionBn": "বিল / পেমেন্ট করুন",
+    "theme": "MONEY",
+    "subIcon": "💴"
+  },
+  {
+    "id": "vd_681",
+    "sceneType": "OBJECT",
+    "icon": "💵",
+    "captionBn": "ফেরত টাকা",
+    "theme": "MONEY",
+    "subIcon": "↩️"
+  },
+  {
+    "id": "vd_682",
+    "sceneType": "OBJECT",
+    "icon": "📥",
+    "captionBn": "রাখা",
+    "theme": "ACTION",
+    "subIcon": null
+  },
+  {
+    "id": "vd_683",
+    "sceneType": "OBJECT",
+    "icon": "🛠️",
+    "captionBn": "তৈরি করা",
+    "theme": "ACTION",
+    "subIcon": null
+  },
+  {
+    "id": "vd_684",
+    "sceneType": "OBJECT",
+    "icon": "🏪",
+    "captionBn": "বিক্রি করা",
+    "theme": "ACTION",
+    "subIcon": "💴"
+  },
+  {
+    "id": "vd_685",
+    "sceneType": "OBJECT",
+    "icon": "💡",
+    "captionBn": "জানা / চেনা",
+    "theme": "ACTION",
+    "subIcon": null
+  },
+  {
+    "id": "vd_686",
+    "sceneType": "OBJECT",
+    "icon": "🏡",
+    "captionBn": "বসবাস করা",
+    "theme": "ACTION",
+    "subIcon": null
+  },
+  {
+    "id": "vd_687",
+    "sceneType": "OBJECT",
+    "icon": "🔬",
+    "captionBn": "গবেষণা করা",
+    "theme": "ACTION",
+    "subIcon": null
+  },
+  {
+    "id": "vd_688",
+    "sceneType": "OBJECT",
+    "icon": "📑",
+    "captionBn": "নথি / ডকুমেন্ট",
+    "theme": "OBJECT",
+    "subIcon": null
+  },
+  {
+    "id": "vd_689",
+    "sceneType": "OBJECT",
+    "icon": "📒",
+    "captionBn": "ক্যাটালগ",
+    "theme": "OBJECT",
+    "subIcon": null
+  },
+  {
+    "id": "vd_690",
+    "sceneType": "OBJECT",
+    "icon": "🕒",
+    "captionBn": "সময়সূচি",
+    "theme": "OBJECT",
+    "subIcon": null
+  },
+  {
+    "id": "vd_691",
+    "sceneType": "OBJECT",
+    "icon": "👗",
+    "captionBn": "পোশাক",
+    "theme": "CLOTHES",
+    "subIcon": null
+  },
+  {
+    "id": "vd_692",
+    "sceneType": "OBJECT",
+    "icon": "📦",
+    "captionBn": "পণ্য / দ্রব্য",
+    "theme": "OBJECT",
+    "subIcon": null
+  },
+  {
+    "id": "vd_693",
+    "sceneType": "OBJECT",
+    "icon": "💿",
+    "captionBn": "সফটওয়্যার",
+    "theme": "OBJECT",
+    "subIcon": "💻"
+  },
+  {
+    "id": "vd_694",
+    "sceneType": "OBJECT",
+    "icon": "📱",
+    "captionBn": "ইলেকট্রনিক ডিকশনারি",
+    "theme": "OBJECT",
+    "subIcon": "📖"
+  },
+  {
+    "id": "vd_695",
+    "sceneType": "OBJECT",
+    "icon": "📈",
+    "captionBn": "অর্থনীতি",
+    "theme": "STUDY",
+    "subIcon": null
+  },
+  {
+    "id": "vd_696",
+    "sceneType": "OBJECT",
+    "icon": "🏛️",
+    "captionBn": "সিটি হল",
+    "theme": "PLACE",
+    "subIcon": null
+  },
+  {
+    "id": "vd_697",
+    "sceneType": "OBJECT",
+    "icon": "🏫",
+    "captionBn": "হাইস্কুল / কলেজ",
+    "theme": "PLACE",
+    "subIcon": null
+  },
+  {
+    "id": "vd_698",
+    "sceneType": "OBJECT",
+    "icon": "🦷",
+    "captionBn": "ডেন্টিস্ট",
+    "theme": "PERSON",
+    "subIcon": "👨‍⚕️"
+  },
+  {
+    "id": "vd_699",
+    "sceneType": "OBJECT",
+    "icon": "🧍",
+    "captionBn": "অবিবাহিত",
+    "theme": "PERSON",
+    "subIcon": null
+  },
+  {
+    "id": "vd_700",
+    "sceneType": "CONVERSATION",
+    "icon": "🙇",
+    "captionBn": "দুঃখিত",
+    "theme": "GREETING",
+    "subIcon": null
+  },
+  {
+    "id": "vd_701",
+    "sceneType": "OBJECT",
+    "icon": "👥",
+    "captionBn": "সবাই / ভদ্রমণ্ডলী",
+    "theme": "PERSON",
+    "subIcon": null
+  },
+  {
+    "id": "vd_702",
+    "sceneType": "OBJECT",
+    "icon": "💡",
+    "captionBn": "মনে পড়া",
+    "theme": "STUDY",
+    "subIcon": null
+  },
+  {
+    "id": "vd_703",
+    "sceneType": "OBJECT",
+    "icon": "🧍",
+    "captionBn": "আছেন (সম্মানসূচক)",
+    "theme": "PERSON",
+    "subIcon": null
+  },
+  {
+    "id": "vd_704",
+    "sceneType": "OBJECT",
+    "icon": "🚆",
+    "captionBn": "যানে চড়া",
+    "theme": "ACTION",
+    "subIcon": "⬆️"
+  },
+  {
+    "id": "vd_705",
+    "sceneType": "OBJECT",
+    "icon": "🚆",
+    "captionBn": "যান থেকে নামা",
+    "theme": "ACTION",
+    "subIcon": "⬇️"
+  },
+  {
+    "id": "vd_706",
+    "sceneType": "OBJECT",
+    "icon": "🚌",
+    "captionBn": "গাড়ি বদলানো",
+    "theme": "VEHICLE",
+    "subIcon": "🚆"
+  },
+  {
+    "id": "vd_707",
+    "sceneType": "OBJECT",
+    "icon": "🚿",
+    "captionBn": "গোসল করা",
+    "theme": "ACTION",
+    "subIcon": null
+  },
+  {
+    "id": "vd_708",
+    "sceneType": "MOVE_ENTER",
+    "icon": "📥",
+    "captionBn": "ভেতরে ঢোকানো",
+    "theme": "ACTION",
+    "subIcon": null
+  },
+  {
+    "id": "vd_709",
+    "sceneType": "MOVE_EXIT",
+    "icon": "📤",
+    "captionBn": "বের করা",
+    "theme": "ACTION",
+    "subIcon": null
+  },
+  {
+    "id": "vd_710",
+    "sceneType": "OBJECT",
+    "icon": "🏧",
+    "captionBn": "টাকা তোলা",
+    "theme": "MONEY",
+    "subIcon": null
+  },
+  {
+    "id": "vd_711",
+    "sceneType": "MOVE_ENTER",
+    "icon": "🚪",
+    "captionBn": "প্রবেশ করা",
+    "theme": "ACTION",
+    "subIcon": null
+  },
+  {
+    "id": "vd_712",
+    "sceneType": "MOVE_EXIT",
+    "icon": "🚪",
+    "captionBn": "বের হওয়া",
+    "theme": "ACTION",
+    "subIcon": null
+  },
+  {
+    "id": "vd_713",
+    "sceneType": "OBJECT",
+    "icon": "👆",
+    "captionBn": "চাপ দেওয়া",
+    "theme": "ACTION",
+    "subIcon": null
+  },
+  {
+    "id": "vd_714",
+    "sceneType": "OBJECT",
+    "icon": "🥤",
+    "captionBn": "পান করা",
+    "theme": "ACTION",
+    "subIcon": null
+  },
+  {
+    "id": "vd_715",
+    "sceneType": "OBJECT",
+    "icon": "▶️",
+    "captionBn": "শুরু করা",
+    "theme": "ACTION",
+    "subIcon": null
+  },
+  {
+    "id": "vd_716",
+    "sceneType": "OBJECT",
+    "icon": "🏭",
+    "captionBn": "শিক্ষা সফর",
+    "theme": "STUDY",
+    "subIcon": null
+  },
+  {
+    "id": "vd_717",
+    "sceneType": "OBJECT",
+    "icon": "📞",
+    "captionBn": "ফোন করা",
+    "theme": "ACTION",
+    "subIcon": null
+  },
+  {
+    "id": "vd_718",
+    "sceneType": "OBJECT",
+    "icon": "🧑",
+    "captionBn": "তরুণ / যুবক",
+    "theme": "ADJECTIVE",
+    "subIcon": null
+  },
+  {
+    "id": "vd_719",
+    "sceneType": "LEN_LONG",
+    "icon": "📏",
+    "captionBn": "লম্বা",
+    "theme": "ADJECTIVE",
+    "subIcon": null
+  },
+  {
+    "id": "vd_720",
+    "sceneType": "LEN_SHORT",
+    "icon": "📏",
+    "captionBn": "খাটো",
+    "theme": "ADJECTIVE",
+    "subIcon": null
+  },
+  {
+    "id": "vd_721",
+    "sceneType": "POWER_ON",
+    "icon": "💡",
+    "captionBn": "উজ্জ্বল / আলোকিত",
+    "theme": "ADJECTIVE",
+    "subIcon": null
+  },
+  {
+    "id": "vd_722",
+    "sceneType": "POWER_OFF",
+    "icon": "🌑",
+    "captionBn": "অন্ধকার",
+    "theme": "ADJECTIVE",
+    "subIcon": null
+  },
+  {
+    "id": "vd_723",
+    "sceneType": "OBJECT",
+    "icon": "🧍",
+    "captionBn": "শরীর",
+    "theme": "PERSON",
+    "subIcon": null
+  },
+  {
+    "id": "vd_724",
+    "sceneType": "OBJECT",
+    "icon": "🗣️",
+    "captionBn": "মাথা",
+    "theme": "PERSON",
+    "subIcon": null
+  },
+  {
+    "id": "vd_725",
+    "sceneType": "OBJECT",
+    "icon": "💇",
+    "captionBn": "চুল",
+    "theme": "PERSON",
+    "subIcon": null
+  },
+  {
+    "id": "vd_726",
+    "sceneType": "OBJECT",
+    "icon": "😊",
+    "captionBn": "মুখমণ্ডল",
+    "theme": "PERSON",
+    "subIcon": null
+  },
+  {
+    "id": "vd_727",
+    "sceneType": "OBJECT",
+    "icon": "👁️",
+    "captionBn": "চোখ",
+    "theme": "PERSON",
+    "subIcon": null
+  },
+  {
+    "id": "vd_728",
+    "sceneType": "OBJECT",
+    "icon": "👂",
+    "captionBn": "কান",
+    "theme": "PERSON",
+    "subIcon": null
+  },
+  {
+    "id": "vd_729",
+    "sceneType": "OBJECT",
+    "icon": "👃",
+    "captionBn": "নাক",
+    "theme": "PERSON",
+    "subIcon": null
+  },
+  {
+    "id": "vd_730",
+    "sceneType": "OBJECT",
+    "icon": "👄",
+    "captionBn": "মুখ",
+    "theme": "PERSON",
+    "subIcon": null
+  },
+  {
+    "id": "vd_731",
+    "sceneType": "OBJECT",
+    "icon": "🦷",
+    "captionBn": "দাঁত",
+    "theme": "PERSON",
+    "subIcon": null
+  },
+  {
+    "id": "vd_732",
+    "sceneType": "OBJECT",
+    "icon": "🧑",
+    "captionBn": "পেট",
+    "theme": "PERSON",
+    "subIcon": "🍽️"
+  },
+  {
+    "id": "vd_733",
+    "sceneType": "OBJECT",
+    "icon": "🦶",
+    "captionBn": "পা",
+    "theme": "PERSON",
+    "subIcon": null
+  },
+  {
+    "id": "vd_734",
+    "sceneType": "HEIGHT_HIGH",
+    "icon": "📏",
+    "captionBn": "শারীরিক উচ্চতা",
+    "theme": "PERSON",
+    "subIcon": null
+  },
+  {
+    "id": "vd_735",
+    "sceneType": "OBJECT",
+    "icon": "🛎️",
+    "captionBn": "সেবা / সার্ভিস",
+    "theme": "PLACE",
+    "subIcon": null
+  },
+  {
+    "id": "vd_736",
+    "sceneType": "OBJECT",
+    "icon": "🏃",
+    "captionBn": "জগিং",
+    "theme": "ACTION",
+    "subIcon": null
+  },
+  {
+    "id": "vd_737",
+    "sceneType": "OBJECT",
+    "icon": "🚿",
+    "captionBn": "শাওয়ার / গোসল",
+    "theme": "ACTION",
+    "subIcon": null
+  },
+  {
+    "id": "vd_738",
+    "sceneType": "COLOR_SWATCH",
+    "icon": "#10B981|সবুজ",
+    "captionBn": "সবুজ রঙ",
+    "theme": "ADJECTIVE",
+    "subIcon": null
+  },
+  {
+    "id": "vd_739",
+    "sceneType": "OBJECT",
+    "icon": "🛕",
+    "captionBn": "বুদ্ধ মন্দির",
+    "theme": "PLACE",
+    "subIcon": null
+  },
+  {
+    "id": "vd_740",
+    "sceneType": "OBJECT",
+    "icon": "⛩️",
+    "captionBn": "শিন্তো উপাসনালয়",
+    "theme": "PLACE",
+    "subIcon": null
+  },
+  {
+    "id": "vd_741",
+    "sceneType": "NUMBER_BADGE",
+    "icon": "#1",
+    "captionBn": "~নম্বর",
+    "theme": "NUMBER",
+    "subIcon": null
+  },
+  {
+    "id": "vd_742",
+    "sceneType": "QUESTION_WH",
+    "icon": "🧭",
+    "captionBn": "কীভাবে?",
+    "theme": "QUESTION",
+    "subIcon": null
+  },
+  {
+    "id": "vd_743",
+    "sceneType": "QUESTION_WH",
+    "icon": "🔍",
+    "captionBn": "কোন ~টি?",
+    "theme": "QUESTION",
+    "subIcon": null
+  },
+  {
+    "id": "vd_744",
+    "sceneType": "QUESTION_WH",
+    "icon": "🔍",
+    "captionBn": "কোনটি?",
+    "theme": "QUESTION",
+    "subIcon": null
+  },
+  {
+    "id": "vd_745",
+    "sceneType": "CONVERSATION",
+    "icon": "🤩",
+    "captionBn": "দারুণ / অসাধারণ!",
+    "theme": "GREETING",
+    "subIcon": "👏"
+  },
+  {
+    "id": "vd_746",
+    "sceneType": "CROSS_NO",
+    "icon": "🙅",
+    "captionBn": "না, এখনো বাকি",
+    "theme": "GREETING",
+    "subIcon": null
+  },
+  {
+    "id": "vd_747",
+    "sceneType": "QUESTION_WH",
+    "icon": "❓",
+    "captionBn": "টাকা উঠাবেন কি?",
+    "theme": "QUESTION",
+    "subIcon": null
+  },
+  {
+    "id": "vd_748",
+    "sceneType": "OBJECT",
+    "icon": "1️⃣",
+    "captionBn": "সর্বপ্রথম",
+    "theme": "TIME",
+    "subIcon": null
+  },
+  {
+    "id": "vd_749",
+    "sceneType": "OBJECT",
+    "icon": "2️⃣",
+    "captionBn": "তারপর",
+    "theme": "TIME",
+    "subIcon": null
+  },
+  {
+    "id": "vd_750",
+    "sceneType": "OBJECT",
+    "icon": "💳",
+    "captionBn": "এটিএম কার্ড",
+    "theme": "MONEY",
+    "subIcon": null
+  },
+  {
+    "id": "vd_751",
+    "sceneType": "OBJECT",
+    "icon": "🔐",
+    "captionBn": "পিন নম্বর",
+    "theme": "MONEY",
+    "subIcon": null
+  },
+  {
+    "id": "vd_752",
+    "sceneType": "OBJECT",
+    "icon": "💴",
+    "captionBn": "টাকার পরিমাণ",
+    "theme": "MONEY",
+    "subIcon": null
+  },
+  {
+    "id": "vd_753",
+    "sceneType": "CHECK_YES",
+    "icon": "☑️",
+    "captionBn": "যাচাই / কনফার্ম",
+    "theme": "ACTION",
+    "subIcon": null
+  },
+  {
+    "id": "vd_754",
+    "sceneType": "OBJECT",
+    "icon": "🔘",
+    "captionBn": "বোতাম",
+    "theme": "OBJECT",
+    "subIcon": null
+  },
+  {
+    "id": "vd_755",
+    "sceneType": "OBJECT",
+    "icon": "🧠",
+    "captionBn": "মনে রাখা",
+    "theme": "STUDY",
+    "subIcon": null
+  },
+  {
+    "id": "vd_756",
+    "sceneType": "OBJECT",
+    "icon": "🤦",
+    "captionBn": "ভুলে যাওয়া",
+    "theme": "STUDY",
+    "subIcon": "❓"
+  },
+  {
+    "id": "vd_757",
+    "sceneType": "OBJECT",
+    "icon": "🔎",
+    "captionBn": "হারিয়ে ফেলা",
+    "theme": "ACTION",
+    "subIcon": null
+  },
+  {
+    "id": "vd_758",
+    "sceneType": "OBJECT",
+    "icon": "💳",
+    "captionBn": "টাকা দেওয়া",
+    "theme": "MONEY",
+    "subIcon": null
+  },
+  {
+    "id": "vd_759",
+    "sceneType": "GIVE_SEND",
+    "icon": "↩️",
+    "captionBn": "ফেরত দেওয়া",
+    "theme": "ACTION",
+    "subIcon": null
+  },
+  {
+    "id": "vd_760",
+    "sceneType": "MOVE_GO",
+    "icon": "🚶",
+    "captionBn": "বাইরে বের হওয়া",
+    "theme": "ACTION",
+    "subIcon": null
+  },
+  {
+    "id": "vd_761",
+    "sceneType": "OBJECT",
+    "icon": "🧥",
+    "captionBn": "কাপড় / জুতা খোলা",
+    "theme": "CLOTHES",
+    "subIcon": null
+  },
+  {
+    "id": "vd_762",
+    "sceneType": "MOVE_GO",
+    "icon": "🎒",
+    "captionBn": "নিয়ে যাওয়া",
+    "theme": "ACTION",
+    "subIcon": null
+  },
+  {
+    "id": "vd_763",
+    "sceneType": "MOVE_COME",
+    "icon": "🎒",
+    "captionBn": "নিয়ে আসা",
+    "theme": "ACTION",
+    "subIcon": null
+  },
+  {
+    "id": "vd_764",
+    "sceneType": "OBJECT",
+    "icon": "😟",
+    "captionBn": "দুশ্চিন্তা করা",
+    "theme": "PERSON",
+    "subIcon": null
+  },
+  {
+    "id": "vd_765",
+    "sceneType": "OBJECT",
+    "icon": "🌙",
+    "captionBn": "ওভারটাইম কাজ",
+    "theme": "ACTION",
+    "subIcon": "💼"
+  },
+  {
+    "id": "vd_766",
+    "sceneType": "OBJECT",
+    "icon": "✈️",
+    "captionBn": "অফিস ট্রিপ",
+    "theme": "ACTION",
+    "subIcon": "💼"
+  },
+  {
+    "id": "vd_767",
+    "sceneType": "OBJECT",
+    "icon": "🥤",
+    "captionBn": "পান করা",
+    "theme": "ACTION",
+    "subIcon": null
+  },
+  {
+    "id": "vd_768",
+    "sceneType": "MOVE_ENTER",
+    "icon": "🚪",
+    "captionBn": "প্রবেশ করা",
+    "theme": "ACTION",
+    "subIcon": null
+  },
+  {
+    "id": "vd_769",
+    "sceneType": "OBJECT",
+    "icon": "⭐",
+    "captionBn": "গুরুত্বপূর্ণ",
+    "theme": "ADJECTIVE",
+    "subIcon": null
+  },
+  {
+    "id": "vd_770",
+    "sceneType": "CHECK_YES",
+    "icon": "👌",
+    "captionBn": "ঠিক আছে",
+    "theme": "EXPR",
+    "subIcon": null
+  },
+  {
+    "id": "vd_771",
+    "sceneType": "OBJECT",
+    "icon": "⚠️",
+    "captionBn": "বিপজ্জনক",
+    "theme": "ADJECTIVE",
+    "subIcon": null
+  },
+  {
+    "id": "vd_772",
+    "sceneType": "OBJECT",
+    "icon": "🚭",
+    "captionBn": "ধূমপান নিষেধ",
+    "theme": "ACTION",
+    "subIcon": null
+  },
+  {
+    "id": "vd_773",
+    "sceneType": "NAME_CARD",
+    "icon": "🏥",
+    "captionBn": "স্বাস্থ্য কার্ড",
+    "theme": "OBJECT",
+    "subIcon": "➕"
+  },
+  {
+    "id": "vd_774",
+    "sceneType": "OBJECT",
+    "icon": "🤒",
+    "captionBn": "জ্বর",
+    "theme": "PERSON",
+    "subIcon": null
+  },
+  {
+    "id": "vd_775",
+    "sceneType": "OBJECT",
+    "icon": "🤒",
+    "captionBn": "অসুস্থতা",
+    "theme": "PERSON",
+    "subIcon": "🏥"
+  },
+  {
+    "id": "vd_776",
+    "sceneType": "OBJECT",
+    "icon": "💊",
+    "captionBn": "ওষুধ",
+    "theme": "OBJECT",
+    "subIcon": null
+  },
+  {
+    "id": "vd_777",
+    "sceneType": "OBJECT",
+    "icon": "🛁",
+    "captionBn": "বাথটাব",
+    "theme": "OBJECT",
+    "subIcon": null
+  },
+  {
+    "id": "vd_778",
+    "sceneType": "OBJECT",
+    "icon": "🧥",
+    "captionBn": "জ্যাকেট",
+    "theme": "CLOTHES",
+    "subIcon": null
+  },
+  {
+    "id": "vd_779",
+    "sceneType": "OBJECT",
+    "icon": "👕",
+    "captionBn": "অন্তর্বাস",
+    "theme": "CLOTHES",
+    "subIcon": null
+  },
+  {
+    "id": "vd_780",
+    "sceneType": "OBJECT",
+    "icon": "📅",
+    "captionBn": "২–৩ দিন",
+    "theme": "TIME",
+    "subIcon": null
+  },
+  {
+    "id": "vd_781",
+    "sceneType": "NUMBER_BADGE",
+    "icon": "2-3",
+    "captionBn": "২–৩টি",
+    "theme": "NUMBER",
+    "subIcon": null
+  },
+  {
+    "id": "vd_782",
+    "sceneType": "TIMELINE_RANGE",
+    "icon": "END",
+    "captionBn": "~সময়ের মধ্যে",
+    "theme": "TIME",
+    "subIcon": null
+  },
+  {
+    "id": "vd_783",
+    "sceneType": "OBJECT",
+    "icon": "➡️",
+    "captionBn": "তাই / এজন্য",
+    "theme": "EXPR",
+    "subIcon": "💡"
+  },
+  {
+    "id": "vd_784",
+    "sceneType": "QUESTION_WH",
+    "icon": "❓",
+    "captionBn": "কি হয়েছে?",
+    "theme": "QUESTION",
+    "subIcon": null
+  },
+  {
+    "id": "vd_785",
+    "sceneType": "OBJECT",
+    "icon": "🗣️",
+    "captionBn": "গলা",
+    "theme": "PERSON",
+    "subIcon": null
+  },
+  {
+    "id": "vd_786",
+    "sceneType": "OBJECT",
+    "icon": "🤕",
+    "captionBn": "ব্যথা করছে",
+    "theme": "ACTION",
+    "subIcon": "💢"
+  },
+  {
+    "id": "vd_787",
+    "sceneType": "OBJECT",
+    "icon": "🤧",
+    "captionBn": "সর্দি-কাশি",
+    "theme": "PERSON",
+    "subIcon": null
+  },
+  {
+    "id": "vd_788",
+    "sceneType": "OBJECT",
+    "icon": "➡️",
+    "captionBn": "তারপর",
+    "theme": "EXPR",
+    "subIcon": null
+  },
+  {
+    "id": "vd_789",
+    "sceneType": "OBJECT",
+    "icon": "🤒",
+    "captionBn": "দ্রুত সুস্থ হোন",
+    "theme": "PERSON",
+    "subIcon": "💊"
+  },
+  {
+    "id": "vd_790",
+    "sceneType": "CHECK_YES",
+    "icon": "💪",
+    "captionBn": "পারা / সক্ষম হওয়া",
+    "theme": "ACTION",
+    "subIcon": null
+  },
+  {
+    "id": "vd_791",
+    "sceneType": "OBJECT",
+    "icon": "🧼",
+    "captionBn": "হাত / জিনিস ধোয়া",
+    "theme": "ACTION",
+    "subIcon": null
+  },
+  {
+    "id": "vd_792",
+    "sceneType": "OBJECT",
+    "icon": "🎸",
+    "captionBn": "বাজানো (যন্ত্র)",
+    "theme": "ACTION",
+    "subIcon": null
+  },
+  {
+    "id": "vd_793",
+    "sceneType": "OBJECT",
+    "icon": "🎤",
+    "captionBn": "গান গাওয়া",
+    "theme": "ACTION",
+    "subIcon": null
+  },
+  {
+    "id": "vd_794",
+    "sceneType": "OBJECT",
+    "icon": "🧺",
+    "captionBn": "সংগ্রহ করা",
+    "theme": "ACTION",
+    "subIcon": null
+  },
+  {
+    "id": "vd_795",
+    "sceneType": "OBJECT",
+    "icon": "🗑️",
+    "captionBn": "ফেলে দেওয়া",
+    "theme": "ACTION",
+    "subIcon": null
+  },
+  {
+    "id": "vd_796",
+    "sceneType": "OBJECT",
+    "icon": "🔁",
+    "captionBn": "বদলানো / পরিবর্তন",
+    "theme": "ACTION",
+    "subIcon": null
+  },
+  {
+    "id": "vd_797",
+    "sceneType": "OBJECT",
+    "icon": "🚗",
+    "captionBn": "গাড়ি চালানো",
+    "theme": "ACTION",
+    "subIcon": null
+  },
+  {
+    "id": "vd_798",
+    "sceneType": "OBJECT",
+    "icon": "📅",
+    "captionBn": "বুকিং করা",
+    "theme": "ACTION",
+    "subIcon": null
+  },
+  {
+    "id": "vd_799",
+    "sceneType": "OBJECT",
+    "icon": "🎹",
+    "captionBn": "পিয়ানো",
+    "theme": "OBJECT",
+    "subIcon": null
+  },
+  {
+    "id": "vd_800",
+    "sceneType": "OBJECT",
+    "icon": "📏",
+    "captionBn": "মিটার",
+    "theme": "NUMBER",
+    "subIcon": null
+  },
+  {
+    "id": "vd_801",
+    "sceneType": "OBJECT",
+    "icon": "💵",
+    "captionBn": "নগদ টাকা",
+    "theme": "MONEY",
+    "subIcon": null
+  },
+  {
+    "id": "vd_802",
+    "sceneType": "OBJECT",
+    "icon": "🎨",
+    "captionBn": "শখ / হবি",
+    "theme": "ACTION",
+    "subIcon": null
+  },
+  {
+    "id": "vd_803",
+    "sceneType": "OBJECT",
+    "icon": "📔",
+    "captionBn": "ডায়েরি",
+    "theme": "OBJECT",
+    "subIcon": null
+  },
+  {
+    "id": "vd_804",
+    "sceneType": "OBJECT",
+    "icon": "🙏",
+    "captionBn": "প্রার্থনা",
+    "theme": "ACTION",
+    "subIcon": null
+  },
+  {
+    "id": "vd_805",
+    "sceneType": "OBJECT",
+    "icon": "👨‍💼",
+    "captionBn": "সেকশন ম্যানেজার",
+    "theme": "PERSON",
+    "subIcon": null
+  },
+  {
+    "id": "vd_806",
+    "sceneType": "OBJECT",
+    "icon": "👩‍💼",
+    "captionBn": "ডিপার্টমেন্ট ম্যানেজার",
+    "theme": "PERSON",
+    "subIcon": null
+  },
+  {
+    "id": "vd_807",
+    "sceneType": "OBJECT",
+    "icon": "🎩",
+    "captionBn": "কোম্পানির প্রধান",
+    "theme": "PERSON",
+    "subIcon": "🏢"
+  },
+  {
+    "id": "vd_808",
+    "sceneType": "OBJECT",
+    "icon": "🐾",
+    "captionBn": "প্রাণী",
+    "theme": "NATURE",
+    "subIcon": "🦁"
+  },
+  {
+    "id": "vd_809",
+    "sceneType": "OBJECT",
+    "icon": "🐴",
+    "captionBn": "ঘোড়া",
+    "theme": "NATURE",
+    "subIcon": null
+  },
+  {
+    "id": "vd_810",
+    "sceneType": "OBJECT",
+    "icon": "🌐",
+    "captionBn": "ইন্টারনেট",
+    "theme": "OBJECT",
+    "subIcon": null
+  },
+  {
+    "id": "vd_811",
+    "sceneType": "OBJECT",
+    "icon": "⭐",
+    "captionBn": "বিশেষভাবে",
+    "theme": "EXPR",
+    "subIcon": null
+  },
+  {
+    "id": "vd_812",
+    "sceneType": "CONVERSATION",
+    "icon": "😲",
+    "captionBn": "বাহ! তাই নাকি!",
+    "theme": "GREETING",
+    "subIcon": null
+  },
+  {
+    "id": "vd_813",
+    "sceneType": "CONVERSATION",
+    "icon": "😄",
+    "captionBn": "মজার / দারুণ তো!",
+    "theme": "GREETING",
+    "subIcon": "👍"
+  },
+  {
+    "id": "vd_814",
+    "sceneType": "QTY_FEW",
+    "icon": "🤏",
+    "captionBn": "তেমন সহজে না",
+    "theme": "EXPR",
+    "subIcon": null
+  },
+  {
+    "id": "vd_815",
+    "sceneType": "QUESTION_WH",
+    "icon": "❓",
+    "captionBn": "সত্যি?",
+    "theme": "QUESTION",
+    "subIcon": null
+  },
+  {
+    "id": "vd_816",
+    "sceneType": "CHECK_YES",
+    "icon": "🌟",
+    "captionBn": "অবশ্যই",
+    "theme": "EXPR",
+    "subIcon": null
+  },
+  {
+    "id": "vd_817",
+    "sceneType": "OBJECT",
+    "icon": "🧗",
+    "captionBn": "উপরে ওঠা",
+    "theme": "ACTION",
+    "subIcon": null
+  },
+  {
+    "id": "vd_818",
+    "sceneType": "OBJECT",
+    "icon": "🏨",
+    "captionBn": "হোটেলে থাকা",
+    "theme": "PLACE",
+    "subIcon": null
+  },
+  {
+    "id": "vd_819",
+    "sceneType": "OBJECT",
+    "icon": "🧹",
+    "captionBn": "পরিষ্কার করা",
+    "theme": "ACTION",
+    "subIcon": null
+  },
+  {
+    "id": "vd_820",
+    "sceneType": "OBJECT",
+    "icon": "🧺",
+    "captionBn": "কাপড় ধোয়া",
+    "theme": "ACTION",
+    "subIcon": null
+  },
+  {
+    "id": "vd_821",
+    "sceneType": "OBJECT",
+    "icon": "🦋",
+    "captionBn": "পরিণত হওয়া / হওয়া",
+    "theme": "NATURE",
+    "subIcon": "➡️"
+  },
+  {
+    "id": "vd_822",
+    "sceneType": "OBJECT",
+    "icon": "😪",
+    "captionBn": "ঘুম পাওয়া",
+    "theme": "ADJECTIVE",
+    "subIcon": null
+  },
+  {
+    "id": "vd_823",
+    "sceneType": "OBJECT",
+    "icon": "💪",
+    "captionBn": "শক্তিশালী",
+    "theme": "ADJECTIVE",
+    "subIcon": null
+  },
+  {
+    "id": "vd_824",
+    "sceneType": "OBJECT",
+    "icon": "🥀",
+    "captionBn": "দুর্বল",
+    "theme": "ADJECTIVE",
+    "subIcon": null
+  },
+  {
+    "id": "vd_825",
+    "sceneType": "OBJECT",
+    "icon": "🏋️",
+    "captionBn": "অনুশীলন",
+    "theme": "STUDY",
+    "subIcon": null
+  },
+  {
+    "id": "vd_826",
+    "sceneType": "OBJECT",
+    "icon": "⛳",
+    "captionBn": "গলফ",
+    "theme": "ACTION",
+    "subIcon": null
+  },
+  {
+    "id": "vd_827",
+    "sceneType": "OBJECT",
+    "icon": "🤼",
+    "captionBn": "সুমো কুস্তি",
+    "theme": "ACTION",
+    "subIcon": null
+  },
+  {
+    "id": "vd_828",
+    "sceneType": "OBJECT",
+    "icon": "🍵",
+    "captionBn": "গ্রিন টি / চা",
+    "theme": "FOOD",
+    "subIcon": null
+  },
+  {
+    "id": "vd_829",
+    "sceneType": "OBJECT",
+    "icon": "📅",
+    "captionBn": "দিন / দিবস",
+    "theme": "TIME",
+    "subIcon": null
+  },
+  {
+    "id": "vd_830",
+    "sceneType": "OBJECT",
+    "icon": "📊",
+    "captionBn": "অবস্থা",
+    "theme": "PERSON",
+    "subIcon": null
+  },
+  {
+    "id": "vd_831",
+    "sceneType": "NUMBER_BADGE",
+    "icon": "1x",
+    "captionBn": "একবার",
+    "theme": "NUMBER",
+    "subIcon": null
+  },
+  {
+    "id": "vd_832",
+    "sceneType": "CROSS_NO",
+    "icon": "0x",
+    "captionBn": "একবারও না",
+    "theme": "NUMBER",
+    "subIcon": null
+  },
+  {
+    "id": "vd_833",
+    "sceneType": "OBJECT",
+    "icon": "📈",
+    "captionBn": "ধীরে ধীরে",
+    "theme": "TIME",
+    "subIcon": null
+  },
+  {
+    "id": "vd_834",
+    "sceneType": "OBJECT",
+    "icon": "🔜",
+    "captionBn": "শীঘ্রই",
+    "theme": "TIME",
+    "subIcon": null
+  },
+  {
+    "id": "vd_835",
+    "sceneType": "CONVERSATION",
+    "icon": "🙏",
+    "captionBn": "আপনার দোয়ায়/ধন্যবাদ",
+    "theme": "GREETING",
+    "subIcon": null
+  },
+  {
+    "id": "vd_836",
+    "sceneType": "PAIR_LINK",
+    "icon": "🔀",
+    "captionBn": "কিন্তু",
+    "theme": "EXPR",
+    "subIcon": null
+  },
+  {
+    "id": "vd_837",
+    "sceneType": "CONVERSATION",
+    "icon": "🥂",
+    "captionBn": "চিয়ার্স!",
+    "theme": "GREETING",
+    "subIcon": null
+  },
+  {
+    "id": "vd_838",
+    "sceneType": "OBJECT",
+    "icon": "🥗",
+    "captionBn": "ডায়েট",
+    "theme": "FOOD",
+    "subIcon": null
+  },
+  {
+    "id": "vd_839",
+    "sceneType": "CROSS_NO",
+    "icon": "🚫",
+    "captionBn": "অসম্ভব",
+    "theme": "EXPR",
+    "subIcon": null
+  },
+  {
+    "id": "vd_840",
+    "sceneType": "CHECK_YES",
+    "icon": "💚",
+    "captionBn": "স্বাস্থ্যের জন্য ভালো",
+    "theme": "PERSON",
+    "subIcon": null
+  },
+  {
+    "id": "vd_841",
+    "sceneType": "OBJECT",
+    "icon": "🤲",
+    "captionBn": "প্রয়োজন / দরকার",
+    "theme": "ACTION",
+    "subIcon": "❗"
+  },
+  {
+    "id": "vd_842",
+    "sceneType": "OBJECT",
+    "icon": "🔍",
+    "captionBn": "খোঁজ নেওয়া / গবেষণা",
+    "theme": "ACTION",
+    "subIcon": null
+  },
+  {
+    "id": "vd_843",
+    "sceneType": "OBJECT",
+    "icon": "🔧",
+    "captionBn": "মেরামত করা",
+    "theme": "ACTION",
+    "subIcon": null
+  },
+  {
+    "id": "vd_844",
+    "sceneType": "PERSON_SELF",
+    "icon": "🙋‍♂️",
+    "captionBn": "আমি (পুরুষ)",
+    "theme": "SELF",
+    "subIcon": null
+  },
+  {
+    "id": "vd_845",
+    "sceneType": "PERSON_YOU",
+    "icon": "👉🧑",
+    "captionBn": "তুমি",
+    "theme": "YOU",
+    "subIcon": null
+  },
+  {
+    "id": "vd_846",
+    "sceneType": "BADGE",
+    "icon": "📛",
+    "captionBn": "~কুন (ছেলে)",
+    "theme": "PERSON",
+    "subIcon": null
+  },
+  {
+    "id": "vd_847",
+    "sceneType": "CHECK_YES",
+    "icon": "✅",
+    "captionBn": "হ্যাঁ (বন্ধুত্বপূর্ণ)",
+    "theme": "EXPR",
+    "subIcon": null
+  },
+  {
+    "id": "vd_848",
+    "sceneType": "CROSS_NO",
+    "icon": "❌",
+    "captionBn": "না (বন্ধুত্বপূর্ণ)",
+    "theme": "EXPR",
+    "subIcon": null
+  },
+  {
+    "id": "vd_849",
+    "sceneType": "OBJECT",
+    "icon": "🗣️",
+    "captionBn": "শব্দ / ভাষা",
+    "theme": "STUDY",
+    "subIcon": "📖"
+  },
+  {
+    "id": "vd_850",
+    "sceneType": "OBJECT",
+    "icon": "👘",
+    "captionBn": "কিমোনো",
+    "theme": "CLOTHES",
+    "subIcon": null
+  },
+  {
+    "id": "vd_851",
+    "sceneType": "OBJECT",
+    "icon": "🛂",
+    "captionBn": "ভিসা",
+    "theme": "OBJECT",
+    "subIcon": null
+  },
+  {
+    "id": "vd_852",
+    "sceneType": "OBJECT",
+    "icon": "🚩",
+    "captionBn": "শুরু",
+    "theme": "TIME",
+    "subIcon": null
+  },
+  {
+    "id": "vd_853",
+    "sceneType": "OBJECT",
+    "icon": "🏁",
+    "captionBn": "শেষ",
+    "theme": "TIME",
+    "subIcon": null
+  },
+  {
+    "id": "vd_854",
+    "sceneType": "POINT_NEAR",
+    "icon": "➡️",
+    "captionBn": "এদিক / এখানে",
+    "theme": "POINT",
+    "subIcon": null
+  },
+  {
+    "id": "vd_855",
+    "sceneType": "POINT_MID",
+    "icon": "➡️",
+    "captionBn": "সেদিক / সেখানে",
+    "theme": "POINT",
+    "subIcon": null
+  },
+  {
+    "id": "vd_856",
+    "sceneType": "POINT_FAR",
+    "icon": "➡️",
+    "captionBn": "ঐদিক / ঐখানে",
+    "theme": "POINT",
+    "subIcon": null
+  },
+  {
+    "id": "vd_857",
+    "sceneType": "QUESTION_WH",
+    "icon": "🧭",
+    "captionBn": "কোনদিক?",
+    "theme": "QUESTION",
+    "subIcon": null
+  },
+  {
+    "id": "vd_858",
+    "sceneType": "OBJECT",
+    "icon": "👨‍👩‍👧‍👦",
+    "captionBn": "সবাই মিলে",
+    "theme": "PERSON",
+    "subIcon": null
+  },
+  {
+    "id": "vd_859",
+    "sceneType": "PAIR_LINK",
+    "icon": "🔀",
+    "captionBn": "কিন্তু",
+    "theme": "EXPR",
+    "subIcon": null
+  },
+  {
+    "id": "vd_860",
+    "sceneType": "OBJECT",
+    "icon": "😋",
+    "captionBn": "পেট ভরা",
+    "theme": "FOOD",
+    "subIcon": null
+  },
+  {
+    "id": "vd_861",
+    "sceneType": "CHECK_YES",
+    "icon": "👍",
+    "captionBn": "ভালো হলে",
+    "theme": "EXPR",
+    "subIcon": null
+  },
+  {
+    "id": "vd_862",
+    "sceneType": "OBJECT",
+    "icon": "🌈",
+    "captionBn": "বিভিন্ন",
+    "theme": "ADJECTIVE",
+    "subIcon": null
+  },
+  {
+    "id": "vd_863",
+    "sceneType": "OBJECT",
+    "icon": "💭",
+    "captionBn": "মনে করা",
+    "theme": "ACTION",
+    "subIcon": null
+  },
+  {
+    "id": "vd_864",
+    "sceneType": "CONVERSATION",
+    "icon": "🗣️",
+    "captionBn": "বলা",
+    "theme": "ACTION",
+    "subIcon": null
+  },
+  {
+    "id": "vd_865",
+    "sceneType": "OBJECT",
+    "icon": "🏆",
+    "captionBn": "জয়ী হওয়া",
+    "theme": "ACTION",
+    "subIcon": null
+  },
+  {
+    "id": "vd_866",
+    "sceneType": "OBJECT",
+    "icon": "🥈",
+    "captionBn": "হেরে যাওয়া",
+    "theme": "ACTION",
+    "subIcon": null
+  },
+  {
+    "id": "vd_867",
+    "sceneType": "OBJECT",
+    "icon": "🎪",
+    "captionBn": "অনুষ্ঠিত হওয়া",
+    "theme": "ACTION",
+    "subIcon": null
+  },
+  {
+    "id": "vd_868",
+    "sceneType": "CHECK_YES",
+    "icon": "🛠️",
+    "captionBn": "কাজে লাগা",
+    "theme": "ACTION",
+    "subIcon": null
+  },
+  {
+    "id": "vd_869",
+    "sceneType": "OBJECT",
+    "icon": "🚂",
+    "captionBn": "চলা / চালু হওয়া",
+    "theme": "ACTION",
+    "subIcon": "⚡"
+  },
+  {
+    "id": "vd_870",
+    "sceneType": "CROSS_NO",
+    "icon": "🛑",
+    "captionBn": "ছেড়ে দেওয়া",
+    "theme": "ACTION",
+    "subIcon": null
+  },
+  {
+    "id": "vd_871",
+    "sceneType": "OBJECT",
+    "icon": "⚠️",
+    "captionBn": "সাবধান থাকা",
+    "theme": "ACTION",
+    "subIcon": null
+  },
+  {
+    "id": "vd_872",
+    "sceneType": "OBJECT",
+    "icon": "✈️",
+    "captionBn": "বিদেশে পড়াশোনা",
+    "theme": "STUDY",
+    "subIcon": "🎓"
+  },
+  {
+    "id": "vd_873",
+    "sceneType": "CROSS_NO",
+    "icon": "🗑️",
+    "captionBn": "বৃথা / অকেজো",
+    "theme": "ADJECTIVE",
+    "subIcon": null
+  },
+  {
+    "id": "vd_874",
+    "sceneType": "OBJECT",
+    "icon": "🚧",
+    "captionBn": "অসুবিধাজনক",
+    "theme": "ADJECTIVE",
+    "subIcon": null
+  },
+  {
+    "id": "vd_875",
+    "sceneType": "OBJECT",
+    "icon": "🤩",
+    "captionBn": "দারুণ!",
+    "theme": "ADJECTIVE",
+    "subIcon": null
+  },
+  {
+    "id": "vd_876",
+    "sceneType": "CHECK_YES",
+    "icon": "✔️",
+    "captionBn": "সত্যি",
+    "theme": "EXPR",
+    "subIcon": null
+  },
+  {
+    "id": "vd_877",
+    "sceneType": "CROSS_NO",
+    "icon": "🤥",
+    "captionBn": "মিথ্যা",
+    "theme": "EXPR",
+    "subIcon": null
+  },
+  {
+    "id": "vd_878",
+    "sceneType": "OBJECT",
+    "icon": "🚙",
+    "captionBn": "গাড়ি",
+    "theme": "VEHICLE",
+    "subIcon": null
+  },
+  {
+    "id": "vd_879",
+    "sceneType": "OBJECT",
+    "icon": "🚦",
+    "captionBn": "ট্রাফিক / যাতায়াত",
+    "theme": "VEHICLE",
+    "subIcon": null
+  },
+  {
+    "id": "vd_880",
+    "sceneType": "OBJECT",
+    "icon": "🏷️",
+    "captionBn": "জিনিসের দাম",
+    "theme": "MONEY",
+    "subIcon": null
+  },
+  {
+    "id": "vd_881",
+    "sceneType": "OBJECT",
+    "icon": "📡",
+    "captionBn": "সম্প্রচার",
+    "theme": "OBJECT",
+    "subIcon": null
+  },
+  {
+    "id": "vd_882",
+    "sceneType": "OBJECT",
+    "icon": "📺",
+    "captionBn": "সংবাদ",
+    "theme": "OBJECT",
+    "subIcon": null
+  },
+  {
+    "id": "vd_883",
+    "sceneType": "OBJECT",
+    "icon": "🎬",
+    "captionBn": "অ্যানিমে",
+    "theme": "OBJECT",
+    "subIcon": null
+  },
+  {
+    "id": "vd_884",
+    "sceneType": "OBJECT",
+    "icon": "🗯️",
+    "captionBn": "মাঙ্গা / কমিক",
+    "theme": "OBJECT",
+    "subIcon": "📖"
+  },
+  {
+    "id": "vd_885",
+    "sceneType": "OBJECT",
+    "icon": "🎨",
+    "captionBn": "ডিজাইন",
+    "theme": "OBJECT",
+    "subIcon": null
+  },
+  {
+    "id": "vd_886",
+    "sceneType": "OBJECT",
+    "icon": "💭",
+    "captionBn": "স্বপ্ন",
+    "theme": "PERSON",
+    "subIcon": "⭐"
+  },
+  {
+    "id": "vd_887",
+    "sceneType": "OBJECT",
+    "icon": "🧠",
+    "captionBn": "জিনিয়াস / প্রতিভাবান",
+    "theme": "PERSON",
+    "subIcon": "🌟"
+  },
+  {
+    "id": "vd_888",
+    "sceneType": "OBJECT",
+    "icon": "🏟️",
+    "captionBn": "খেলা / ম্যাচ",
+    "theme": "ACTION",
+    "subIcon": null
+  },
+  {
+    "id": "vd_889",
+    "sceneType": "CONVERSATION",
+    "icon": "💡",
+    "captionBn": "মতামত",
+    "theme": "EXPR",
+    "subIcon": null
+  },
+  {
+    "id": "vd_890",
+    "sceneType": "CONVERSATION",
+    "icon": "🗣️",
+    "captionBn": "কথা / গল্প",
+    "theme": "EXPR",
+    "subIcon": null
+  },
+  {
+    "id": "vd_891",
+    "sceneType": "OBJECT",
+    "icon": "🌍",
+    "captionBn": "পৃথিবী",
+    "theme": "NATURE",
+    "subIcon": null
+  },
+  {
+    "id": "vd_892",
+    "sceneType": "OBJECT",
+    "icon": "🌙",
+    "captionBn": "চাঁদ",
+    "theme": "NATURE",
+    "subIcon": null
+  },
+  {
+    "id": "vd_893",
+    "sceneType": "OBJECT",
+    "icon": "🆕",
+    "captionBn": "সম্প্রতি / ইদানিং",
+    "theme": "TIME",
+    "subIcon": null
+  },
+  {
+    "id": "vd_894",
+    "sceneType": "OBJECT",
+    "icon": "🤷",
+    "captionBn": "সম্ভবত / মনে হয়",
+    "theme": "EXPR",
+    "subIcon": "❓"
+  },
+  {
+    "id": "vd_895",
+    "sceneType": "CHECK_YES",
+    "icon": "💯",
+    "captionBn": "নিশ্চয়ই / অবশ্যই",
+    "theme": "EXPR",
+    "subIcon": null
+  },
+  {
+    "id": "vd_896",
+    "sceneType": "CHECK_YES",
+    "icon": "✨",
+    "captionBn": "সত্যিই",
+    "theme": "EXPR",
+    "subIcon": null
+  },
+  {
+    "id": "vd_897",
+    "sceneType": "QTY_FEW",
+    "icon": "🤏",
+    "captionBn": "তেমন না",
+    "theme": "EXPR",
+    "subIcon": null
+  },
+  {
+    "id": "vd_898",
+    "sceneType": "OBJECT",
+    "icon": "📌",
+    "captionBn": "~সম্পর্কে",
+    "theme": "EXPR",
+    "subIcon": null
+  },
+  {
+    "id": "vd_899",
+    "sceneType": "CONVERSATION",
+    "icon": "🤝",
+    "captionBn": "অনেকদিন পর দেখা!",
+    "theme": "GREETING",
+    "subIcon": "😊"
+  },
+  {
+    "id": "vd_900",
+    "sceneType": "OBJECT",
+    "icon": "☕",
+    "captionBn": "কিছু পান করবেন?",
+    "theme": "FOOD",
+    "subIcon": "🥤"
+  },
+  {
+    "id": "vd_901",
+    "sceneType": "CHECK_YES",
+    "icon": "💯",
+    "captionBn": "অবশ্যই",
+    "theme": "EXPR",
+    "subIcon": null
+  },
+  {
+    "id": "vd_902",
+    "sceneType": "CONVERSATION",
+    "icon": "🏠",
+    "captionBn": "এখন ফিরতে হবে",
+    "theme": "GREETING",
+    "subIcon": "⌚"
+  },
+  {
+    "id": "vd_903",
+    "sceneType": "OBJECT",
+    "icon": "👕",
+    "captionBn": "জামা/শার্ট পরা",
+    "theme": "CLOTHES",
+    "subIcon": "🙋"
+  },
+  {
+    "id": "vd_904",
+    "sceneType": "OBJECT",
+    "icon": "👖",
+    "captionBn": "প্যান্ট/জুতা পরা",
+    "theme": "CLOTHES",
+    "subIcon": "👞"
+  },
+  {
+    "id": "vd_905",
+    "sceneType": "OBJECT",
+    "icon": "🧢",
+    "captionBn": "টুপি পরা",
+    "theme": "CLOTHES",
+    "subIcon": "🙂"
+  },
+  {
+    "id": "vd_906",
+    "sceneType": "OBJECT",
+    "icon": "👓",
+    "captionBn": "চশমা পরা",
+    "theme": "CLOTHES",
+    "subIcon": "😎"
+  },
+  {
+    "id": "vd_907",
+    "sceneType": "OBJECT",
+    "icon": "👔",
+    "captionBn": "টাই পরা",
+    "theme": "CLOTHES",
+    "subIcon": null
+  },
+  {
+    "id": "vd_908",
+    "sceneType": "OBJECT",
+    "icon": "👶",
+    "captionBn": "জন্ম নেওয়া",
+    "theme": "PERSON",
+    "subIcon": "🍼"
+  },
+  {
+    "id": "vd_909",
+    "sceneType": "OBJECT",
+    "icon": "👨‍👩‍👧‍👦",
+    "captionBn": "আমরা",
+    "theme": "PERSON",
+    "subIcon": null
+  },
+  {
+    "id": "vd_910",
+    "sceneType": "OBJECT",
+    "icon": "🧥",
+    "captionBn": "কোট",
+    "theme": "CLOTHES",
+    "subIcon": null
+  },
+  {
+    "id": "vd_911",
+    "sceneType": "OBJECT",
+    "icon": "🧶",
+    "captionBn": "সোয়েটার",
+    "theme": "CLOTHES",
+    "subIcon": null
+  },
+  {
+    "id": "vd_912",
+    "sceneType": "OBJECT",
+    "icon": "🤵",
+    "captionBn": "স্যুট",
+    "theme": "CLOTHES",
+    "subIcon": null
+  },
+  {
+    "id": "vd_913",
+    "sceneType": "OBJECT",
+    "icon": "🧢",
+    "captionBn": "টুপি",
+    "theme": "CLOTHES",
+    "subIcon": null
+  },
+  {
+    "id": "vd_914",
+    "sceneType": "OBJECT",
+    "icon": "👓",
+    "captionBn": "চশমা",
+    "theme": "CLOTHES",
+    "subIcon": null
+  },
+  {
+    "id": "vd_915",
+    "sceneType": "OBJECT",
+    "icon": "🍰",
+    "captionBn": "কেক",
+    "theme": "FOOD",
+    "subIcon": null
+  },
+  {
+    "id": "vd_916",
+    "sceneType": "OBJECT",
+    "icon": "🍱",
+    "captionBn": "বেনতো বক্স",
+    "theme": "FOOD",
+    "subIcon": null
+  },
+  {
+    "id": "vd_917",
+    "sceneType": "OBJECT",
+    "icon": "🤖",
+    "captionBn": "রোবট",
+    "theme": "OBJECT",
+    "subIcon": null
+  },
+  {
+    "id": "vd_918",
+    "sceneType": "OBJECT",
+    "icon": "😄",
+    "captionBn": "হাস্যরস",
+    "theme": "PERSON",
+    "subIcon": null
+  },
+  {
+    "id": "vd_919",
+    "sceneType": "OBJECT",
+    "icon": "🗓️",
+    "captionBn": "সুবিধা / সময়",
+    "theme": "TIME",
+    "subIcon": null
+  },
+  {
+    "id": "vd_920",
+    "sceneType": "OBJECT",
+    "icon": "🔁",
+    "captionBn": "প্রায়ই",
+    "theme": "TIME",
+    "subIcon": null
+  },
+  {
+    "id": "vd_921",
+    "sceneType": "CONVERSATION",
+    "icon": "🤨",
+    "captionBn": "উমম... দেখি...",
+    "theme": "GREETING",
+    "subIcon": null
+  },
+  {
+    "id": "vd_922",
+    "sceneType": "CONVERSATION",
+    "icon": "🎉",
+    "captionBn": "অভিনন্দন!",
+    "theme": "GREETING",
+    "subIcon": null
+  },
+  {
+    "id": "vd_923",
+    "sceneType": "QUESTION_WH",
+    "icon": "❓",
+    "captionBn": "আপনি কি ~ খুঁজছেন?",
+    "theme": "QUESTION",
+    "subIcon": null
+  },
+  {
+    "id": "vd_924",
+    "sceneType": "CONVERSATION",
+    "icon": "👋",
+    "captionBn": "আচ্ছা তাহলে",
+    "theme": "GREETING",
+    "subIcon": null
+  },
+  {
+    "id": "vd_925",
+    "sceneType": "POINT_NEAR",
+    "icon": "👉",
+    "captionBn": "এইদিক (ভদ্র)",
+    "theme": "POINT",
+    "subIcon": null
+  },
+  {
+    "id": "vd_926",
+    "sceneType": "OBJECT",
+    "icon": "🏠",
+    "captionBn": "বাড়ি ভাড়া",
+    "theme": "MONEY",
+    "subIcon": "💴"
+  },
+  {
+    "id": "vd_927",
+    "sceneType": "OBJECT",
+    "icon": "🍳",
+    "captionBn": "ডাইনিং ও রান্নাঘর",
+    "theme": "PLACE",
+    "subIcon": null
+  },
+  {
+    "id": "vd_928",
+    "sceneType": "OBJECT",
+    "icon": "🏯",
+    "captionBn": "জাপানি স্টাইল রুম",
+    "theme": "PLACE",
+    "subIcon": null
+  },
+  {
+    "id": "vd_929",
+    "sceneType": "OBJECT",
+    "icon": "🗄️",
+    "captionBn": "জাপানি আলমারি",
+    "theme": "OBJECT",
+    "subIcon": null
+  },
+  {
+    "id": "vd_930",
+    "sceneType": "OBJECT",
+    "icon": "🛏️",
+    "captionBn": "ফুতোন বিছানা",
+    "theme": "OBJECT",
+    "subIcon": null
+  },
+  {
+    "id": "vd_931",
+    "sceneType": "CONVERSATION",
+    "icon": "🙋",
+    "captionBn": "শিক্ষককে প্রশ্ন",
+    "theme": "STUDY",
+    "subIcon": null
+  },
+  {
+    "id": "vd_932",
+    "sceneType": "OBJECT",
+    "icon": "🎛️",
+    "captionBn": "ঘোরানো (নব/চাবি)",
+    "theme": "ACTION",
+    "subIcon": "🔁"
+  },
+  {
+    "id": "vd_933",
+    "sceneType": "OBJECT",
+    "icon": "✊",
+    "captionBn": "টানা",
+    "theme": "ACTION",
+    "subIcon": null
+  },
+  {
+    "id": "vd_934",
+    "sceneType": "OBJECT",
+    "icon": "🔁",
+    "captionBn": "পরিবর্তন করা",
+    "theme": "ACTION",
+    "subIcon": null
+  },
+  {
+    "id": "vd_935",
+    "sceneType": "OBJECT",
+    "icon": "👆",
+    "captionBn": "স্পর্শ করা",
+    "theme": "ACTION",
+    "subIcon": null
+  },
+  {
+    "id": "vd_936",
+    "sceneType": "OBJECT",
+    "icon": "💵",
+    "captionBn": "ফেরত আসা",
+    "theme": "MONEY",
+    "subIcon": "💴"
+  },
+  {
+    "id": "vd_937",
+    "sceneType": "OBJECT",
+    "icon": "🚶",
+    "captionBn": "হাঁটা",
+    "theme": "ACTION",
+    "subIcon": null
+  },
+  {
+    "id": "vd_938",
+    "sceneType": "OBJECT",
+    "icon": "🌉",
+    "captionBn": "সেতু পার হওয়া",
+    "theme": "ACTION",
+    "subIcon": "🚶"
+  },
+  {
+    "id": "vd_939",
+    "sceneType": "MOVE_TURN_RIGHT",
+    "icon": "↪️",
+    "captionBn": "ডানে মোড়",
+    "theme": "POSITION",
+    "subIcon": null
+  },
+  {
+    "id": "vd_940",
+    "sceneType": "OBJECT",
+    "icon": "😔",
+    "captionBn": "একাকী",
+    "theme": "ADJECTIVE",
+    "subIcon": null
+  },
+  {
+    "id": "vd_941",
+    "sceneType": "OBJECT",
+    "icon": "♨️",
+    "captionBn": "গরম পানি",
+    "theme": "FOOD",
+    "subIcon": "💧"
+  },
+  {
+    "id": "vd_942",
+    "sceneType": "OBJECT",
+    "icon": "🔊",
+    "captionBn": "শব্দ / আওয়াজ",
+    "theme": "OBJECT",
+    "subIcon": null
+  },
+  {
+    "id": "vd_943",
+    "sceneType": "OBJECT",
+    "icon": "📐",
+    "captionBn": "মাপ / সাইজ",
+    "theme": "OBJECT",
+    "subIcon": null
+  },
+  {
+    "id": "vd_944",
+    "sceneType": "OBJECT",
+    "icon": "⚠️",
+    "captionBn": "নষ্ট / বিকল",
+    "theme": "OBJECT",
+    "subIcon": "🔧"
+  },
+  {
+    "id": "vd_945",
+    "sceneType": "OBJECT",
+    "icon": "🛣️",
+    "captionBn": "রাস্তা",
+    "theme": "PLACE",
+    "subIcon": null
+  },
+  {
+    "id": "vd_946",
+    "sceneType": "OBJECT",
+    "icon": "🚸",
+    "captionBn": "রাস্তার মোড়",
+    "theme": "PLACE",
+    "subIcon": null
+  },
+  {
+    "id": "vd_947",
+    "sceneType": "OBJECT",
+    "icon": "🚦",
+    "captionBn": "ট্রাফিক সিগন্যাল",
+    "theme": "PLACE",
+    "subIcon": null
+  },
+  {
+    "id": "vd_948",
+    "sceneType": "OBJECT",
+    "icon": "↪️",
+    "captionBn": "কোণা / মোড়",
+    "theme": "PLACE",
+    "subIcon": null
+  },
+  {
+    "id": "vd_949",
+    "sceneType": "OBJECT",
+    "icon": "🌉",
+    "captionBn": "সেতু / ব্রিজ",
+    "theme": "PLACE",
+    "subIcon": null
+  },
+  {
+    "id": "vd_950",
+    "sceneType": "OBJECT",
+    "icon": "🅿️",
+    "captionBn": "পার্কিং লট",
+    "theme": "PLACE",
+    "subIcon": null
+  },
+  {
+    "id": "vd_951",
+    "sceneType": "OBJECT",
+    "icon": "🏢",
+    "captionBn": "ভবন / বিল্ডিং",
+    "theme": "PLACE",
+    "subIcon": null
+  },
+  {
+    "id": "vd_952",
+    "sceneType": "OBJECT",
+    "icon": "🔁",
+    "captionBn": "বহুবার",
+    "theme": "NUMBER",
+    "subIcon": null
+  },
+  {
+    "id": "vd_953",
+    "sceneType": "NUMBER_BADGE",
+    "icon": "#1",
+    "captionBn": "-তম (ক্রম)",
+    "theme": "NUMBER",
+    "subIcon": null
+  },
+  {
+    "id": "vd_954",
+    "sceneType": "RECEIVE_BORROW",
+    "icon": "🎁",
+    "captionBn": "আমাকে দেওয়া",
+    "theme": "ACTION",
+    "subIcon": null
+  },
+  {
+    "id": "vd_955",
+    "sceneType": "OBJECT",
+    "icon": "🔧",
+    "captionBn": "ঠিক / মেরামত করা",
+    "theme": "ACTION",
+    "subIcon": null
+  },
+  {
+    "id": "vd_956",
+    "sceneType": "MOVE_GO",
+    "icon": "🧑‍🤝‍🧑",
+    "captionBn": "সঙ্গে নিয়ে যাওয়া",
+    "theme": "ACTION",
+    "subIcon": "➡️"
+  },
+  {
+    "id": "vd_957",
+    "sceneType": "MOVE_COME",
+    "icon": "🧑‍🤝‍🧑",
+    "captionBn": "সঙ্গে নিয়ে আসা",
+    "theme": "ACTION",
+    "subIcon": "⬅️"
+  },
+  {
+    "id": "vd_958",
+    "sceneType": "OBJECT",
+    "icon": "🚶",
+    "captionBn": "পৌঁছে দেওয়া",
+    "theme": "ACTION",
+    "subIcon": "🤝"
+  },
+  {
+    "id": "vd_959",
+    "sceneType": "CONVERSATION",
+    "icon": "🤝",
+    "captionBn": "পরিচয় করিয়ে দেওয়া",
+    "theme": "ACTION",
+    "subIcon": null
+  },
+  {
+    "id": "vd_960",
+    "sceneType": "OBJECT",
+    "icon": "🧭",
+    "captionBn": "ঘুরিয়ে দেখানো",
+    "theme": "ACTION",
+    "subIcon": null
+  },
+  {
+    "id": "vd_961",
+    "sceneType": "CONVERSATION",
+    "icon": "🗣️",
+    "captionBn": "ব্যাখ্যা করা",
+    "theme": "ACTION",
+    "subIcon": null
+  },
+  {
+    "id": "vd_962",
+    "sceneType": "OBJECT",
+    "icon": "👴",
+    "captionBn": "দাদা / বয়স্ক পুরুষ",
+    "theme": "PERSON",
+    "subIcon": null
+  },
+  {
+    "id": "vd_963",
+    "sceneType": "OBJECT",
+    "icon": "👵",
+    "captionBn": "দাদি / বয়স্ক মহিলা",
+    "theme": "PERSON",
+    "subIcon": null
+  },
+  {
+    "id": "vd_964",
+    "sceneType": "OBJECT",
+    "icon": "🎒",
+    "captionBn": "প্রস্তুতি নেওয়া",
+    "theme": "ACTION",
+    "subIcon": "✅"
+  },
+  {
+    "id": "vd_965",
+    "sceneType": "OBJECT",
+    "icon": "🚚",
+    "captionBn": "বাসা বদল",
+    "theme": "ACTION",
+    "subIcon": "📦"
+  },
+  {
+    "id": "vd_966",
+    "sceneType": "OBJECT",
+    "icon": "🍪",
+    "captionBn": "মিষ্টি / নাস্তা",
+    "theme": "FOOD",
+    "subIcon": "🍬"
+  },
+  {
+    "id": "vd_967",
+    "sceneType": "OBJECT",
+    "icon": "🏡",
+    "captionBn": "হোমস্টে",
+    "theme": "PLACE",
+    "subIcon": "👨‍👩‍👧"
+  },
+  {
+    "id": "vd_968",
+    "sceneType": "OBJECT",
+    "icon": "🌐",
+    "captionBn": "সবকিছু / সম্পূর্ণ",
+    "theme": "NUMBER",
+    "subIcon": null
+  },
+  {
+    "id": "vd_969",
+    "sceneType": "PERSON_SELF",
+    "icon": "💪",
+    "captionBn": "নিজে নিজে",
+    "theme": "ACTION",
+    "subIcon": null
+  },
+  {
+    "id": "vd_970",
+    "sceneType": "OBJECT",
+    "icon": "➕",
+    "captionBn": "এছাড়াও / আরও",
+    "theme": "EXPR",
+    "subIcon": null
+  },
+  {
+    "id": "vd_971",
+    "sceneType": "OBJECT",
+    "icon": "💐",
+    "captionBn": "মা দিবস",
+    "theme": "TIME",
+    "subIcon": "👩"
+  },
+  {
+    "id": "vd_972",
+    "sceneType": "OBJECT",
+    "icon": "💭",
+    "captionBn": "চিন্তা করা / ভাবা",
+    "theme": "ACTION",
+    "subIcon": "🧠"
+  },
+  {
+    "id": "vd_973",
+    "sceneType": "OBJECT",
+    "icon": "🏁",
+    "captionBn": "পৌঁছানো",
+    "theme": "ACTION",
+    "subIcon": null
+  },
+  {
+    "id": "vd_974",
+    "sceneType": "OBJECT",
+    "icon": "🎂",
+    "captionBn": "বয়স বাড়া",
+    "theme": "PERSON",
+    "subIcon": null
+  },
+  {
+    "id": "vd_975",
+    "sceneType": "CROSS_NO",
+    "icon": "🚪",
+    "captionBn": "চাকরি ছাড়া",
+    "theme": "ACTION",
+    "subIcon": null
+  },
+  {
+    "id": "vd_976",
+    "sceneType": "CHECK_YES",
+    "icon": "👌",
+    "captionBn": "যথেষ্ট হওয়া",
+    "theme": "EXPR",
+    "subIcon": null
+  },
+  {
+    "id": "vd_977",
+    "sceneType": "OBJECT",
+    "icon": "🏡",
+    "captionBn": "গ্রাম",
+    "theme": "NATURE",
+    "subIcon": "🌾"
+  },
+  {
+    "id": "vd_978",
+    "sceneType": "OBJECT",
+    "icon": "🎯",
+    "captionBn": "সুযোগ (Chance)",
+    "theme": "EXPR",
+    "subIcon": "⭐"
+  },
+  {
+    "id": "vd_979",
+    "sceneType": "NUMBER_BADGE",
+    "icon": "100M",
+    "captionBn": "একশো কোটি",
+    "theme": "NUMBER",
+    "subIcon": null
+  },
+  {
+    "id": "vd_980",
+    "sceneType": "QUESTION_WH",
+    "icon": "🤔",
+    "captionBn": "যদি (If)...",
+    "theme": "EXPR",
+    "subIcon": null
+  },
+  {
+    "id": "vd_981",
+    "sceneType": "OBJECT",
+    "icon": "💡",
+    "captionBn": "অর্থ / মানে",
+    "theme": "STUDY",
+    "subIcon": null
+  },
+  {
+    "id": "vd_982",
+    "sceneType": "CONVERSATION",
+    "icon": "📞",
+    "captionBn": "হ্যালো (ফোনে)",
+    "theme": "GREETING",
+    "subIcon": null
+  },
+  {
+    "id": "vd_983",
+    "sceneType": "OBJECT",
+    "icon": "🧳",
+    "captionBn": "কর্মস্থল বদলি",
+    "theme": "ACTION",
+    "subIcon": "🏢"
+  },
+  {
+    "id": "vd_984",
+    "sceneType": "OBJECT",
+    "icon": "📌",
+    "captionBn": "বিষয় / ব্যাপার",
+    "theme": "EXPR",
+    "subIcon": null
+  },
+  {
+    "id": "vd_985",
+    "sceneType": "OBJECT",
+    "icon": "☕",
+    "captionBn": "অবসর সময়",
+    "theme": "TIME",
+    "subIcon": null
+  },
+  {
+    "id": "vd_986",
+    "sceneType": "CONVERSATION",
+    "icon": "🙇",
+    "captionBn": "সহযোগিতার ধন্যবাদ",
+    "theme": "GREETING",
+    "subIcon": null
+  },
+  {
+    "id": "vd_987",
+    "sceneType": "OBJECT",
+    "icon": "💪",
+    "captionBn": "সর্বোচ্চ চেষ্টা",
+    "theme": "ACTION",
+    "subIcon": null
+  },
+  {
+    "id": "vd_988",
+    "sceneType": "CONVERSATION",
+    "icon": "👋",
+    "captionBn": "ভালো থাকবেন",
+    "theme": "GREETING",
+    "subIcon": null
+  },
+  {
+    "id": "vd_989",
+    "sceneType": "OBJECT",
+    "icon": "🇻🇳",
+    "captionBn": "ভিয়েতনাম",
+    "theme": "COUNTRY",
+    "subIcon": null
+  }
+]

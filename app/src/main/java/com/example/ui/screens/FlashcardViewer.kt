@@ -33,10 +33,12 @@ import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import com.example.data.model.LearningItem
+import com.example.data.model.VocabVisualSpec
 import com.example.ui.components.AmbientBottomGradientBackground
 import com.example.ui.components.AudioSpeakerButton
 import com.example.ui.components.BookmarkStarButton
 import com.example.ui.components.DopamineTopBar
+import com.example.ui.components.VocabPictureCardArt
 import com.example.ui.theme.*
 import com.example.util.TtsManager
 import kotlinx.coroutines.delay
@@ -55,7 +57,8 @@ fun FlashcardViewer(
     bookmarkedIds: Set<String>,
     onClose: () -> Unit,
     modifier: Modifier = Modifier,
-    onMarkHard: ((LearningItem) -> Unit)? = null
+    onMarkHard: ((LearningItem) -> Unit)? = null,
+    visualLookup: ((String) -> VocabVisualSpec?)? = null
 ) {
     BackHandler { onClose() }
 
@@ -77,6 +80,7 @@ fun FlashcardViewer(
     var isFlipped by remember { mutableStateOf(false) }
     var isReverseMode by remember { mutableStateOf(false) } // false: JP -> BN, true: BN -> JP
     var autoPlayAudio by remember { mutableStateOf(true) }
+    var showPicture by remember { mutableStateOf(true) }
 
     // Mastery counters
     val masteredIds = remember { mutableStateListOf<String>() }
@@ -86,6 +90,7 @@ fun FlashcardViewer(
     val currentSpeakingText by ttsManager.currentSpeakingText.collectAsState()
 
     val currentItem = studyList[currentIndex.coerceIn(0, studyList.lastIndex)]
+    val currentVisual = remember(currentItem.id, visualLookup) { visualLookup?.invoke(currentItem.id) }
     val isBookmarked = bookmarkedIds.contains(currentItem.id)
     val isMarkedHard = needReviewIds.contains(currentItem.id) || isBookmarked
 
@@ -147,6 +152,19 @@ fun FlashcardViewer(
                     subtitle = "Card ${currentIndex + 1} of ${studyList.size} • ${((currentIndex + 1) * 100) / studyList.size}%",
                     onBackClick = onClose,
                     actions = {
+                        if (visualLookup != null) {
+                            IconButton(
+                                onClick = { showPicture = !showPicture },
+                                modifier = Modifier.testTag("toggle_flashcard_picture_button")
+                            ) {
+                                Icon(
+                                    imageVector = Icons.Default.Image,
+                                    contentDescription = "Toggle Picture",
+                                    tint = if (showPicture) DopamineEmerald else DopamineTextSecondary
+                                )
+                            }
+                        }
+
                         // Reverse Mode Toggle (JP ➔ BN vs BN ➔ JP)
                         IconButton(
                             onClick = {
@@ -298,6 +316,7 @@ fun FlashcardViewer(
                     // FRONT FACE
                     FlashcardFrontView(
                         item = currentItem,
+                        visualSpec = if (showPicture) currentVisual else null,
                         isReverseMode = isReverseMode,
                         onAudioClick = { ttsManager.speak(currentItem.audioPhrase ?: currentItem.japanese) },
                         isSpeaking = isSpeaking,
@@ -307,6 +326,7 @@ fun FlashcardViewer(
                     // BACK FACE (Rotated 180 so text is normal)
                     FlashcardBackView(
                         item = currentItem,
+                        visualSpec = if (showPicture) currentVisual else null,
                         isReverseMode = isReverseMode,
                         onAudioClick = { ttsManager.speak(currentItem.audioPhrase ?: currentItem.japanese) },
                         isSpeaking = isSpeaking,
@@ -486,6 +506,7 @@ fun FlashcardViewer(
 @Composable
 private fun FlashcardFrontView(
     item: LearningItem,
+    visualSpec: VocabVisualSpec?,
     isReverseMode: Boolean,
     onAudioClick: () -> Unit,
     isSpeaking: Boolean,
@@ -495,7 +516,7 @@ private fun FlashcardFrontView(
     Column(
         modifier = modifier
             .fillMaxSize()
-            .padding(26.dp),
+            .padding(22.dp),
         horizontalAlignment = Alignment.CenterHorizontally,
         verticalArrangement = Arrangement.SpaceBetween
     ) {
@@ -527,25 +548,35 @@ private fun FlashcardFrontView(
             )
         }
 
-        // Center Content: Large Japanese Typography or Bengali Prompt
+        // Center Content: Picture + Large Japanese Typography or Bengali Prompt
         Column(
             horizontalAlignment = Alignment.CenterHorizontally,
             modifier = Modifier.fillMaxWidth()
         ) {
             if (!isReverseMode) {
+                if (visualSpec != null) {
+                    VocabPictureCardArt(
+                        spec = visualSpec,
+                        cornerRadius = 18.dp,
+                        modifier = Modifier
+                            .fillMaxWidth(0.76f)
+                            .height(126.dp)
+                    )
+                    Spacer(modifier = Modifier.height(14.dp))
+                }
                 Text(
                     text = item.japanese,
-                    fontSize = 44.sp,
+                    fontSize = if (visualSpec != null) 34.sp else 44.sp,
                     fontWeight = FontWeight.Black,
                     color = DopamineTextPrimary,
                     textAlign = TextAlign.Center,
-                    lineHeight = 52.sp,
+                    lineHeight = if (visualSpec != null) 42.sp else 52.sp,
                     modifier = Modifier.padding(horizontal = 8.dp)
                 )
-                Spacer(modifier = Modifier.height(12.dp))
+                Spacer(modifier = Modifier.height(8.dp))
                 Text(
                     text = item.romaji,
-                    fontSize = 20.sp,
+                    fontSize = if (visualSpec != null) 18.sp else 20.sp,
                     fontWeight = FontWeight.SemiBold,
                     color = DopamineAmber,
                     textAlign = TextAlign.Center
@@ -560,18 +591,9 @@ private fun FlashcardFrontView(
                     lineHeight = 40.sp,
                     modifier = Modifier.padding(horizontal = 8.dp)
                 )
-                if (!item.english.isNullOrBlank()) {
-                    Spacer(modifier = Modifier.height(8.dp))
-                    Text(
-                        text = item.english,
-                        fontSize = 15.sp,
-                        color = DopamineTextSecondary,
-                        textAlign = TextAlign.Center
-                    )
-                }
             }
 
-            Spacer(modifier = Modifier.height(28.dp))
+            Spacer(modifier = Modifier.height(if (visualSpec != null && !isReverseMode) 18.dp else 28.dp))
 
             // Pronounce Speaker Button with Animated Pulse
             AudioSpeakerButton(
@@ -616,6 +638,7 @@ private fun FlashcardFrontView(
 @Composable
 private fun FlashcardBackView(
     item: LearningItem,
+    visualSpec: VocabVisualSpec?,
     isReverseMode: Boolean,
     onAudioClick: () -> Unit,
     isSpeaking: Boolean,
@@ -625,7 +648,7 @@ private fun FlashcardBackView(
     Column(
         modifier = modifier
             .fillMaxSize()
-            .padding(26.dp),
+            .padding(22.dp),
         horizontalAlignment = Alignment.CenterHorizontally,
         verticalArrangement = Arrangement.SpaceBetween
     ) {
@@ -662,26 +685,28 @@ private fun FlashcardBackView(
             horizontalAlignment = Alignment.CenterHorizontally,
             modifier = Modifier.fillMaxWidth()
         ) {
+            if (visualSpec != null) {
+                VocabPictureCardArt(
+                    spec = visualSpec,
+                    cornerRadius = 18.dp,
+                    modifier = Modifier
+                        .fillMaxWidth(0.76f)
+                        .height(124.dp)
+                )
+                Spacer(modifier = Modifier.height(14.dp))
+            }
+
             if (!isReverseMode) {
                 Text(
                     text = item.bangla,
-                    fontSize = 32.sp,
+                    fontSize = if (visualSpec != null) 26.sp else 32.sp,
                     fontWeight = FontWeight.Bold,
                     color = DopamineEmerald,
                     textAlign = TextAlign.Center,
-                    lineHeight = 40.sp,
+                    lineHeight = 34.sp,
                     modifier = Modifier.padding(horizontal = 8.dp)
                 )
-                if (!item.english.isNullOrBlank()) {
-                    Spacer(modifier = Modifier.height(8.dp))
-                    Text(
-                        text = item.english,
-                        fontSize = 15.sp,
-                        color = DopamineTextSecondary,
-                        textAlign = TextAlign.Center
-                    )
-                }
-                Spacer(modifier = Modifier.height(16.dp))
+                Spacer(modifier = Modifier.height(12.dp))
                 // Original Japanese reference
                 Surface(
                     shape = RoundedCornerShape(10.dp),
@@ -690,33 +715,34 @@ private fun FlashcardBackView(
                 ) {
                     Text(
                         text = "${item.japanese} (${item.romaji})",
-                        fontSize = 16.sp,
+                        fontSize = 15.sp,
                         fontWeight = FontWeight.SemiBold,
                         color = DopamineTextPrimary,
+                        textAlign = TextAlign.Center,
                         modifier = Modifier.padding(horizontal = 12.dp, vertical = 6.dp)
                     )
                 }
             } else {
                 Text(
                     text = item.japanese,
-                    fontSize = 44.sp,
+                    fontSize = if (visualSpec != null) 34.sp else 44.sp,
                     fontWeight = FontWeight.Black,
                     color = DopamineTextPrimary,
                     textAlign = TextAlign.Center,
-                    lineHeight = 52.sp,
+                    lineHeight = 42.sp,
                     modifier = Modifier.padding(horizontal = 8.dp)
                 )
-                Spacer(modifier = Modifier.height(10.dp))
+                Spacer(modifier = Modifier.height(8.dp))
                 Text(
                     text = item.romaji,
-                    fontSize = 20.sp,
+                    fontSize = 18.sp,
                     fontWeight = FontWeight.SemiBold,
                     color = DopamineAmber,
                     textAlign = TextAlign.Center
                 )
             }
 
-            Spacer(modifier = Modifier.height(24.dp))
+            Spacer(modifier = Modifier.height(if (visualSpec != null) 16.dp else 24.dp))
 
             // Audio Playback Button on the Back Face
             AudioSpeakerButton(

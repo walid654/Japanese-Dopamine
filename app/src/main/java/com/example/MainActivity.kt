@@ -62,7 +62,6 @@ class MainActivity : ComponentActivity() {
             JapaneseDopamineTheme {
                 val authState by authManager.authState.collectAsState()
                 val coroutineScope = rememberCoroutineScope()
-                var showIntro by remember { mutableStateOf(true) }
 
                 Box(modifier = Modifier.fillMaxSize()) {
                     when (val state = authState) {
@@ -206,12 +205,6 @@ class MainActivity : ComponentActivity() {
                         )
                     }
                 }
-
-                    if (showIntro) {
-                        IntroSplashScreen(
-                            onFinished = { showIntro = false }
-                        )
-                    }
                 }
             }
         }

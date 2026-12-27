@@ -159,3 +159,37 @@ data class CdTrackInfo(
     val script: List<CdScriptLine> = emptyList()
 )
 
+@Immutable
+data class N5ListeningQuestion(
+    val id: String,
+    val chapter: Int,
+    val number: Int,
+    val optionCount: Int,
+    val correctOption: Int,
+    val audioResName: String,
+    val audioResId: Int = 0,
+    val imageResName: String? = null,
+    val imageResId: Int = 0
+)
+
+@Immutable
+data class N5ListeningChapter(
+    val chapter: Int,
+    val titleBn: String,
+    val titleJp: String,
+    val subtitleBn: String,
+    val questions: List<N5ListeningQuestion>
+)
+
+@Immutable
+data class VocabVisualSpec(
+    val id: String,
+    val sceneType: String,
+    val icon: String,
+    val captionBn: String,
+    val theme: String,
+    val subIcon: String? = null
+)
+
+
+
